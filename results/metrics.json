@@ -1,0 +1,89 @@
+{
+  "forecast": {
+    "selected": "Holt-Winters",
+    "backtest": {
+      "Gradient boosting (lags)": {
+        "wape": 0.0494,
+        "mape": 0.0505,
+        "bias": 0.0252
+      },
+      "Holt-Winters": {
+        "wape": 0.0319,
+        "mape": 0.0305,
+        "bias": -0.0081
+      },
+      "Seasonal naive": {
+        "wape": 0.044,
+        "mape": 0.0407,
+        "bias": 0.0072
+      }
+    },
+    "horizon_months": 3,
+    "origins": 6,
+    "next_quarter_forecast_inr": 680464053.2897373,
+    "next_quarter_range_inr": [
+      673000258.7508678,
+      700027424.8622578
+    ],
+    "last_quarter_actual_inr": 682122400.0
+  },
+  "churn": {
+    "model_name": "Logistic regression",
+    "cv_auc": {
+      "Logistic regression": 0.811,
+      "Gradient boosting": 0.774
+    },
+    "test": {
+      "auc": 0.81,
+      "brier": 0.0947,
+      "base_rate": 0.133,
+      "top_decile_rate": 0.476
+    }
+  },
+  "expansion": {
+    "model_name": "Logistic regression",
+    "cv_auc": {
+      "Logistic regression": 0.732,
+      "Gradient boosting": 0.681
+    },
+    "test": {
+      "auc": 0.729,
+      "brier": 0.0912,
+      "base_rate": 0.11,
+      "top_decile_rate": 0.286
+    }
+  },
+  "save_coverage_top15pct": {
+    "Model: ARR at risk": 0.594,
+    "Largest ARR first": 0.388,
+    "Lowest NPS first": 0.379,
+    "Random": 0.114
+  },
+  "portfolio": {
+    "accounts": 1400,
+    "arr_inr": 1446411000.0,
+    "arr_at_risk_inr": 161384200.0,
+    "expansion_value_inr": 66465600.0,
+    "plays": {
+      "Maintain": 1200,
+      "Save": 133,
+      "Grow": 67
+    }
+  },
+  "churn_drivers_auc_drop": {
+    "tickets_90d": 0.0386,
+    "usage_trend_90d": 0.0383,
+    "champion_left": 0.0208,
+    "renewal_within_90d": 0.0176,
+    "seat_utilisation": 0.0157,
+    "exec_sponsor": 0.015,
+    "late_payments_12m": 0.006,
+    "tenure_months": 0.0044,
+    "products_used": 0.0022,
+    "seg_ent": 0.0006,
+    "nps": 0.0003,
+    "arr_log": 0.0001,
+    "seg_mid": -0.0006,
+    "sev1_tickets_90d": -0.002
+  }
+}

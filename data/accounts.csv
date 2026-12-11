@@ -1,0 +1,1401 @@
+account_id,account,segment,industry,region,arr,tenure_months,seats_bought,seat_utilisation,usage_trend_90d,tickets_90d,sev1_tickets_90d,nps,exec_sponsor,days_to_renewal,late_payments_12m,products_used,champion_left,churned_next_q,expanded_next_q,expansion_potential
+AC0001,Kaveri Retail,Enterprise,Manufacturing,South,3407000.0,36,247,0.792,0.015,2,0,10.0,True,136,0,1,False,0,0,1605000.0
+AC0002,Nilgiri Logistics,SMB,Healthcare,South,372000.0,39,39,0.1,-0.056,7,2,23.0,False,246,0,2,False,0,0,112000.0
+AC0003,Aravali Infotech,Mid-market,BFSI,West,1382000.0,70,106,0.567,-0.023,2,0,-11.0,True,94,0,2,False,0,0,415000.0
+AC0004,Dhauli Foods,Mid-market,Manufacturing,East,1279000.0,21,107,0.939,0.303,1,0,100.0,False,333,0,3,False,0,1,313000.0
+AC0005,Sanchi Foods,Mid-market,Logistics,North,1041000.0,68,82,0.854,0.003,0,0,100.0,False,9,0,1,False,0,0,522000.0
+AC0006,Dhauli Retail,Enterprise,Manufacturing,East,4151000.0,43,318,0.788,-0.047,1,0,27.0,True,143,0,2,False,0,0,1324000.0
+AC0007,Kaveri Logistics,Mid-market,BFSI,South,1042000.0,24,106,0.441,0.197,3,0,5.0,False,139,0,1,False,0,0,469000.0
+AC0008,Aravali Finance,Enterprise,Retail,East,3137000.0,17,257,0.679,-0.13,1,0,7.0,True,172,2,1,False,0,0,1412000.0
+AC0009,Ganga Retail,SMB,IT Services,North,196000.0,17,19,0.4,0.052,1,1,13.0,True,5,0,1,False,1,0,88000.0
+AC0010,Ajanta Textiles,SMB,BFSI,North,701000.0,61,54,0.884,0.238,2,0,72.0,False,156,0,1,False,0,1,363000.0
+AC0011,Dhauli Infotech,SMB,IT Services,South,320000.0,35,30,0.291,-0.219,6,0,12.0,False,83,0,1,False,1,0,144000.0
+AC0012,Lothal Textiles,SMB,Manufacturing,North,322000.0,48,27,0.426,-0.174,0,0,10.0,False,312,0,1,False,0,0,145000.0
+AC0013,Dhauli Infotech,SMB,Retail,West,343000.0,14,38,0.468,-0.041,5,3,33.0,False,78,1,1,False,1,0,154000.0
+AC0014,Aravali Finance,Mid-market,IT Services,East,366000.0,60,40,0.98,-0.061,1,0,44.0,False,150,0,3,False,0,0,97000.0
+AC0015,Vindhya Textiles,Enterprise,Healthcare,North,2311000.0,54,185,0.761,-0.139,1,1,69.0,False,266,1,1,False,1,0,1053000.0
+AC0016,Kaveri Foods,Mid-market,Manufacturing,North,1464000.0,18,109,0.571,0.016,0,0,47.0,False,134,0,2,False,0,0,439000.0
+AC0017,Vindhya Foods,SMB,Education,West,217000.0,60,23,0.421,-0.285,0,0,-2.0,False,57,0,1,False,0,0,98000.0
+AC0018,Hampi Foods,Mid-market,Logistics,North,2316000.0,3,215,0.652,-0.06,2,0,75.0,True,317,0,3,False,0,0,347000.0
+AC0019,Sanchi Finance,SMB,BFSI,East,253000.0,30,21,0.341,0.092,3,0,63.0,True,252,0,1,False,0,0,114000.0
+AC0020,Tejas Infotech,Mid-market,Manufacturing,South,566000.0,64,64,0.703,-0.013,1,0,60.0,False,125,0,1,True,0,0,255000.0
+AC0021,Vindhya Pharma,SMB,Education,West,230000.0,12,22,0.812,-0.032,4,0,72.0,False,201,1,1,False,0,0,111000.0
+AC0022,Ajanta Textiles,Mid-market,Healthcare,South,1253000.0,55,94,0.409,0.1,5,1,43.0,False,306,0,1,False,0,1,564000.0
+AC0023,Dhauli Motors,Enterprise,Education,South,5698000.0,25,430,0.685,0.28,5,0,100.0,False,177,0,2,False,0,1,1709000.0
+AC0024,Sanchi Foods,Enterprise,IT Services,South,2041000.0,56,174,0.766,0.074,3,0,59.0,True,235,0,1,False,0,0,935000.0
+AC0025,Tejas Motors,Enterprise,Retail,West,7737000.0,30,698,0.618,-0.073,0,0,29.0,True,146,0,2,False,0,0,2321000.0
+AC0026,Vindhya Finance,Enterprise,BFSI,West,2237000.0,32,221,0.568,-0.148,3,0,34.0,False,195,0,3,False,0,0,336000.0
+AC0027,Hampi Infotech,Mid-market,Logistics,South,761000.0,47,62,0.427,0.173,3,0,70.0,False,309,0,2,False,0,0,228000.0
+AC0028,Ajanta Infotech,Mid-market,Healthcare,North,554000.0,56,56,0.763,0.068,1,0,73.0,False,245,0,1,False,0,0,253000.0
+AC0029,Sarvam Textiles,Enterprise,BFSI,West,3046000.0,13,331,0.704,0.07,0,0,12.0,True,20,0,1,False,0,0,1371000.0
+AC0030,Tejas Finance,SMB,Manufacturing,West,319000.0,62,28,0.236,0.025,6,0,8.0,False,170,0,1,False,1,0,144000.0
+AC0031,Konark Pharma,SMB,IT Services,South,198000.0,41,19,0.649,0.282,2,0,60.0,False,52,0,1,False,0,0,89000.0
+AC0032,Ganga Retail,Mid-market,Manufacturing,South,1900000.0,46,183,0.654,0.038,3,0,-8.0,True,44,0,1,False,0,0,855000.0
+AC0033,Ganga Finance,SMB,BFSI,East,421000.0,8,44,1.035,-0.058,1,0,38.0,False,202,1,3,False,0,0,123000.0
+AC0034,Vindhya Pharma,Mid-market,Logistics,North,527000.0,48,45,0.397,-0.266,5,0,-30.0,False,92,1,2,False,1,0,158000.0
+AC0035,Aravali Finance,SMB,Education,West,636000.0,41,58,0.333,-0.082,2,0,68.0,False,275,0,2,False,0,0,191000.0
+AC0036,Dhauli Infotech,SMB,Retail,South,497000.0,33,41,0.619,0.098,0,0,71.0,False,10,1,1,False,0,0,224000.0
+AC0037,Aravali Infotech,SMB,Retail,West,352000.0,60,42,0.668,0.209,6,1,29.0,True,153,1,1,False,0,1,158000.0
+AC0038,Kaveri Textiles,Enterprise,IT Services,East,4945000.0,3,362,0.916,0.026,3,0,11.0,True,292,0,1,False,0,0,2636000.0
+AC0039,Ajanta Finance,SMB,Retail,East,111000.0,10,14,0.405,0.074,2,0,8.0,False,24,0,1,False,0,0,50000.0
+AC0040,Hampi Pharma,SMB,IT Services,North,332000.0,4,38,0.825,0.152,1,0,12.0,False,342,1,2,False,0,0,112000.0
+AC0041,Nilgiri Finance,SMB,Manufacturing,East,370000.0,39,42,0.872,0.03,1,0,59.0,True,54,1,2,False,0,1,134000.0
+AC0042,Tejas Infotech,Mid-market,Manufacturing,West,723000.0,51,76,0.744,-0.024,3,0,32.0,True,293,0,1,True,0,1,325000.0
+AC0043,Aravali Pharma,Mid-market,IT Services,South,817000.0,35,69,0.798,-0.035,2,0,21.0,False,55,0,1,False,0,0,387000.0
+AC0044,Nilgiri Pharma,SMB,Healthcare,South,762000.0,42,76,0.83,-0.046,0,0,59.0,False,180,0,1,False,0,0,373000.0
+AC0045,Kaveri Retail,Enterprise,Manufacturing,South,6333000.0,3,641,0.671,-0.049,2,1,46.0,True,168,0,1,False,0,0,2850000.0
+AC0046,Kaveri Pharma,Mid-market,Manufacturing,West,723000.0,37,58,0.321,0.003,6,0,6.0,False,291,0,2,False,0,0,217000.0
+AC0047,Vindhya Finance,SMB,Manufacturing,South,148000.0,60,16,0.621,-0.094,1,0,4.0,False,256,1,3,False,0,0,22000.0
+AC0048,Nilgiri Pharma,SMB,Healthcare,East,189000.0,52,22,0.601,-0.061,0,0,74.0,False,131,0,3,False,0,0,28000.0
+AC0049,Navya Motors,Mid-market,IT Services,East,588000.0,58,55,0.82,0.052,1,0,-12.0,False,304,0,1,False,0,0,285000.0
+AC0050,Sarvam Finance,Mid-market,Education,East,590000.0,62,51,0.934,-0.162,5,0,-35.0,False,180,0,1,False,0,0,320000.0
+AC0051,Sahyadri Retail,SMB,Retail,East,303000.0,62,28,0.765,0.207,4,0,57.0,False,200,0,1,True,0,0,139000.0
+AC0052,Sanchi Textiles,SMB,BFSI,South,345000.0,21,38,0.785,0.179,2,0,89.0,False,353,0,1,False,0,0,161000.0
+AC0053,Vindhya Infotech,Mid-market,BFSI,South,944000.0,67,91,0.282,-0.007,6,0,26.0,False,46,0,3,False,1,0,142000.0
+AC0054,Kaveri Finance,Mid-market,Logistics,West,1904000.0,36,212,0.551,-0.09,2,0,23.0,False,181,0,2,False,0,0,571000.0
+AC0055,Nilgiri Motors,Mid-market,Logistics,North,1333000.0,36,109,0.741,-0.001,2,0,46.0,False,353,0,2,False,0,0,400000.0
+AC0056,Dhauli Motors,SMB,Education,West,269000.0,63,25,0.809,0.004,0,0,34.0,True,361,0,1,False,0,0,129000.0
+AC0057,Konark Foods,Mid-market,BFSI,West,1738000.0,60,134,0.557,-0.178,1,0,32.0,False,143,0,2,False,0,0,521000.0
+AC0058,Sanchi Textiles,SMB,BFSI,North,240000.0,50,28,0.542,-0.065,0,0,-4.0,False,314,0,2,False,0,0,72000.0
+AC0059,Navya Retail,SMB,Education,South,380000.0,36,32,0.655,-0.055,1,0,60.0,False,80,1,1,False,0,0,171000.0
+AC0060,Ajanta Finance,SMB,Retail,North,231000.0,71,22,0.588,-0.012,3,0,6.0,True,237,0,2,False,0,0,69000.0
+AC0061,Nilgiri Textiles,Mid-market,Education,East,844000.0,69,92,0.858,-0.063,1,0,4.0,False,203,0,2,False,0,0,299000.0
+AC0062,Lothal Finance,SMB,BFSI,West,744000.0,16,60,0.456,0.007,4,2,32.0,False,50,1,1,False,1,0,335000.0
+AC0063,Tejas Infotech,Mid-market,IT Services,North,1857000.0,27,206,0.39,-0.026,2,0,-8.0,False,364,0,1,False,1,0,836000.0
+AC0064,Ganga Foods,Mid-market,Education,East,498000.0,57,54,0.429,-0.004,3,0,48.0,False,251,2,2,False,0,0,149000.0
+AC0065,Lothal Finance,Mid-market,Retail,North,907000.0,70,88,0.724,-0.13,5,1,37.0,False,343,1,1,False,0,0,408000.0
+AC0066,Sahyadri Textiles,SMB,IT Services,North,712000.0,14,57,0.557,-0.087,0,0,9.0,False,318,1,1,False,0,0,320000.0
+AC0067,Sanchi Foods,Mid-market,Manufacturing,North,2537000.0,10,205,0.497,0.001,1,0,51.0,True,125,0,1,False,0,0,1142000.0
+AC0068,Ganga Motors,SMB,Manufacturing,West,157000.0,16,15,0.762,-0.006,0,0,26.0,True,230,0,1,False,0,0,72000.0
+AC0069,Vindhya Pharma,SMB,BFSI,West,989000.0,53,79,0.795,0.175,1,0,46.0,False,221,0,3,True,0,0,171000.0
+AC0070,Navya Pharma,SMB,IT Services,East,190000.0,61,22,0.326,0.144,4,1,-3.0,False,112,0,2,True,1,0,57000.0
+AC0071,Konark Finance,SMB,IT Services,North,167000.0,38,20,0.897,-0.065,2,0,21.0,True,351,0,1,False,0,0,87000.0
+AC0072,Ganga Logistics,Enterprise,BFSI,East,1626000.0,30,134,0.609,-0.121,5,2,9.0,True,238,0,1,False,0,0,732000.0
+AC0073,Lothal Foods,Mid-market,Education,South,775000.0,28,87,0.576,-0.038,2,0,-10.0,False,141,0,1,True,1,0,349000.0
+AC0074,Hampi Retail,Mid-market,Logistics,West,2033000.0,28,159,0.48,-0.107,3,0,12.0,True,88,0,1,False,0,0,915000.0
+AC0075,Lothal Foods,Mid-market,Education,North,1309000.0,55,100,0.689,-0.142,2,0,-1.0,True,226,0,2,False,0,0,393000.0
+AC0076,Sahyadri Infotech,Mid-market,Education,North,780000.0,71,88,0.583,0.066,1,0,57.0,False,204,0,3,False,0,0,117000.0
+AC0077,Lothal Finance,Mid-market,Logistics,South,1214000.0,45,134,0.646,-0.002,4,0,58.0,False,16,1,1,False,1,0,546000.0
+AC0078,Ajanta Foods,Mid-market,IT Services,East,1326000.0,7,123,0.758,-0.008,1,0,53.0,False,112,0,2,False,0,0,403000.0
+AC0079,Hampi Logistics,SMB,Healthcare,East,84000.0,64,11,0.791,-0.238,2,0,50.0,True,302,0,3,False,0,0,14000.0
+AC0080,Sahyadri Infotech,Mid-market,Education,North,909000.0,62,100,0.619,0.163,2,0,70.0,False,266,0,2,False,0,0,273000.0
+AC0081,Sanchi Motors,Mid-market,Manufacturing,North,1388000.0,67,103,0.605,0.038,2,0,32.0,False,220,0,3,False,0,1,208000.0
+AC0082,Sanchi Motors,SMB,Healthcare,West,221000.0,14,22,0.901,-0.137,0,0,6.0,True,64,0,2,False,0,0,83000.0
+AC0083,Tejas Pharma,Mid-market,BFSI,West,1823000.0,60,148,0.168,-0.133,3,0,11.0,False,84,1,2,False,0,0,547000.0
+AC0084,Navya Retail,SMB,IT Services,East,509000.0,59,56,0.415,0.053,3,0,22.0,False,325,0,3,False,0,0,76000.0
+AC0085,Sarvam Finance,Mid-market,IT Services,West,616000.0,62,64,0.815,-0.154,1,0,27.0,False,58,0,1,False,0,0,297000.0
+AC0086,Sanchi Infotech,SMB,IT Services,West,427000.0,37,38,0.306,0.121,11,1,48.0,False,45,0,1,False,1,0,192000.0
+AC0087,Nilgiri Motors,Mid-market,Healthcare,South,595000.0,52,67,0.856,0.249,2,0,94.0,True,252,0,2,False,0,1,210000.0
+AC0088,Konark Retail,Mid-market,IT Services,North,473000.0,15,41,0.504,0.037,0,0,47.0,False,191,0,1,False,1,0,213000.0
+AC0089,Hampi Infotech,SMB,Healthcare,North,223000.0,42,21,0.853,0.042,1,0,25.0,True,84,0,2,False,0,0,78000.0
+AC0090,Sarvam Finance,Mid-market,Retail,West,1173000.0,53,113,0.549,-0.044,4,0,60.0,False,126,0,3,False,0,0,176000.0
+AC0091,Dhauli Finance,Enterprise,Healthcare,South,2073000.0,11,187,0.707,0.048,1,0,65.0,True,255,0,2,True,0,0,622000.0
+AC0092,Aravali Infotech,SMB,Manufacturing,North,519000.0,56,45,0.707,0.053,0,0,54.0,False,103,0,3,True,0,0,78000.0
+AC0093,Nilgiri Pharma,Mid-market,Education,North,516000.0,20,53,0.71,-0.08,3,0,57.0,False,81,0,1,True,1,0,232000.0
+AC0094,Aravali Textiles,Mid-market,Healthcare,North,1013000.0,5,98,0.61,0.089,0,0,29.0,False,225,0,3,False,0,0,152000.0
+AC0095,Sahyadri Infotech,SMB,Retail,West,326000.0,59,27,0.762,0.204,2,0,100.0,False,136,0,2,False,0,0,100000.0
+AC0096,Lothal Textiles,SMB,Retail,South,280000.0,63,24,0.581,-0.194,3,0,24.0,False,79,0,1,False,0,0,126000.0
+AC0097,Ganga Motors,Mid-market,Education,North,2641000.0,68,275,0.678,-0.023,0,0,20.0,False,363,2,2,False,0,0,792000.0
+AC0098,Aravali Pharma,Mid-market,IT Services,North,789000.0,51,72,0.726,0.008,3,0,60.0,True,176,1,3,False,0,1,118000.0
+AC0099,Navya Pharma,SMB,Logistics,West,343000.0,27,40,0.769,-0.142,0,0,49.0,False,151,0,3,False,0,0,55000.0
+AC0100,Ajanta Finance,SMB,Healthcare,East,210000.0,36,21,0.668,-0.078,1,0,32.0,True,6,0,1,False,0,0,94000.0
+AC0101,Lothal Motors,Mid-market,BFSI,East,1844000.0,33,143,0.81,0.331,1,0,84.0,True,180,0,1,False,0,1,885000.0
+AC0102,Ajanta Logistics,SMB,Healthcare,North,538000.0,44,48,0.694,0.021,2,0,44.0,False,211,1,1,False,0,0,242000.0
+AC0103,Vindhya Foods,SMB,Manufacturing,West,371000.0,36,35,0.351,-0.353,8,1,43.0,False,296,0,2,False,1,0,111000.0
+AC0104,Tejas Infotech,SMB,Manufacturing,West,155000.0,47,18,0.844,-0.058,6,1,9.0,False,143,1,1,False,0,0,77000.0
+AC0105,Vindhya Foods,SMB,BFSI,South,208000.0,43,19,0.649,-0.042,3,1,-32.0,True,340,1,1,False,0,0,94000.0
+AC0106,Vindhya Motors,Mid-market,Manufacturing,South,1738000.0,10,152,0.811,-0.142,0,0,4.0,False,116,0,2,True,0,0,574000.0
+AC0107,Navya Retail,Mid-market,BFSI,South,1126000.0,44,101,0.832,0.086,0,0,52.0,False,207,0,2,False,0,0,384000.0
+AC0108,Ganga Foods,SMB,Retail,South,264000.0,51,29,0.348,0.138,4,0,24.0,True,282,0,2,False,0,0,79000.0
+AC0109,Kaveri Logistics,SMB,Retail,North,372000.0,62,32,0.645,-0.202,4,0,20.0,False,250,1,1,False,0,0,167000.0
+AC0110,Lothal Logistics,SMB,BFSI,West,406000.0,34,33,0.813,0.021,3,1,61.0,False,142,1,1,False,1,0,196000.0
+AC0111,Lothal Pharma,SMB,Education,South,250000.0,37,28,0.794,-0.022,0,0,-18.0,False,219,0,3,False,0,0,43000.0
+AC0112,Konark Retail,Mid-market,IT Services,East,465000.0,62,41,0.489,0.09,0,0,27.0,False,245,0,1,False,0,0,209000.0
+AC0113,Nilgiri Finance,Mid-market,Healthcare,South,1457000.0,37,109,0.446,0.118,3,0,98.0,True,44,0,2,False,0,1,437000.0
+AC0114,Ganga Motors,Mid-market,IT Services,West,773000.0,29,68,0.842,-0.057,2,1,31.0,False,168,1,1,False,1,0,384000.0
+AC0115,Kaveri Finance,Enterprise,Education,North,1698000.0,46,153,0.865,-0.013,2,0,22.0,True,111,0,1,False,0,0,862000.0
+AC0116,Sarvam Textiles,Mid-market,Education,North,784000.0,2,86,0.801,-0.039,0,0,23.0,False,281,0,1,True,0,0,373000.0
+AC0117,Aravali Motors,SMB,Manufacturing,West,370000.0,15,40,0.819,0.174,1,1,39.0,True,153,0,1,False,0,0,179000.0
+AC0118,Hampi Infotech,Enterprise,Education,East,3069000.0,12,232,0.776,0.133,5,0,38.0,True,44,0,1,False,0,1,1420000.0
+AC0119,Navya Infotech,SMB,Logistics,East,648000.0,34,57,0.715,-0.079,3,0,-17.0,True,87,0,3,False,0,0,97000.0
+AC0120,Ganga Textiles,Enterprise,Manufacturing,East,2422000.0,5,241,0.836,-0.029,2,0,3.0,True,353,0,2,False,0,0,831000.0
+AC0121,Hampi Pharma,SMB,Retail,North,397000.0,2,35,0.196,-0.083,11,0,-55.0,False,320,1,3,False,1,0,60000.0
+AC0122,Vindhya Finance,SMB,IT Services,West,425000.0,65,36,0.819,-0.052,0,0,58.0,True,343,1,2,True,0,0,142000.0
+AC0123,Dhauli Pharma,Mid-market,Education,North,1177000.0,23,107,0.643,-0.112,1,0,24.0,False,105,0,1,False,0,0,530000.0
+AC0124,Aravali Infotech,Mid-market,Retail,South,2016000.0,35,186,0.811,0.019,1,0,9.0,True,163,0,1,False,0,1,969000.0
+AC0125,Vindhya Textiles,Mid-market,Healthcare,East,883000.0,68,71,0.549,0.019,0,0,39.0,True,241,0,1,False,0,0,397000.0
+AC0126,Vindhya Pharma,SMB,BFSI,West,339000.0,51,31,0.491,-0.151,3,1,29.0,True,341,1,1,False,1,0,153000.0
+AC0127,Sarvam Retail,Mid-market,Healthcare,South,358000.0,19,30,0.267,-0.056,2,0,-29.0,False,26,0,2,False,1,0,107000.0
+AC0128,Ganga Textiles,Mid-market,Healthcare,North,1074000.0,26,104,0.673,-0.061,3,0,-6.0,False,268,0,3,False,1,0,161000.0
+AC0129,Sahyadri Motors,SMB,IT Services,East,418000.0,44,35,0.745,0.061,2,0,12.0,False,258,0,1,False,0,0,188000.0
+AC0130,Lothal Retail,Mid-market,Healthcare,East,531000.0,2,42,0.573,-0.145,1,0,12.0,False,183,1,1,False,0,1,239000.0
+AC0131,Konark Finance,SMB,Retail,West,138000.0,27,14,0.691,0.259,1,1,69.0,True,224,1,2,False,0,0,41000.0
+AC0132,Nilgiri Retail,SMB,BFSI,South,262000.0,10,32,0.826,0.027,3,0,56.0,True,156,1,1,False,0,0,128000.0
+AC0133,Tejas Infotech,SMB,Healthcare,East,224000.0,3,27,0.866,0.112,1,0,56.0,True,255,2,1,False,0,0,114000.0
+AC0134,Sanchi Foods,Mid-market,Logistics,East,523000.0,56,53,0.791,-0.054,3,0,34.0,False,132,0,2,False,0,0,168000.0
+AC0135,Sahyadri Pharma,SMB,Retail,North,474000.0,11,51,0.231,0.053,5,1,52.0,False,233,0,3,False,0,0,71000.0
+AC0136,Tejas Infotech,SMB,IT Services,North,190000.0,34,22,0.597,-0.025,3,0,6.0,True,270,0,2,False,0,0,57000.0
+AC0137,Navya Textiles,SMB,Retail,East,264000.0,16,30,0.863,-0.195,2,0,41.0,False,252,0,1,False,0,0,134000.0
+AC0138,Lothal Logistics,Mid-market,BFSI,North,808000.0,62,66,0.341,-0.096,2,2,7.0,False,50,0,1,False,1,0,364000.0
+AC0139,Kaveri Motors,SMB,Healthcare,North,185000.0,35,20,0.887,0.057,1,0,88.0,False,171,0,1,False,0,0,96000.0
+AC0140,Aravali Textiles,SMB,Retail,West,290000.0,61,30,0.653,-0.279,2,0,8.0,False,250,0,1,False,0,0,130000.0
+AC0141,Hampi Motors,SMB,Manufacturing,North,178000.0,42,20,0.658,-0.255,1,0,28.0,True,227,0,2,False,0,1,53000.0
+AC0142,Sarvam Logistics,Mid-market,Logistics,East,652000.0,22,50,0.644,0.149,3,0,36.0,False,345,0,2,True,0,0,196000.0
+AC0143,Sahyadri Finance,SMB,Healthcare,South,275000.0,54,31,0.498,0.106,3,0,28.0,False,288,0,1,False,0,0,124000.0
+AC0144,Ajanta Infotech,SMB,Healthcare,South,400000.0,57,33,0.252,-0.205,6,0,-16.0,False,298,0,2,False,0,0,120000.0
+AC0145,Nilgiri Finance,SMB,Logistics,North,231000.0,61,28,0.784,0.153,5,1,19.0,False,174,0,1,True,1,0,108000.0
+AC0146,Sarvam Motors,Enterprise,IT Services,North,4605000.0,63,416,0.54,-0.179,3,0,39.0,True,143,0,1,False,0,0,2072000.0
+AC0147,Nilgiri Foods,SMB,Logistics,East,129000.0,27,16,0.912,0.018,0,0,22.0,True,341,0,1,False,0,0,68000.0
+AC0148,Kaveri Textiles,SMB,BFSI,South,210000.0,12,18,0.719,0.071,0,0,52.0,False,45,1,3,False,0,0,32000.0
+AC0149,Sahyadri Retail,SMB,Education,North,171000.0,37,17,0.984,0.253,3,0,93.0,True,325,0,1,False,0,1,97000.0
+AC0150,Nilgiri Textiles,SMB,Education,South,150000.0,49,17,0.706,-0.075,2,0,4.0,True,307,0,2,False,0,0,45000.0
+AC0151,Nilgiri Finance,Mid-market,Manufacturing,East,899000.0,6,72,0.886,-0.059,5,1,20.0,False,341,0,1,True,0,0,466000.0
+AC0152,Kaveri Pharma,SMB,Education,East,287000.0,52,29,0.682,0.25,3,0,88.0,True,209,0,2,False,0,1,86000.0
+AC0153,Hampi Finance,SMB,BFSI,West,279000.0,17,27,0.399,0.095,6,2,22.0,True,89,0,1,False,1,0,126000.0
+AC0154,Sahyadri Pharma,Mid-market,BFSI,South,1330000.0,30,101,0.529,-0.004,0,0,26.0,False,278,0,1,False,0,1,598000.0
+AC0155,Tejas Finance,SMB,Education,East,219000.0,34,23,0.803,0.132,1,1,69.0,True,247,0,3,False,0,0,39000.0
+AC0156,Navya Foods,Enterprise,IT Services,South,9279000.0,21,679,0.862,0.062,3,0,56.0,True,103,1,2,False,0,0,3301000.0
+AC0157,Tejas Pharma,SMB,BFSI,West,98000.0,9,10,0.801,-0.199,1,0,37.0,False,78,0,3,False,0,0,17000.0
+AC0158,Navya Foods,Enterprise,Manufacturing,South,4890000.0,50,374,0.838,-0.096,4,1,57.0,True,359,0,1,False,0,0,2415000.0
+AC0159,Lothal Foods,SMB,Logistics,East,414000.0,30,46,0.918,0.004,2,0,78.0,False,217,0,1,False,1,0,221000.0
+AC0160,Vindhya Motors,SMB,Retail,South,401000.0,6,37,0.849,0.034,3,0,47.0,False,339,1,3,False,0,0,80000.0
+AC0161,Lothal Textiles,Mid-market,Healthcare,North,999000.0,3,76,0.765,-0.015,2,1,38.0,False,111,1,2,False,0,0,307000.0
+AC0162,Navya Textiles,SMB,Manufacturing,South,214000.0,10,23,0.958,0.043,1,0,60.0,False,147,0,1,False,0,0,119000.0
+AC0163,Aravali Logistics,Enterprise,Education,West,1804000.0,25,137,0.524,0.025,1,0,-24.0,True,55,2,2,False,1,0,541000.0
+AC0164,Aravali Infotech,Enterprise,Retail,West,3461000.0,36,277,0.84,-0.007,2,0,71.0,True,342,0,2,False,0,1,1194000.0
+AC0165,Sanchi Infotech,SMB,Education,North,352000.0,17,33,0.398,0.033,6,1,27.0,False,261,1,2,False,0,0,106000.0
+AC0166,Nilgiri Textiles,SMB,Manufacturing,South,277000.0,59,33,0.746,0.046,0,0,42.0,False,194,0,2,False,0,0,83000.0
+AC0167,Sanchi Foods,Mid-market,Healthcare,North,555000.0,11,52,0.827,-0.245,0,0,49.0,False,54,0,3,False,0,0,105000.0
+AC0168,Hampi Motors,Mid-market,Education,South,1533000.0,48,125,0.579,-0.194,0,0,-5.0,True,316,0,3,False,0,0,230000.0
+AC0169,Tejas Motors,SMB,Logistics,North,263000.0,9,24,0.655,0.133,2,0,49.0,False,68,1,1,False,0,0,118000.0
+AC0170,Lothal Retail,Enterprise,Healthcare,South,4481000.0,53,426,0.83,-0.094,0,0,3.0,False,61,0,2,False,0,0,1523000.0
+AC0171,Konark Retail,SMB,IT Services,South,418000.0,55,48,0.324,-0.115,1,0,20.0,False,250,1,3,False,0,0,63000.0
+AC0172,Sarvam Retail,SMB,Logistics,West,169000.0,42,22,0.841,-0.155,2,1,74.0,True,227,0,1,True,0,0,84000.0
+AC0173,Sarvam Retail,SMB,Retail,West,130000.0,31,15,0.675,-0.119,2,0,16.0,True,349,0,2,False,0,0,39000.0
+AC0174,Ganga Infotech,Mid-market,BFSI,West,2097000.0,15,211,0.232,-0.025,6,0,-13.0,False,295,1,1,False,0,0,944000.0
+AC0175,Lothal Finance,SMB,Logistics,South,465000.0,2,46,0.732,0.089,0,0,100.0,True,230,1,2,False,0,0,140000.0
+AC0176,Nilgiri Pharma,SMB,Logistics,East,403000.0,36,35,0.756,0.145,3,1,14.0,False,152,0,2,False,0,0,122000.0
+AC0177,Nilgiri Foods,Mid-market,Education,West,658000.0,3,54,0.768,0.118,1,0,47.0,False,135,0,3,False,0,0,105000.0
+AC0178,Sanchi Foods,Enterprise,Education,South,4273000.0,12,407,0.294,0.011,5,0,35.0,True,56,0,1,False,0,0,1923000.0
+AC0179,Navya Pharma,SMB,Education,South,356000.0,35,32,0.738,0.058,1,0,61.0,False,246,0,1,False,0,0,160000.0
+AC0180,Lothal Textiles,SMB,Education,West,241000.0,71,20,0.495,-0.079,2,1,-9.0,False,231,0,1,False,0,0,108000.0
+AC0181,Vindhya Logistics,SMB,Logistics,East,791000.0,3,60,0.805,0.123,2,0,38.0,False,313,0,2,False,0,1,259000.0
+AC0182,Kaveri Infotech,Enterprise,Education,North,2567000.0,22,194,0.48,0.122,1,0,80.0,False,88,0,2,False,0,0,770000.0
+AC0183,Hampi Infotech,Mid-market,Education,North,435000.0,36,38,0.663,0.064,2,0,36.0,False,169,0,2,False,0,0,130000.0
+AC0184,Sanchi Foods,SMB,Manufacturing,West,377000.0,15,43,0.533,0.044,0,0,39.0,False,297,0,1,False,0,0,170000.0
+AC0185,Sarvam Foods,Enterprise,Healthcare,North,5124000.0,34,473,0.708,0.011,1,0,65.0,False,43,0,1,False,0,0,2306000.0
+AC0186,Sanchi Finance,SMB,Education,North,487000.0,27,43,0.867,-0.148,3,1,-3.0,True,138,0,2,False,0,0,175000.0
+AC0187,Hampi Motors,SMB,IT Services,West,138000.0,63,18,0.588,-0.02,2,0,11.0,False,115,0,2,False,0,0,41000.0
+AC0188,Ganga Textiles,Mid-market,BFSI,West,934000.0,39,86,0.828,0.206,4,0,44.0,True,112,0,3,False,0,0,176000.0
+AC0189,Aravali Infotech,Mid-market,Education,West,1050000.0,39,104,0.262,0.134,3,0,32.0,True,263,2,2,False,0,0,315000.0
+AC0190,Konark Textiles,Mid-market,Healthcare,North,587000.0,55,61,0.89,0.022,1,0,8.0,True,98,0,2,False,0,0,217000.0
+AC0191,Sarvam Motors,SMB,Logistics,South,162000.0,11,18,0.972,0.086,1,0,74.0,True,120,0,2,False,0,1,67000.0
+AC0192,Dhauli Textiles,Enterprise,Logistics,North,1385000.0,15,129,0.787,0.265,2,0,46.0,True,202,1,1,False,0,1,649000.0
+AC0193,Ajanta Textiles,Enterprise,IT Services,South,5319000.0,69,409,0.18,-0.12,6,0,4.0,False,242,0,3,False,1,0,798000.0
+AC0194,Nilgiri Textiles,Mid-market,IT Services,West,1467000.0,66,135,0.717,0.019,2,1,35.0,False,219,1,1,False,0,1,660000.0
+AC0195,Tejas Textiles,SMB,Retail,East,597000.0,14,51,0.482,0.068,1,0,55.0,False,219,0,2,False,0,0,179000.0
+AC0196,Sahyadri Finance,Mid-market,BFSI,South,585000.0,68,47,0.753,0.145,1,0,6.0,True,239,0,2,False,0,1,176000.0
+AC0197,Tejas Retail,SMB,IT Services,South,245000.0,16,24,0.758,-0.003,3,1,9.0,False,204,0,3,False,0,1,38000.0
+AC0198,Kaveri Retail,SMB,Education,East,212000.0,58,23,0.922,0.033,0,0,58.0,True,59,0,1,False,0,0,114000.0
+AC0199,Sarvam Retail,SMB,Education,East,244000.0,51,24,0.869,-0.184,1,0,8.0,False,101,0,1,False,1,0,124000.0
+AC0200,Tejas Logistics,Mid-market,Retail,West,1197000.0,35,103,0.846,0.105,2,0,18.0,True,322,1,2,False,0,1,416000.0
+AC0201,Kaveri Textiles,Enterprise,BFSI,West,6511000.0,50,492,0.539,-0.196,3,1,-53.0,False,129,0,3,False,0,0,977000.0
+AC0202,Sarvam Retail,SMB,Healthcare,East,309000.0,51,28,0.38,0.076,7,0,-3.0,False,219,1,1,False,0,0,139000.0
+AC0203,Sarvam Textiles,Mid-market,BFSI,South,566000.0,50,52,0.64,-0.038,1,0,-3.0,True,251,0,2,False,0,0,170000.0
+AC0204,Ganga Infotech,SMB,Healthcare,East,297000.0,23,28,0.613,0.033,7,1,30.0,False,288,1,2,False,0,0,89000.0
+AC0205,Kaveri Pharma,Mid-market,Education,South,429000.0,51,40,0.663,-0.027,3,0,29.0,False,335,1,2,False,0,0,129000.0
+AC0206,Lothal Pharma,SMB,Education,East,428000.0,61,34,0.775,0.053,2,0,78.0,True,162,2,2,False,0,0,134000.0
+AC0207,Dhauli Pharma,SMB,IT Services,South,290000.0,10,30,0.494,-0.188,4,0,19.0,True,280,0,3,False,0,0,44000.0
+AC0208,Kaveri Retail,Mid-market,Education,North,1474000.0,20,149,0.805,0.036,3,1,48.0,True,34,1,2,False,0,0,483000.0
+AC0209,Tejas Infotech,Enterprise,Manufacturing,South,6314000.0,22,541,0.662,0.07,2,0,77.0,False,167,0,2,False,0,0,1894000.0
+AC0210,Sahyadri Finance,Mid-market,IT Services,West,880000.0,56,80,0.5,-0.209,2,0,52.0,False,122,1,2,False,1,0,264000.0
+AC0211,Hampi Finance,Mid-market,Logistics,South,962000.0,25,97,0.243,-0.056,3,0,-13.0,False,84,0,1,False,0,0,433000.0
+AC0212,Sahyadri Retail,SMB,Healthcare,North,201000.0,30,21,0.537,-0.247,1,0,4.0,False,362,0,2,False,0,0,60000.0
+AC0213,Tejas Foods,SMB,Healthcare,South,181000.0,25,19,0.425,-0.062,1,0,-1.0,True,114,0,2,False,0,0,54000.0
+AC0214,Hampi Finance,Mid-market,Manufacturing,West,1347000.0,46,152,0.762,-0.11,3,0,-10.0,False,282,2,2,False,0,0,412000.0
+AC0215,Ganga Retail,SMB,BFSI,East,335000.0,41,36,0.472,-0.071,2,0,-20.0,False,194,0,2,False,1,0,100000.0
+AC0216,Dhauli Foods,Mid-market,Retail,East,850000.0,3,71,0.57,-0.054,1,0,48.0,True,351,0,3,False,0,0,128000.0
+AC0217,Konark Infotech,SMB,BFSI,South,269000.0,21,23,0.372,0.234,2,0,62.0,False,323,0,3,False,0,0,40000.0
+AC0218,Vindhya Motors,SMB,BFSI,West,222000.0,51,24,0.877,-0.015,1,0,61.0,False,104,1,3,False,0,0,47000.0
+AC0219,Sanchi Logistics,SMB,Education,West,189000.0,34,18,0.623,-0.112,0,0,91.0,False,352,0,3,False,0,0,28000.0
+AC0220,Dhauli Pharma,SMB,Retail,West,294000.0,36,26,0.619,0.158,3,0,29.0,False,99,0,1,True,1,0,132000.0
+AC0221,Lothal Motors,SMB,Healthcare,East,336000.0,61,28,0.834,0.048,7,1,33.0,False,92,1,1,False,0,1,165000.0
+AC0222,Dhauli Textiles,SMB,Education,South,287000.0,66,24,0.467,0.216,0,0,27.0,True,6,1,1,False,0,0,129000.0
+AC0223,Ganga Pharma,SMB,IT Services,West,159000.0,60,16,0.802,-0.04,3,0,9.0,False,191,0,3,False,0,0,28000.0
+AC0224,Aravali Finance,Mid-market,Manufacturing,East,1039000.0,25,93,0.508,0.059,2,0,47.0,True,75,0,1,False,0,0,468000.0
+AC0225,Sanchi Logistics,Mid-market,Education,North,563000.0,10,54,0.679,0.098,1,0,61.0,True,43,1,3,False,0,0,84000.0
+AC0226,Hampi Foods,SMB,Manufacturing,North,297000.0,69,35,0.596,0.101,0,0,53.0,False,201,0,1,False,0,0,134000.0
+AC0227,Hampi Infotech,SMB,BFSI,East,269000.0,42,25,0.589,-0.171,0,0,-13.0,False,129,0,1,False,0,0,121000.0
+AC0228,Ganga Motors,Enterprise,BFSI,North,1415000.0,20,158,0.36,-0.226,2,0,-3.0,True,205,1,1,False,0,0,637000.0
+AC0229,Ajanta Retail,SMB,Healthcare,East,465000.0,33,46,0.811,-0.037,3,0,31.0,False,186,0,1,True,1,0,223000.0
+AC0230,Ganga Textiles,Mid-market,Healthcare,South,1224000.0,31,124,0.522,-0.03,3,1,14.0,False,265,0,1,False,0,0,551000.0
+AC0231,Sanchi Textiles,Mid-market,IT Services,North,1811000.0,2,158,0.974,-0.181,3,1,100.0,False,296,0,1,False,0,0,1018000.0
+AC0232,Ganga Foods,SMB,Logistics,West,474000.0,50,40,0.718,0.011,2,0,5.0,False,226,0,2,False,0,0,142000.0
+AC0233,Konark Motors,Mid-market,Healthcare,West,948000.0,13,83,0.891,-0.002,1,0,15.0,False,183,0,2,False,0,0,351000.0
+AC0234,Tejas Textiles,SMB,Retail,East,343000.0,18,31,0.705,0.163,3,0,29.0,False,194,0,2,False,0,0,103000.0
+AC0235,Kaveri Logistics,Mid-market,BFSI,West,549000.0,28,56,0.803,-0.092,1,1,17.0,False,99,0,1,False,0,0,262000.0
+AC0236,Nilgiri Infotech,Mid-market,IT Services,South,425000.0,64,43,0.625,0.043,1,0,19.0,True,79,0,2,False,0,0,128000.0
+AC0237,Hampi Motors,SMB,IT Services,South,446000.0,18,35,0.612,0.077,2,0,13.0,False,90,0,3,False,0,0,67000.0
+AC0238,Vindhya Retail,Mid-market,Logistics,South,1452000.0,26,147,0.764,0.069,2,0,71.0,False,122,1,1,False,0,0,664000.0
+AC0239,Ganga Retail,SMB,BFSI,West,545000.0,4,52,0.799,-0.187,5,0,2.0,False,34,0,3,False,1,0,95000.0
+AC0240,Sanchi Textiles,SMB,Manufacturing,West,290000.0,71,31,0.756,-0.148,0,0,9.0,False,286,1,3,False,0,0,44000.0
+AC0241,Hampi Motors,Mid-market,Healthcare,East,923000.0,15,69,0.725,0.023,1,0,28.0,False,238,0,1,False,0,0,415000.0
+AC0242,Dhauli Motors,SMB,IT Services,North,339000.0,6,34,0.76,0.004,0,0,36.0,True,98,0,3,False,0,0,53000.0
+AC0243,Ajanta Pharma,Enterprise,Retail,East,5419000.0,64,514,0.377,0.132,5,0,45.0,False,164,0,1,False,0,1,2439000.0
+AC0244,Ganga Textiles,SMB,IT Services,East,520000.0,5,52,0.887,-0.037,0,0,83.0,True,112,1,2,False,0,0,192000.0
+AC0245,Aravali Retail,Enterprise,Healthcare,South,3938000.0,51,348,0.856,-0.11,4,0,43.0,False,159,0,2,False,0,0,1389000.0
+AC0246,Navya Pharma,SMB,Healthcare,West,544000.0,60,60,0.859,-0.045,2,0,42.0,True,65,0,2,False,0,0,193000.0
+AC0247,Sahyadri Pharma,Enterprise,Manufacturing,East,2203000.0,32,181,0.375,0.112,8,1,-7.0,False,98,1,3,False,1,0,330000.0
+AC0248,Aravali Motors,SMB,Logistics,East,332000.0,20,32,0.863,-0.147,2,0,41.0,False,56,0,2,True,1,0,118000.0
+AC0249,Hampi Logistics,Mid-market,Manufacturing,South,1098000.0,24,88,0.907,-0.067,0,0,9.0,False,323,0,3,False,0,1,251000.0
+AC0250,Lothal Foods,SMB,Logistics,West,454000.0,15,46,0.415,0.041,1,0,5.0,False,184,0,1,False,0,0,204000.0
+AC0251,Aravali Logistics,SMB,IT Services,West,147000.0,14,15,0.725,-0.118,1,1,49.0,False,143,0,1,False,0,0,66000.0
+AC0252,Sarvam Pharma,SMB,Retail,South,234000.0,55,24,0.919,0.132,5,0,65.0,False,170,1,2,False,0,0,90000.0
+AC0253,Konark Foods,Enterprise,Manufacturing,West,1865000.0,23,149,0.852,0.147,0,0,54.0,True,268,0,2,False,0,1,654000.0
+AC0254,Ajanta Motors,Enterprise,Retail,North,6651000.0,43,503,0.733,0.178,0,0,18.0,False,128,0,1,False,0,0,2993000.0
+AC0255,Nilgiri Foods,SMB,Education,South,160000.0,23,18,0.617,0.022,1,1,-25.0,False,153,1,2,True,0,0,48000.0
+AC0256,Aravali Logistics,SMB,Manufacturing,East,198000.0,30,23,0.364,0.392,5,0,40.0,False,147,2,1,False,0,0,89000.0
+AC0257,Sanchi Logistics,Enterprise,Manufacturing,North,1640000.0,12,151,0.647,-0.131,3,0,2.0,True,284,1,1,False,0,0,738000.0
+AC0258,Dhauli Textiles,SMB,IT Services,East,317000.0,23,33,0.556,-0.011,3,1,54.0,True,149,0,1,False,0,0,143000.0
+AC0259,Lothal Motors,SMB,Healthcare,West,267000.0,53,29,0.438,0.131,0,0,58.0,False,210,0,2,True,0,0,80000.0
+AC0260,Kaveri Textiles,Mid-market,IT Services,North,625000.0,26,72,0.636,0.001,4,1,-1.0,False,321,0,2,False,1,0,188000.0
+AC0261,Tejas Pharma,SMB,Education,West,255000.0,45,31,1.03,-0.19,1,0,-9.0,False,252,1,3,False,0,0,74000.0
+AC0262,Navya Foods,SMB,Logistics,North,656000.0,31,50,0.719,0.018,7,1,-28.0,False,133,1,3,False,1,0,98000.0
+AC0263,Kaveri Foods,Mid-market,Retail,West,800000.0,2,81,0.778,-0.222,4,0,68.0,False,211,0,1,False,1,0,371000.0
+AC0264,Konark Logistics,SMB,Logistics,West,463000.0,29,54,0.586,0.064,1,0,34.0,False,144,0,1,True,0,0,208000.0
+AC0265,Hampi Retail,SMB,Retail,South,531000.0,34,42,0.707,0.007,1,0,30.0,True,265,1,2,False,0,0,159000.0
+AC0266,Ajanta Finance,Mid-market,Logistics,South,1128000.0,33,99,0.696,0.174,1,0,41.0,False,323,0,2,False,0,0,338000.0
+AC0267,Vindhya Retail,Enterprise,Healthcare,North,2946000.0,65,327,0.847,0.019,1,0,23.0,False,230,0,3,False,0,0,585000.0
+AC0268,Ajanta Logistics,SMB,IT Services,North,150000.0,68,14,0.588,-0.013,1,0,-17.0,True,82,0,1,False,0,0,68000.0
+AC0269,Sahyadri Logistics,SMB,BFSI,West,169000.0,29,17,0.579,0.165,3,1,65.0,False,125,0,1,False,0,0,76000.0
+AC0270,Kaveri Foods,SMB,Healthcare,West,385000.0,60,39,0.489,0.027,3,0,18.0,False,87,0,2,False,1,0,116000.0
+AC0271,Ganga Logistics,SMB,Retail,North,240000.0,12,27,0.679,-0.094,0,0,53.0,False,110,0,1,False,0,0,108000.0
+AC0272,Lothal Pharma,SMB,Logistics,East,395000.0,56,36,0.902,-0.049,4,0,73.0,True,68,0,1,False,0,0,208000.0
+AC0273,Sahyadri Pharma,SMB,Logistics,East,206000.0,25,21,0.592,0.113,1,0,50.0,False,121,1,1,False,0,1,93000.0
+AC0274,Ajanta Motors,SMB,Manufacturing,North,292000.0,27,31,0.693,-0.004,1,0,80.0,False,278,0,1,False,0,0,131000.0
+AC0275,Vindhya Foods,SMB,Logistics,West,302000.0,69,32,0.557,-0.125,2,0,-3.0,True,173,2,1,False,0,0,136000.0
+AC0276,Konark Pharma,Mid-market,BFSI,South,1001000.0,42,112,0.696,-0.093,0,0,9.0,True,273,0,2,False,0,0,300000.0
+AC0277,Konark Retail,SMB,BFSI,South,244000.0,27,21,0.624,0.179,1,0,76.0,True,304,0,1,False,0,0,110000.0
+AC0278,Sarvam Textiles,Mid-market,Manufacturing,East,1288000.0,5,113,0.865,0.206,2,0,58.0,True,225,0,1,False,0,1,654000.0
+AC0279,Nilgiri Pharma,Mid-market,Manufacturing,East,886000.0,13,81,0.81,-0.118,3,0,59.0,False,291,0,2,False,0,0,292000.0
+AC0280,Navya Finance,SMB,BFSI,North,153000.0,16,15,0.7,-0.04,1,0,25.0,False,251,0,1,False,0,0,69000.0
+AC0281,Konark Infotech,SMB,Healthcare,East,306000.0,18,25,0.481,0.056,2,0,14.0,False,316,0,2,True,0,0,92000.0
+AC0282,Sarvam Infotech,SMB,Logistics,West,269000.0,46,30,0.562,-0.078,1,0,22.0,False,303,0,1,True,1,0,121000.0
+AC0283,Sahyadri Finance,SMB,BFSI,North,369000.0,68,31,0.897,0.145,2,0,40.0,True,97,1,1,False,0,1,193000.0
+AC0284,Sarvam Motors,SMB,Education,East,129000.0,40,13,0.929,0.01,1,0,38.0,False,281,0,1,False,0,0,70000.0
+AC0285,Dhauli Finance,SMB,Healthcare,South,336000.0,37,30,0.857,0.0,0,0,-1.0,False,210,1,2,True,0,0,119000.0
+AC0286,Aravali Logistics,Mid-market,Manufacturing,South,898000.0,14,95,0.667,-0.24,3,1,31.0,True,11,2,1,False,0,0,404000.0
+AC0287,Ganga Infotech,Mid-market,Education,East,1533000.0,13,173,0.643,-0.013,1,1,39.0,True,93,0,1,False,0,0,690000.0
+AC0288,Dhauli Retail,SMB,Manufacturing,North,203000.0,10,19,0.471,-0.087,1,0,10.0,True,312,0,2,False,1,0,61000.0
+AC0289,Ganga Foods,SMB,Healthcare,North,232000.0,19,23,0.813,-0.015,2,0,54.0,False,32,0,1,False,1,0,112000.0
+AC0290,Sahyadri Logistics,SMB,Manufacturing,South,388000.0,37,34,0.528,-0.07,1,1,51.0,False,128,0,1,False,0,0,175000.0
+AC0291,Vindhya Retail,SMB,BFSI,North,352000.0,18,30,0.785,0.128,2,0,71.0,False,309,0,1,False,0,0,165000.0
+AC0292,Hampi Foods,Mid-market,Manufacturing,South,959000.0,13,101,0.8,-0.124,1,0,10.0,False,32,0,3,False,0,0,168000.0
+AC0293,Lothal Motors,Enterprise,BFSI,West,3897000.0,25,297,0.599,0.055,1,0,46.0,True,169,0,2,False,0,0,1169000.0
+AC0294,Sanchi Motors,SMB,IT Services,North,686000.0,7,77,0.596,0.022,0,0,50.0,False,256,0,1,False,0,0,309000.0
+AC0295,Tejas Finance,Mid-market,IT Services,South,800000.0,22,63,0.472,-0.186,1,0,-5.0,False,13,0,1,False,1,0,360000.0
+AC0296,Hampi Infotech,SMB,BFSI,West,638000.0,50,57,0.473,-0.109,5,0,-16.0,False,170,0,1,False,1,0,287000.0
+AC0297,Aravali Infotech,SMB,Healthcare,South,226000.0,20,21,0.406,-0.149,1,0,11.0,False,266,0,3,False,0,0,34000.0
+AC0298,Ganga Infotech,Enterprise,Education,North,14549000.0,55,1616,0.868,-0.068,0,0,82.0,True,258,0,1,False,0,0,7408000.0
+AC0299,Ajanta Motors,Mid-market,Healthcare,West,682000.0,61,71,0.746,-0.073,2,0,16.0,True,163,0,1,False,0,0,307000.0
+AC0300,Konark Foods,SMB,BFSI,South,411000.0,43,42,0.725,-0.172,6,0,-15.0,True,26,0,2,False,1,0,123000.0
+AC0301,Ajanta Retail,Mid-market,IT Services,West,1205000.0,36,108,0.6,0.156,2,0,44.0,False,197,1,1,False,0,1,542000.0
+AC0302,Aravali Logistics,SMB,Retail,West,504000.0,36,56,0.445,0.024,2,0,18.0,True,195,0,2,False,0,0,151000.0
+AC0303,Dhauli Finance,Enterprise,BFSI,South,4227000.0,25,379,0.72,-0.158,0,0,61.0,True,103,0,2,False,0,0,1268000.0
+AC0304,Ganga Foods,Enterprise,Retail,North,2688000.0,68,255,0.817,0.026,3,0,38.0,True,98,0,1,False,0,0,1300000.0
+AC0305,Sahyadri Textiles,Enterprise,BFSI,East,3493000.0,55,362,0.802,0.056,2,0,27.0,False,145,0,1,False,0,0,1662000.0
+AC0306,Tejas Pharma,SMB,Retail,South,357000.0,4,33,0.49,0.108,2,0,39.0,True,255,0,2,False,0,0,107000.0
+AC0307,Dhauli Textiles,SMB,Logistics,West,222000.0,62,28,0.384,-0.012,3,1,34.0,False,264,1,2,False,0,0,67000.0
+AC0308,Sarvam Retail,SMB,Retail,East,585000.0,33,46,0.768,-0.113,2,0,27.0,False,187,0,3,False,0,1,93000.0
+AC0309,Sanchi Logistics,Mid-market,Logistics,South,364000.0,42,36,0.351,-0.116,6,0,27.0,False,60,0,3,True,1,0,55000.0
+AC0310,Dhauli Textiles,Mid-market,Healthcare,West,839000.0,3,92,0.898,-0.161,1,0,-11.0,False,171,0,2,False,0,0,314000.0
+AC0311,Navya Infotech,SMB,Retail,East,1780000.0,60,177,0.742,-0.003,1,0,53.0,True,241,0,3,False,0,1,267000.0
+AC0312,Kaveri Motors,SMB,BFSI,West,170000.0,66,16,0.838,-0.093,5,0,50.0,False,351,0,1,False,0,0,84000.0
+AC0313,Sarvam Infotech,SMB,Logistics,North,422000.0,71,43,0.745,0.015,2,0,74.0,False,6,2,2,True,0,0,127000.0
+AC0314,Kaveri Motors,SMB,Healthcare,West,387000.0,28,43,0.689,-0.043,0,0,69.0,False,298,0,1,False,0,0,174000.0
+AC0315,Ganga Pharma,Mid-market,Retail,West,1050000.0,42,84,0.671,0.047,0,0,32.0,False,270,0,2,False,0,0,315000.0
+AC0316,Tejas Logistics,SMB,Education,West,414000.0,26,39,0.605,0.002,1,0,8.0,True,199,0,3,False,0,1,62000.0
+AC0317,Ajanta Motors,SMB,Retail,North,89000.0,41,11,0.73,-0.156,3,0,1.0,False,320,0,3,False,0,0,13000.0
+AC0318,Tejas Finance,Mid-market,Education,South,655000.0,15,54,0.672,-0.064,1,0,25.0,False,215,0,3,False,1,0,98000.0
+AC0319,Tejas Retail,SMB,Manufacturing,East,463000.0,16,43,0.679,-0.192,0,0,16.0,True,84,0,2,False,0,0,139000.0
+AC0320,Lothal Infotech,SMB,IT Services,North,154000.0,39,14,0.391,-0.162,6,0,33.0,True,156,0,1,False,1,0,69000.0
+AC0321,Dhauli Infotech,Mid-market,Logistics,East,930000.0,67,82,0.743,0.055,1,0,91.0,True,238,0,2,False,0,1,279000.0
+AC0322,Sanchi Textiles,SMB,Education,East,292000.0,58,31,0.888,-0.158,3,0,51.0,True,314,0,1,False,0,0,152000.0
+AC0323,Kaveri Pharma,SMB,Logistics,South,158000.0,9,15,0.358,-0.171,5,1,-22.0,False,258,0,1,True,1,0,71000.0
+AC0324,Ajanta Finance,Mid-market,BFSI,South,406000.0,45,35,0.551,-0.013,4,0,38.0,True,208,0,1,False,0,0,183000.0
+AC0325,Nilgiri Pharma,Mid-market,Healthcare,East,1081000.0,6,91,0.453,-0.05,3,0,-30.0,False,293,0,1,False,0,0,486000.0
+AC0326,Navya Retail,Mid-market,Retail,East,541000.0,11,43,0.72,-0.172,3,0,21.0,False,38,1,2,False,0,0,162000.0
+AC0327,Kaveri Finance,SMB,Healthcare,North,264000.0,44,24,0.859,-0.187,1,0,60.0,False,208,1,1,False,0,0,133000.0
+AC0328,Kaveri Textiles,SMB,Retail,East,572000.0,53,50,0.548,0.168,0,0,35.0,False,342,1,3,False,0,0,86000.0
+AC0329,Tejas Logistics,Mid-market,Logistics,West,1487000.0,69,139,0.589,0.033,2,0,30.0,False,255,0,2,False,0,0,446000.0
+AC0330,Nilgiri Retail,SMB,Healthcare,West,437000.0,6,41,0.724,0.078,1,0,35.0,False,305,0,2,False,0,0,131000.0
+AC0331,Vindhya Foods,SMB,IT Services,South,312000.0,5,31,0.453,-0.032,0,0,65.0,False,327,0,1,False,0,0,140000.0
+AC0332,Konark Infotech,Enterprise,Logistics,West,5075000.0,13,482,0.682,-0.109,1,0,39.0,True,166,2,2,False,0,0,1522000.0
+AC0333,Sarvam Logistics,SMB,Healthcare,North,188000.0,47,23,0.637,-0.01,3,0,27.0,True,29,1,1,False,0,1,85000.0
+AC0334,Dhauli Foods,Mid-market,Healthcare,West,1842000.0,9,185,0.807,0.083,1,1,24.0,True,32,0,2,True,0,0,605000.0
+AC0335,Sahyadri Finance,Mid-market,Retail,South,1757000.0,48,163,0.46,0.068,1,0,78.0,False,244,1,3,False,0,0,264000.0
+AC0336,Kaveri Infotech,Mid-market,Education,South,943000.0,50,77,0.7,0.085,3,0,18.0,False,33,1,1,False,0,1,424000.0
+AC0337,Ganga Foods,Enterprise,Education,East,2475000.0,47,238,0.707,-0.05,3,0,22.0,False,215,0,2,False,0,0,742000.0
+AC0338,Konark Foods,SMB,IT Services,East,173000.0,19,21,0.68,0.051,1,0,21.0,False,85,0,1,False,0,0,78000.0
+AC0339,Tejas Pharma,SMB,Retail,South,121000.0,43,13,0.652,-0.063,2,0,19.0,False,53,1,3,False,0,0,18000.0
+AC0340,Ganga Retail,SMB,Manufacturing,North,519000.0,20,58,0.772,-0.089,5,0,45.0,False,154,0,3,False,0,0,84000.0
+AC0341,Dhauli Foods,SMB,Manufacturing,North,708000.0,39,58,0.564,-0.042,4,0,-0.0,False,55,0,3,False,1,0,106000.0
+AC0342,Ajanta Foods,SMB,BFSI,East,337000.0,11,32,0.647,0.06,3,0,60.0,True,197,1,2,True,0,0,101000.0
+AC0343,Kaveri Foods,SMB,Healthcare,North,706000.0,58,71,0.667,0.006,1,0,39.0,False,31,0,3,False,0,0,106000.0
+AC0344,Ajanta Motors,SMB,Logistics,North,403000.0,2,33,0.704,0.038,2,1,41.0,False,160,2,3,False,0,0,60000.0
+AC0345,Tejas Logistics,SMB,Healthcare,North,229000.0,25,21,0.905,-0.081,3,0,43.0,False,299,0,3,False,0,0,52000.0
+AC0346,Sahyadri Retail,Enterprise,Logistics,South,4277000.0,2,322,0.532,0.099,0,0,22.0,True,123,1,3,False,0,0,642000.0
+AC0347,Sahyadri Pharma,SMB,Logistics,East,423000.0,14,47,0.464,0.153,1,0,40.0,False,72,1,1,False,0,0,190000.0
+AC0348,Sanchi Finance,SMB,Education,North,60000.0,30,7,0.581,-0.08,2,0,13.0,True,23,0,1,False,0,0,27000.0
+AC0349,Sarvam Foods,SMB,Logistics,East,344000.0,51,38,0.614,0.1,2,0,50.0,False,313,0,1,False,0,1,155000.0
+AC0350,Sanchi Infotech,Mid-market,IT Services,West,1709000.0,5,163,0.919,0.137,7,0,75.0,False,333,0,2,False,0,1,657000.0
+AC0351,Ajanta Finance,SMB,Education,North,431000.0,41,35,0.655,0.092,1,0,41.0,False,179,0,1,False,0,0,194000.0
+AC0352,Ganga Pharma,SMB,Healthcare,South,253000.0,60,31,0.989,-0.029,1,0,20.0,True,249,0,1,False,0,0,144000.0
+AC0353,Sanchi Pharma,Mid-market,Healthcare,East,1516000.0,47,123,0.744,-0.071,3,0,23.0,False,39,0,2,False,0,1,455000.0
+AC0354,Hampi Textiles,Enterprise,IT Services,North,4639000.0,10,514,0.781,-0.046,2,0,19.0,False,14,0,3,False,0,0,769000.0
+AC0355,Konark Pharma,Mid-market,Logistics,South,1650000.0,45,137,0.834,0.046,4,1,47.0,True,292,0,2,False,0,1,564000.0
+AC0356,Konark Textiles,SMB,Healthcare,West,99000.0,55,14,0.937,-0.077,2,0,35.0,False,47,0,2,False,0,0,39000.0
+AC0357,Hampi Infotech,SMB,Education,West,441000.0,10,45,0.767,0.193,1,0,59.0,False,345,0,1,False,0,1,202000.0
+AC0358,Aravali Infotech,Mid-market,Manufacturing,East,3782000.0,23,291,0.746,-0.127,3,0,8.0,True,147,0,1,False,0,0,1702000.0
+AC0359,Tejas Infotech,Mid-market,Retail,North,1530000.0,67,113,0.641,0.065,2,0,17.0,True,300,0,1,False,0,0,688000.0
+AC0360,Sahyadri Pharma,SMB,BFSI,North,386000.0,5,46,0.904,-0.004,3,0,-9.0,False,215,0,2,False,0,0,145000.0
+AC0361,Lothal Logistics,Enterprise,Healthcare,West,3017000.0,23,230,0.711,0.063,2,0,46.0,True,355,0,2,False,0,0,905000.0
+AC0362,Vindhya Textiles,SMB,Education,East,231000.0,39,23,0.523,-0.111,1,0,26.0,True,181,1,3,False,0,0,35000.0
+AC0363,Lothal Foods,Enterprise,Healthcare,East,2752000.0,63,244,0.745,0.015,1,0,28.0,True,156,0,1,False,0,0,1238000.0
+AC0364,Hampi Logistics,Mid-market,Healthcare,South,754000.0,47,65,0.158,-0.111,7,0,16.0,False,328,0,1,False,1,0,339000.0
+AC0365,Navya Textiles,SMB,Manufacturing,East,285000.0,43,29,0.719,0.03,2,0,53.0,False,281,0,1,False,0,0,128000.0
+AC0366,Tejas Retail,Mid-market,Retail,East,1280000.0,21,99,0.43,0.005,5,0,69.0,False,331,0,1,False,0,0,576000.0
+AC0367,Lothal Foods,Mid-market,Logistics,South,1826000.0,15,150,0.792,0.196,2,0,46.0,True,233,0,3,False,0,1,313000.0
+AC0368,Lothal Foods,SMB,Healthcare,West,605000.0,56,55,0.567,0.003,2,0,78.0,False,219,0,2,False,0,0,182000.0
+AC0369,Kaveri Foods,SMB,Education,East,466000.0,15,39,0.444,-0.126,3,1,6.0,False,94,0,3,False,0,0,70000.0
+AC0370,Ganga Infotech,Enterprise,Education,South,7848000.0,48,592,0.755,-0.111,2,0,20.0,True,331,0,1,False,0,0,3552000.0
+AC0371,Ajanta Pharma,Enterprise,Retail,North,2629000.0,28,191,0.678,0.035,2,0,-5.0,True,126,0,3,False,1,0,394000.0
+AC0372,Sarvam Infotech,Mid-market,Manufacturing,West,497000.0,67,41,0.647,-0.054,3,0,64.0,False,247,1,2,False,0,1,149000.0
+AC0373,Lothal Textiles,SMB,Logistics,West,271000.0,11,23,0.586,0.221,1,0,-7.0,False,218,0,2,False,0,0,81000.0
+AC0374,Kaveri Foods,SMB,BFSI,North,215000.0,39,26,0.818,-0.071,1,0,51.0,False,334,1,1,False,1,0,104000.0
+AC0375,Sanchi Textiles,SMB,Education,South,206000.0,34,24,0.658,-0.146,0,0,3.0,False,218,0,3,False,0,0,31000.0
+AC0376,Navya Foods,Mid-market,Healthcare,East,1394000.0,66,157,0.635,-0.312,3,1,68.0,False,14,0,3,False,1,0,209000.0
+AC0377,Nilgiri Motors,SMB,Manufacturing,North,318000.0,10,31,0.742,-0.09,2,0,54.0,False,154,0,1,False,0,0,143000.0
+AC0378,Lothal Textiles,Mid-market,Retail,North,1601000.0,63,173,0.705,0.059,6,1,58.0,True,241,1,1,True,0,1,720000.0
+AC0379,Konark Foods,SMB,Retail,North,697000.0,30,77,0.353,-0.173,11,2,-33.0,False,266,0,2,False,1,0,209000.0
+AC0380,Kaveri Foods,SMB,Education,East,653000.0,17,51,0.42,-0.234,4,0,68.0,False,26,0,1,False,0,0,294000.0
+AC0381,Sarvam Textiles,SMB,Education,South,95000.0,59,10,0.586,0.097,1,1,25.0,False,298,0,2,False,0,0,28000.0
+AC0382,Sarvam Infotech,Enterprise,Manufacturing,East,1622000.0,69,139,0.581,0.134,3,0,70.0,False,176,1,1,False,0,0,730000.0
+AC0383,Hampi Logistics,SMB,BFSI,West,596000.0,62,60,0.752,-0.179,1,0,43.0,True,359,0,2,False,0,1,179000.0
+AC0384,Hampi Retail,SMB,Healthcare,East,133000.0,71,14,0.789,0.084,2,0,56.0,False,364,0,3,False,0,1,23000.0
+AC0385,Hampi Finance,SMB,Retail,North,217000.0,28,22,0.87,0.245,0,0,17.0,False,50,0,1,True,0,0,111000.0
+AC0386,Lothal Motors,SMB,Education,South,238000.0,24,24,0.868,-0.235,2,0,6.0,False,175,0,1,False,1,0,121000.0
+AC0387,Nilgiri Finance,SMB,Education,South,438000.0,22,38,0.499,-0.092,1,0,-24.0,True,238,0,1,False,0,0,197000.0
+AC0388,Hampi Pharma,Mid-market,Healthcare,South,1692000.0,46,125,0.608,0.036,0,0,52.0,True,53,0,1,False,0,0,761000.0
+AC0389,Ajanta Foods,SMB,Manufacturing,East,348000.0,9,30,0.352,0.272,3,0,55.0,False,359,0,2,False,0,0,104000.0
+AC0390,Navya Finance,Mid-market,Logistics,North,1666000.0,60,140,0.754,-0.014,2,1,35.0,False,164,0,1,False,0,0,753000.0
+AC0391,Sarvam Pharma,Mid-market,Logistics,East,475000.0,66,45,0.547,0.013,0,0,-10.0,False,270,0,2,False,0,0,142000.0
+AC0392,Navya Textiles,SMB,Manufacturing,South,354000.0,31,33,0.551,-0.119,2,0,10.0,False,41,0,3,False,0,0,53000.0
+AC0393,Sanchi Pharma,SMB,Healthcare,South,185000.0,48,21,0.593,-0.105,2,0,25.0,True,305,0,1,False,0,0,83000.0
+AC0394,Kaveri Motors,Mid-market,Education,South,385000.0,67,33,0.457,0.095,0,0,13.0,False,304,1,1,False,0,0,173000.0
+AC0395,Hampi Motors,SMB,Logistics,North,216000.0,6,20,0.594,-0.104,1,0,6.0,False,105,0,2,False,1,0,65000.0
+AC0396,Tejas Infotech,SMB,Education,North,747000.0,22,60,0.608,0.188,0,0,61.0,False,101,0,2,False,0,0,224000.0
+AC0397,Nilgiri Retail,SMB,Logistics,South,364000.0,44,30,0.22,-0.033,7,1,35.0,False,125,1,2,True,1,0,109000.0
+AC0398,Ganga Motors,Mid-market,Logistics,West,1230000.0,31,106,0.689,0.091,3,0,58.0,True,76,0,1,False,0,0,554000.0
+AC0399,Kaveri Motors,Mid-market,Retail,East,386000.0,66,32,0.826,-0.088,0,0,27.0,False,336,0,3,False,0,0,73000.0
+AC0400,Aravali Motors,Enterprise,Retail,South,2536000.0,33,197,0.82,0.134,2,0,69.0,True,269,1,1,False,1,0,1230000.0
+AC0401,Tejas Textiles,SMB,Logistics,West,112000.0,30,11,0.814,-0.091,1,0,25.0,False,118,1,1,False,0,0,54000.0
+AC0402,Sarvam Textiles,SMB,Retail,East,354000.0,37,41,0.698,-0.03,2,1,38.0,True,287,1,1,False,0,0,159000.0
+AC0403,Lothal Infotech,SMB,IT Services,South,224000.0,35,20,0.56,0.003,4,0,36.0,False,169,1,3,False,0,0,34000.0
+AC0404,Navya Foods,SMB,Retail,West,231000.0,25,23,0.664,-0.028,5,0,49.0,True,210,1,1,False,0,1,104000.0
+AC0405,Hampi Foods,Mid-market,Healthcare,East,612000.0,54,66,0.403,-0.011,0,0,12.0,False,86,0,2,False,0,0,184000.0
+AC0406,Kaveri Retail,SMB,Healthcare,South,280000.0,43,23,0.645,-0.213,5,0,-5.0,True,205,0,1,False,0,0,126000.0
+AC0407,Ganga Pharma,SMB,Manufacturing,South,164000.0,36,16,0.348,-0.178,3,0,33.0,True,300,1,3,False,0,0,25000.0
+AC0408,Nilgiri Motors,Enterprise,Logistics,West,4651000.0,19,400,0.333,0.157,7,0,-1.0,False,167,0,1,False,0,0,2093000.0
+AC0409,Navya Retail,SMB,Logistics,South,418000.0,14,39,0.34,-0.068,3,0,24.0,True,303,0,2,False,0,0,125000.0
+AC0410,Kaveri Logistics,Enterprise,Education,North,7453000.0,3,700,0.757,-0.093,3,0,29.0,True,169,1,1,False,0,0,3380000.0
+AC0411,Navya Retail,SMB,Retail,West,365000.0,29,41,0.71,-0.053,1,0,25.0,False,181,0,3,False,0,0,55000.0
+AC0412,Sarvam Pharma,Enterprise,IT Services,East,4737000.0,36,429,0.55,-0.183,1,0,-29.0,False,205,1,1,False,0,0,2132000.0
+AC0413,Konark Finance,Mid-market,Logistics,South,1115000.0,40,83,0.938,-0.06,3,0,35.0,False,313,0,1,False,0,0,606000.0
+AC0414,Tejas Finance,Mid-market,Logistics,North,2049000.0,7,154,0.371,0.043,1,0,69.0,False,99,0,1,False,0,0,922000.0
+AC0415,Lothal Textiles,SMB,IT Services,South,133000.0,13,15,0.703,0.037,2,0,60.0,False,107,0,1,False,0,0,60000.0
+AC0416,Tejas Logistics,Mid-market,Education,North,364000.0,58,29,0.448,-0.011,2,0,-19.0,False,295,0,1,False,0,0,164000.0
+AC0417,Tejas Retail,SMB,Logistics,South,323000.0,68,37,0.615,-0.02,2,0,30.0,False,209,0,1,False,0,0,145000.0
+AC0418,Aravali Textiles,SMB,Healthcare,South,332000.0,60,29,0.707,0.152,0,0,17.0,False,337,0,1,False,0,0,149000.0
+AC0419,Nilgiri Infotech,SMB,IT Services,North,521000.0,43,55,0.833,-0.046,3,1,21.0,False,225,0,1,False,0,0,256000.0
+AC0420,Aravali Finance,SMB,IT Services,West,250000.0,11,29,0.479,-0.056,2,0,6.0,True,89,0,1,False,0,0,112000.0
+AC0421,Aravali Logistics,SMB,IT Services,East,562000.0,55,64,0.864,0.035,3,0,58.0,True,75,0,2,False,0,0,201000.0
+AC0422,Hampi Pharma,SMB,BFSI,East,670000.0,6,68,0.571,-0.035,1,0,81.0,False,146,0,1,False,0,0,301000.0
+AC0423,Navya Foods,SMB,IT Services,North,365000.0,22,42,0.921,-0.149,3,1,49.0,False,128,0,3,False,0,0,86000.0
+AC0424,Ajanta Retail,Mid-market,IT Services,North,877000.0,24,84,0.378,-0.203,6,0,36.0,False,183,1,1,False,0,0,395000.0
+AC0425,Sanchi Foods,Mid-market,IT Services,West,629000.0,24,56,0.931,0.241,1,0,65.0,False,56,0,1,False,0,0,340000.0
+AC0426,Sanchi Finance,SMB,Healthcare,South,310000.0,70,28,0.617,-0.115,3,0,46.0,False,59,0,2,False,0,0,93000.0
+AC0427,Kaveri Foods,Mid-market,Education,West,256000.0,16,26,0.699,-0.148,4,0,39.0,True,57,0,2,False,0,0,77000.0
+AC0428,Vindhya Pharma,SMB,Healthcare,North,149000.0,36,19,0.659,-0.117,5,0,43.0,True,321,0,1,False,0,1,67000.0
+AC0429,Nilgiri Motors,SMB,BFSI,East,123000.0,64,12,0.818,0.001,1,0,-1.0,True,262,1,2,False,0,0,41000.0
+AC0430,Ajanta Textiles,SMB,IT Services,North,680000.0,71,65,0.54,0.004,3,0,-5.0,True,17,0,1,False,0,0,306000.0
+AC0431,Ganga Infotech,SMB,Education,West,459000.0,23,37,0.796,0.206,0,0,56.0,True,328,0,1,False,0,0,217000.0
+AC0432,Vindhya Logistics,SMB,Manufacturing,East,209000.0,2,22,0.473,-0.034,2,0,41.0,False,99,0,1,False,0,0,94000.0
+AC0433,Sanchi Foods,Enterprise,Retail,North,3558000.0,48,258,0.659,-0.012,0,0,65.0,False,364,1,1,False,0,0,1601000.0
+AC0434,Kaveri Textiles,Enterprise,Retail,South,6349000.0,64,516,0.46,-0.093,0,0,48.0,True,137,0,3,False,0,0,952000.0
+AC0435,Nilgiri Logistics,SMB,Retail,East,305000.0,37,36,0.367,0.087,3,0,40.0,False,121,0,2,False,0,0,92000.0
+AC0436,Dhauli Motors,SMB,BFSI,East,109000.0,66,11,0.387,0.02,5,0,40.0,False,7,1,2,False,0,0,33000.0
+AC0437,Dhauli Logistics,Mid-market,Manufacturing,West,474000.0,43,47,0.842,0.015,2,0,79.0,False,233,0,1,False,0,1,235000.0
+AC0438,Konark Infotech,Mid-market,BFSI,North,1347000.0,59,142,0.721,0.136,3,0,22.0,False,331,0,2,False,0,0,404000.0
+AC0439,Vindhya Retail,Mid-market,Education,North,1990000.0,35,164,0.293,0.015,0,0,34.0,True,132,1,1,False,0,0,895000.0
+AC0440,Ajanta Finance,SMB,Education,East,319000.0,54,26,0.454,-0.282,1,0,59.0,True,134,0,2,False,0,0,96000.0
+AC0441,Tejas Finance,Mid-market,Logistics,West,782000.0,25,61,0.701,-0.025,2,0,15.0,True,279,1,2,False,0,0,235000.0
+AC0442,Hampi Retail,SMB,Education,South,381000.0,48,42,0.652,0.047,1,0,11.0,True,281,0,2,False,0,0,114000.0
+AC0443,Ganga Pharma,SMB,Logistics,North,396000.0,12,34,0.476,0.07,0,0,60.0,True,221,0,1,False,0,0,178000.0
+AC0444,Navya Retail,Enterprise,Logistics,North,6132000.0,12,458,0.855,0.042,2,0,85.0,False,76,0,2,False,0,1,2160000.0
+AC0445,Lothal Infotech,SMB,Education,East,531000.0,28,46,0.438,0.179,2,0,52.0,False,248,0,2,False,0,0,159000.0
+AC0446,Sanchi Foods,SMB,Education,West,158000.0,32,20,0.689,0.128,3,0,88.0,False,60,0,2,False,0,0,47000.0
+AC0447,Sahyadri Logistics,Mid-market,IT Services,East,1060000.0,71,91,0.423,0.122,3,0,20.0,False,135,1,2,False,0,0,318000.0
+AC0448,Sanchi Pharma,SMB,Logistics,West,292000.0,65,35,0.732,-0.035,2,1,63.0,False,254,0,2,False,0,0,88000.0
+AC0449,Nilgiri Pharma,Mid-market,Healthcare,North,757000.0,40,62,0.696,0.172,3,0,66.0,False,188,1,2,False,0,0,227000.0
+AC0450,Ajanta Logistics,SMB,Logistics,West,185000.0,53,23,0.549,-0.007,0,0,27.0,False,95,0,1,False,0,0,83000.0
+AC0451,Konark Infotech,SMB,IT Services,South,350000.0,13,37,0.611,-0.052,1,0,5.0,False,263,1,1,False,0,0,157000.0
+AC0452,Sanchi Pharma,Mid-market,Retail,East,902000.0,43,101,0.361,-0.114,7,1,-24.0,False,94,0,2,False,0,0,271000.0
+AC0453,Ajanta Pharma,Mid-market,Retail,North,1321000.0,69,98,0.91,0.048,2,0,26.0,False,213,0,1,False,0,0,700000.0
+AC0454,Konark Finance,SMB,Healthcare,East,1025000.0,34,88,0.921,0.131,0,0,66.0,True,75,0,3,False,0,1,241000.0
+AC0455,Vindhya Logistics,Mid-market,Retail,South,904000.0,45,82,0.391,-0.035,4,0,-6.0,False,255,0,2,False,0,1,271000.0
+AC0456,Sarvam Foods,SMB,Retail,North,354000.0,32,35,0.558,0.098,3,0,11.0,True,313,0,3,False,0,0,53000.0
+AC0457,Ajanta Finance,SMB,IT Services,South,272000.0,44,31,0.517,0.079,3,0,73.0,True,134,0,1,True,0,1,122000.0
+AC0458,Nilgiri Pharma,SMB,Healthcare,East,447000.0,5,37,0.662,0.186,1,0,33.0,False,163,0,1,False,0,0,201000.0
+AC0459,Sahyadri Pharma,SMB,Logistics,South,96000.0,17,10,0.842,0.087,4,0,-5.0,True,221,0,1,False,1,0,48000.0
+AC0460,Ganga Finance,SMB,Retail,East,685000.0,57,72,0.804,-0.141,3,0,20.0,False,12,0,1,False,0,0,327000.0
+AC0461,Nilgiri Pharma,Mid-market,BFSI,East,434000.0,36,37,0.362,0.118,3,0,34.0,True,303,0,1,False,0,0,195000.0
+AC0462,Aravali Infotech,SMB,BFSI,East,503000.0,40,54,0.697,-0.081,2,0,44.0,True,64,0,1,False,0,0,226000.0
+AC0463,Konark Textiles,Mid-market,Manufacturing,East,332000.0,2,31,1.05,0.046,1,0,12.0,True,307,0,1,False,0,0,199000.0
+AC0464,Sarvam Textiles,SMB,Healthcare,West,220000.0,20,26,0.8,-0.07,3,0,8.0,False,141,0,1,False,1,0,105000.0
+AC0465,Ganga Foods,SMB,Manufacturing,West,91000.0,25,12,0.886,-0.257,1,1,8.0,True,141,1,1,False,0,0,47000.0
+AC0466,Sanchi Finance,Mid-market,IT Services,East,357000.0,16,34,0.642,0.061,0,0,61.0,False,255,1,2,False,0,0,107000.0
+AC0467,Sahyadri Retail,SMB,Logistics,West,288000.0,18,25,0.891,-0.009,2,0,62.0,False,9,0,2,False,0,0,107000.0
+AC0468,Aravali Finance,Mid-market,Healthcare,West,399000.0,15,42,0.717,0.13,4,0,78.0,False,267,0,3,False,0,0,60000.0
+AC0469,Hampi Retail,Mid-market,Education,West,549000.0,12,47,0.507,-0.164,2,0,8.0,False,219,0,1,False,0,0,247000.0
+AC0470,Aravali Infotech,Mid-market,Retail,South,1049000.0,5,110,0.93,0.023,0,0,19.0,False,168,2,2,False,0,0,409000.0
+AC0471,Sahyadri Infotech,SMB,BFSI,West,279000.0,60,23,0.491,-0.005,1,0,18.0,False,110,2,1,False,0,0,126000.0
+AC0472,Lothal Infotech,Mid-market,Healthcare,East,1189000.0,32,99,0.598,-0.071,5,0,-13.0,True,278,0,3,True,1,0,178000.0
+AC0473,Sarvam Finance,SMB,Education,East,396000.0,7,37,0.712,-0.072,3,0,-4.0,False,306,0,3,False,0,0,59000.0
+AC0474,Tejas Infotech,SMB,BFSI,South,231000.0,60,28,0.723,0.102,2,1,12.0,True,116,0,1,False,1,0,104000.0
+AC0475,Nilgiri Retail,SMB,Logistics,West,278000.0,51,32,0.772,-0.014,2,0,16.0,True,119,0,1,False,0,0,128000.0
+AC0476,Ganga Textiles,Mid-market,Logistics,East,1190000.0,4,110,0.949,-0.027,3,0,76.0,False,222,0,1,False,0,1,654000.0
+AC0477,Dhauli Infotech,SMB,Healthcare,West,529000.0,47,60,0.424,0.048,2,0,60.0,True,71,0,1,False,0,0,238000.0
+AC0478,Sarvam Finance,Mid-market,Healthcare,East,890000.0,47,72,0.553,-0.078,1,0,54.0,False,249,0,3,False,0,0,134000.0
+AC0479,Konark Retail,Mid-market,Education,North,413000.0,68,34,0.478,-0.126,1,0,38.0,False,356,0,1,False,0,0,186000.0
+AC0480,Ganga Infotech,SMB,Healthcare,South,363000.0,3,34,0.586,-0.143,2,0,-14.0,True,233,1,1,False,0,1,163000.0
+AC0481,Kaveri Textiles,Enterprise,Manufacturing,South,2681000.0,33,207,0.806,-0.218,2,0,1.0,True,105,0,1,False,0,0,1282000.0
+AC0482,Tejas Retail,SMB,Education,North,485000.0,67,39,0.536,-0.038,3,0,3.0,False,41,0,1,True,0,0,218000.0
+AC0483,Navya Motors,Mid-market,Healthcare,West,2026000.0,17,163,0.855,-0.192,2,0,-5.0,False,255,0,1,False,0,0,1018000.0
+AC0484,Ganga Textiles,SMB,Healthcare,East,210000.0,59,25,0.324,0.237,5,0,20.0,False,64,0,1,False,0,0,94000.0
+AC0485,Ajanta Logistics,Mid-market,Retail,North,779000.0,14,66,0.835,0.065,2,0,65.0,True,29,0,3,False,0,1,150000.0
+AC0486,Nilgiri Finance,Mid-market,BFSI,East,881000.0,34,96,0.651,0.305,2,0,56.0,False,86,0,1,False,0,0,396000.0
+AC0487,Sahyadri Retail,SMB,BFSI,West,282000.0,62,30,0.193,-0.111,6,2,-2.0,False,256,0,1,False,1,0,127000.0
+AC0488,Konark Motors,Mid-market,BFSI,East,1449000.0,40,107,0.435,0.071,2,0,55.0,False,63,1,1,False,1,0,652000.0
+AC0489,Ganga Retail,SMB,BFSI,East,331000.0,39,39,0.346,0.026,7,0,22.0,True,36,1,2,False,0,0,99000.0
+AC0490,Sahyadri Textiles,SMB,Education,North,335000.0,71,38,0.624,-0.275,1,1,57.0,False,249,0,1,False,0,0,151000.0
+AC0491,Sanchi Pharma,Enterprise,Logistics,North,1401000.0,36,114,0.923,-0.136,2,0,55.0,False,170,1,1,False,0,0,751000.0
+AC0492,Sarvam Infotech,SMB,Healthcare,West,168000.0,45,17,0.438,-0.314,1,0,-38.0,True,291,0,1,False,0,0,76000.0
+AC0493,Tejas Foods,Mid-market,Education,West,618000.0,45,66,0.774,0.021,3,0,36.0,False,89,0,3,False,0,0,100000.0
+AC0494,Navya Motors,Mid-market,Manufacturing,East,962000.0,26,103,0.611,0.049,3,0,6.0,True,173,1,1,False,0,0,433000.0
+AC0495,Sanchi Textiles,SMB,Healthcare,West,260000.0,23,28,0.872,0.062,5,1,67.0,False,6,1,2,False,0,1,94000.0
+AC0496,Aravali Finance,Mid-market,Education,West,1236000.0,40,131,0.351,0.128,6,0,-16.0,False,74,1,1,False,0,0,556000.0
+AC0497,Konark Retail,SMB,Education,South,237000.0,44,24,0.737,-0.099,1,0,19.0,True,286,0,2,False,0,0,71000.0
+AC0498,Ajanta Motors,SMB,IT Services,West,801000.0,41,65,0.691,0.019,1,0,72.0,True,100,1,1,True,1,0,360000.0
+AC0499,Lothal Finance,Mid-market,Manufacturing,East,805000.0,70,71,0.736,0.16,1,0,70.0,False,308,1,2,False,0,0,242000.0
+AC0500,Dhauli Textiles,SMB,Manufacturing,South,217000.0,57,19,0.73,0.15,0,0,100.0,False,236,0,1,False,0,0,98000.0
+AC0501,Sarvam Retail,SMB,BFSI,South,554000.0,35,60,0.985,0.001,1,0,28.0,True,150,1,1,False,0,1,314000.0
+AC0502,Lothal Retail,SMB,Manufacturing,North,416000.0,10,39,0.564,0.008,3,1,18.0,True,16,0,3,False,1,0,62000.0
+AC0503,Aravali Logistics,SMB,Healthcare,West,538000.0,52,49,0.762,-0.104,1,0,23.0,True,295,1,3,False,0,0,84000.0
+AC0504,Tejas Textiles,SMB,Education,North,539000.0,15,47,0.491,-0.056,3,0,7.0,False,140,0,3,False,0,0,81000.0
+AC0505,Dhauli Logistics,SMB,IT Services,West,177000.0,22,22,1.005,0.026,2,0,79.0,True,358,0,3,False,0,0,49000.0
+AC0506,Sarvam Logistics,SMB,Healthcare,West,252000.0,67,22,0.721,-0.134,1,0,32.0,True,67,0,1,False,0,0,113000.0
+AC0507,Vindhya Pharma,Mid-market,Retail,East,1402000.0,42,150,0.916,0.094,2,0,47.0,False,136,0,1,False,0,0,747000.0
+AC0508,Ganga Infotech,SMB,Education,East,143000.0,26,17,0.842,-0.153,4,1,48.0,True,196,0,1,False,0,0,71000.0
+AC0509,Tejas Foods,Mid-market,Healthcare,South,834000.0,33,95,0.798,0.251,1,0,53.0,False,138,0,2,False,0,0,270000.0
+AC0510,Navya Retail,SMB,Education,North,210000.0,10,23,0.666,-0.145,2,0,13.0,True,54,1,2,False,0,0,63000.0
+AC0511,Lothal Pharma,Mid-market,BFSI,East,1073000.0,52,81,0.578,0.071,0,0,43.0,False,362,0,1,False,0,0,483000.0
+AC0512,Dhauli Pharma,SMB,Education,West,444000.0,28,48,0.428,0.139,2,0,50.0,True,16,0,2,False,0,1,133000.0
+AC0513,Dhauli Retail,SMB,Education,East,249000.0,43,26,0.642,-0.073,1,0,37.0,True,254,0,1,False,0,0,112000.0
+AC0514,Navya Logistics,Enterprise,Manufacturing,North,4719000.0,55,453,0.818,0.077,3,1,49.0,True,266,2,1,False,0,0,2285000.0
+AC0515,Navya Infotech,Mid-market,Logistics,North,550000.0,39,46,0.656,0.002,2,2,45.0,True,39,0,2,False,0,0,165000.0
+AC0516,Vindhya Foods,Mid-market,Education,North,977000.0,19,78,0.755,0.239,3,0,55.0,False,136,0,2,False,0,1,295000.0
+AC0517,Sahyadri Pharma,Mid-market,IT Services,West,1366000.0,21,119,0.591,0.148,1,0,33.0,True,237,1,1,False,0,0,615000.0
+AC0518,Sahyadri Motors,Mid-market,Healthcare,West,1651000.0,39,173,0.404,0.051,3,1,76.0,True,203,1,1,False,0,1,743000.0
+AC0519,Dhauli Pharma,SMB,IT Services,West,629000.0,12,58,0.642,0.144,5,0,79.0,False,248,1,1,False,0,0,283000.0
+AC0520,Konark Infotech,Mid-market,Manufacturing,South,1605000.0,2,143,0.569,0.014,0,0,36.0,True,113,3,1,False,0,0,722000.0
+AC0521,Kaveri Infotech,SMB,Retail,East,448000.0,28,45,0.668,0.009,3,0,1.0,True,149,0,2,False,0,0,134000.0
+AC0522,Kaveri Pharma,SMB,Retail,West,330000.0,5,37,0.332,0.076,4,0,13.0,False,227,0,1,False,0,0,148000.0
+AC0523,Aravali Retail,SMB,Manufacturing,South,620000.0,5,67,0.729,0.087,1,0,47.0,False,332,0,3,False,0,0,93000.0
+AC0524,Sarvam Retail,SMB,Logistics,North,699000.0,66,65,0.577,0.027,2,1,57.0,False,336,0,2,False,0,0,210000.0
+AC0525,Ajanta Foods,SMB,Retail,North,216000.0,55,19,0.521,0.116,0,0,29.0,False,333,0,1,False,0,0,97000.0
+AC0526,Tejas Finance,SMB,Logistics,East,258000.0,14,23,0.601,0.071,2,0,14.0,False,201,1,1,False,0,0,116000.0
+AC0527,Navya Infotech,Mid-market,IT Services,East,1100000.0,23,87,0.442,-0.067,2,0,6.0,False,178,1,1,False,0,0,495000.0
+AC0528,Ganga Foods,Mid-market,IT Services,West,3146000.0,61,348,0.67,0.21,1,0,36.0,False,198,1,1,False,0,0,1416000.0
+AC0529,Konark Retail,SMB,Logistics,West,109000.0,15,12,0.597,-0.037,2,1,97.0,True,150,0,1,False,0,0,49000.0
+AC0530,Nilgiri Motors,SMB,Education,South,354000.0,25,33,0.664,0.115,2,1,30.0,True,135,0,1,False,0,0,159000.0
+AC0531,Tejas Retail,SMB,Retail,North,156000.0,43,19,0.534,-0.001,0,0,32.0,False,11,1,2,False,0,0,47000.0
+AC0532,Navya Retail,SMB,Retail,South,581000.0,32,51,0.668,-0.045,2,1,59.0,False,200,0,3,False,0,0,87000.0
+AC0533,Ajanta Retail,Mid-market,BFSI,South,1476000.0,65,142,0.758,-0.059,4,0,19.0,False,179,0,1,False,0,0,670000.0
+AC0534,Kaveri Retail,Mid-market,Manufacturing,East,824000.0,39,66,0.587,-0.271,1,0,44.0,True,354,0,1,False,0,0,371000.0
+AC0535,Sarvam Finance,SMB,Manufacturing,South,205000.0,42,19,0.719,0.009,1,1,24.0,True,98,0,2,False,0,0,62000.0
+AC0536,Navya Finance,Mid-market,Education,South,1946000.0,39,200,0.522,0.052,1,0,32.0,False,78,1,2,False,0,0,584000.0
+AC0537,Lothal Pharma,SMB,Education,North,812000.0,2,75,0.284,-0.042,6,1,-23.0,True,285,1,2,False,0,0,244000.0
+AC0538,Navya Textiles,SMB,Healthcare,West,311000.0,56,37,0.233,-0.08,9,2,15.0,False,215,2,2,False,1,0,93000.0
+AC0539,Nilgiri Logistics,SMB,Logistics,East,260000.0,49,31,0.515,-0.016,2,0,19.0,False,209,0,1,False,0,0,117000.0
+AC0540,Sarvam Foods,Mid-market,Healthcare,North,1014000.0,8,91,0.788,0.175,2,0,46.0,False,21,1,1,False,0,0,476000.0
+AC0541,Navya Finance,Mid-market,Healthcare,North,1294000.0,15,111,0.87,0.102,6,1,66.0,False,21,1,2,False,0,0,466000.0
+AC0542,Sanchi Foods,SMB,Logistics,West,306000.0,19,30,0.532,-0.093,1,0,44.0,False,336,0,1,False,0,0,138000.0
+AC0543,Hampi Finance,SMB,IT Services,West,394000.0,67,32,0.768,-0.025,1,1,50.0,False,156,0,1,False,0,0,181000.0
+AC0544,Sarvam Logistics,Mid-market,Logistics,West,1017000.0,67,78,0.725,0.025,2,0,14.0,False,107,1,1,False,0,0,458000.0
+AC0545,Sarvam Motors,Mid-market,Logistics,East,1504000.0,65,114,0.458,0.007,5,1,47.0,False,12,0,3,False,0,0,226000.0
+AC0546,Tejas Textiles,Mid-market,BFSI,West,1401000.0,71,153,0.768,0.145,3,0,46.0,False,28,1,2,False,0,0,433000.0
+AC0547,Konark Infotech,SMB,Healthcare,West,282000.0,56,24,0.529,0.138,2,0,-13.0,False,142,0,1,False,0,0,127000.0
+AC0548,Sahyadri Foods,Enterprise,Logistics,South,3879000.0,15,294,0.841,-0.279,1,1,50.0,True,183,0,2,False,0,0,1340000.0
+AC0549,Sarvam Logistics,Mid-market,Retail,South,319000.0,28,27,0.913,0.069,0,0,48.0,False,40,0,3,False,0,0,74000.0
+AC0550,Nilgiri Retail,Mid-market,Education,North,1296000.0,14,129,0.828,-0.165,3,0,-7.0,False,29,0,2,False,1,0,440000.0
+AC0551,Nilgiri Infotech,SMB,Logistics,North,287000.0,68,28,0.744,0.08,1,0,67.0,False,127,0,1,False,0,0,129000.0
+AC0552,Dhauli Motors,SMB,Education,North,668000.0,32,70,0.66,0.145,0,0,23.0,False,57,1,1,False,0,0,301000.0
+AC0553,Ganga Textiles,Mid-market,Healthcare,South,847000.0,23,66,0.791,-0.125,0,0,7.0,False,289,0,3,False,0,0,145000.0
+AC0554,Konark Foods,Mid-market,IT Services,South,532000.0,30,62,0.461,-0.127,2,0,-27.0,False,364,1,3,False,1,0,80000.0
+AC0555,Hampi Motors,SMB,Retail,East,494000.0,8,39,0.786,-0.039,3,0,48.0,False,80,0,2,False,0,0,157000.0
+AC0556,Nilgiri Logistics,Enterprise,Healthcare,East,2673000.0,37,198,0.824,-0.161,2,2,-14.0,True,13,0,1,False,0,0,1302000.0
+AC0557,Lothal Motors,SMB,Education,East,268000.0,63,30,0.961,0.133,1,0,63.0,False,100,1,2,False,0,0,109000.0
+AC0558,Dhauli Retail,SMB,IT Services,East,221000.0,64,21,0.659,0.009,1,0,24.0,False,322,0,1,False,0,0,99000.0
+AC0559,Navya Motors,Mid-market,Retail,North,570000.0,26,63,0.662,-0.165,5,1,23.0,False,191,2,2,False,0,0,171000.0
+AC0560,Kaveri Foods,SMB,Healthcare,South,659000.0,23,65,0.765,0.056,3,0,28.0,True,276,0,1,False,0,1,301000.0
+AC0561,Navya Pharma,Mid-market,Healthcare,North,1333000.0,53,151,0.784,-0.077,2,0,43.0,False,105,0,2,False,0,0,422000.0
+AC0562,Ajanta Foods,SMB,Education,South,367000.0,17,41,0.596,-0.209,4,0,10.0,True,329,0,2,False,0,0,110000.0
+AC0563,Ajanta Logistics,SMB,Manufacturing,North,244000.0,24,28,0.623,0.154,2,0,100.0,True,86,0,2,False,0,0,73000.0
+AC0564,Nilgiri Finance,Mid-market,Healthcare,East,450000.0,14,47,0.441,-0.051,2,0,-11.0,True,111,0,1,False,0,0,202000.0
+AC0565,Hampi Textiles,SMB,Education,South,220000.0,33,24,0.737,-0.242,1,0,13.0,True,9,0,1,False,0,0,99000.0
+AC0566,Ganga Retail,Enterprise,Manufacturing,South,934000.0,33,95,0.751,-0.164,3,0,12.0,True,310,0,3,False,0,0,141000.0
+AC0567,Ajanta Textiles,Mid-market,Education,North,1450000.0,61,140,0.733,-0.199,0,0,-10.0,False,148,0,1,False,0,0,652000.0
+AC0568,Sanchi Finance,Mid-market,Logistics,South,888000.0,14,68,0.552,0.046,1,0,35.0,True,246,0,1,False,0,1,400000.0
+AC0569,Lothal Retail,Enterprise,IT Services,North,1614000.0,13,165,0.466,0.063,3,0,35.0,True,109,0,2,True,1,0,484000.0
+AC0570,Vindhya Pharma,SMB,Manufacturing,West,252000.0,32,29,0.699,0.081,2,1,25.0,False,78,0,1,False,1,0,113000.0
+AC0571,Nilgiri Motors,Mid-market,Education,North,475000.0,55,40,0.682,0.206,1,0,100.0,False,8,0,3,False,0,0,71000.0
+AC0572,Sahyadri Retail,SMB,Logistics,North,525000.0,49,41,0.233,-0.084,8,1,-65.0,False,67,0,1,False,1,0,236000.0
+AC0573,Hampi Logistics,SMB,Retail,East,200000.0,47,18,0.358,-0.285,9,3,31.0,False,46,0,2,False,0,0,60000.0
+AC0574,Vindhya Finance,SMB,Retail,South,365000.0,31,31,0.774,0.151,3,2,23.0,False,166,1,2,False,0,0,114000.0
+AC0575,Sahyadri Finance,SMB,Healthcare,North,297000.0,41,30,0.273,0.025,2,0,31.0,True,342,0,3,False,0,0,45000.0
+AC0576,Kaveri Textiles,SMB,Education,West,194000.0,71,19,0.559,0.003,5,0,-0.0,False,75,1,1,False,0,0,87000.0
+AC0577,Sahyadri Finance,Enterprise,BFSI,West,2649000.0,7,241,0.783,0.138,1,0,23.0,True,274,1,2,False,0,0,839000.0
+AC0578,Vindhya Logistics,Mid-market,Healthcare,North,1054000.0,4,95,0.724,-0.114,3,1,46.0,False,211,0,2,False,0,0,316000.0
+AC0579,Ajanta Foods,Mid-market,IT Services,East,1322000.0,4,128,0.839,-0.098,1,0,67.0,False,20,1,2,True,0,1,455000.0
+AC0580,Tejas Finance,Mid-market,IT Services,West,2160000.0,21,179,0.596,-0.152,4,0,-1.0,False,265,0,2,False,0,0,648000.0
+AC0581,Tejas Finance,Mid-market,Retail,North,1531000.0,56,138,0.861,-0.042,2,1,72.0,True,76,0,1,False,0,1,774000.0
+AC0582,Ajanta Infotech,SMB,Logistics,North,291000.0,29,29,0.379,-0.034,3,0,31.0,True,155,0,1,False,0,0,131000.0
+AC0583,Tejas Logistics,SMB,BFSI,South,353000.0,12,29,0.614,0.051,1,1,47.0,False,272,0,1,False,0,0,159000.0
+AC0584,Ajanta Pharma,Mid-market,BFSI,East,1009000.0,34,90,0.799,-0.081,4,2,5.0,False,225,0,1,False,0,0,479000.0
+AC0585,Kaveri Finance,Enterprise,Healthcare,North,9877000.0,5,923,0.363,0.181,5,0,-17.0,False,194,1,1,False,0,0,4445000.0
+AC0586,Aravali Foods,Enterprise,Manufacturing,South,3762000.0,20,366,0.808,0.036,3,0,63.0,True,38,0,1,False,0,0,1802000.0
+AC0587,Dhauli Foods,SMB,Education,East,511000.0,36,51,0.801,0.061,1,0,33.0,False,173,0,2,False,0,0,166000.0
+AC0588,Ganga Motors,SMB,Manufacturing,East,261000.0,27,25,0.462,0.026,0,0,7.0,False,73,0,1,True,0,0,117000.0
+AC0589,Hampi Foods,Enterprise,Healthcare,North,2974000.0,15,223,0.281,-0.007,5,0,78.0,True,142,0,1,False,0,0,1338000.0
+AC0590,Kaveri Motors,Mid-market,Manufacturing,West,1433000.0,28,112,0.766,0.09,2,0,53.0,True,209,1,1,False,0,0,656000.0
+AC0591,Nilgiri Retail,SMB,Logistics,North,317000.0,16,34,0.711,-0.031,3,0,51.0,True,363,0,2,False,0,0,95000.0
+AC0592,Nilgiri Infotech,SMB,Healthcare,West,748000.0,18,60,0.246,-0.256,6,0,30.0,False,144,0,2,False,0,0,224000.0
+AC0593,Lothal Pharma,SMB,Manufacturing,West,113000.0,50,15,0.712,0.018,0,0,6.0,True,186,0,1,True,0,1,51000.0
+AC0594,Sahyadri Infotech,SMB,BFSI,East,386000.0,45,36,0.93,0.006,0,0,94.0,False,325,0,2,False,0,0,150000.0
+AC0595,Ajanta Finance,Mid-market,BFSI,East,2372000.0,2,188,0.49,0.282,3,0,16.0,True,213,0,1,False,0,0,1067000.0
+AC0596,Tejas Motors,Mid-market,Logistics,East,1731000.0,65,137,0.721,-0.101,6,0,12.0,False,153,0,1,False,0,1,779000.0
+AC0597,Nilgiri Retail,SMB,Retail,North,307000.0,51,33,0.735,-0.079,5,0,32.0,False,329,2,2,False,0,0,92000.0
+AC0598,Sahyadri Logistics,Enterprise,BFSI,South,3473000.0,45,283,0.381,-0.048,11,1,6.0,True,164,0,3,False,0,0,521000.0
+AC0599,Lothal Textiles,Enterprise,BFSI,East,5232000.0,57,436,0.202,0.103,4,0,31.0,True,118,0,2,False,0,0,1570000.0
+AC0600,Hampi Logistics,SMB,Logistics,East,302000.0,11,26,0.512,-0.032,2,0,34.0,True,150,0,1,False,0,0,136000.0
+AC0601,Sanchi Logistics,Mid-market,Education,East,1907000.0,16,167,0.705,0.035,3,0,69.0,False,335,1,2,False,0,0,572000.0
+AC0602,Lothal Textiles,SMB,Education,North,344000.0,8,37,0.64,-0.102,4,0,48.0,False,337,0,2,False,0,0,103000.0
+AC0603,Sarvam Finance,Mid-market,IT Services,North,656000.0,55,61,0.794,-0.059,3,0,34.0,False,69,1,1,False,0,0,310000.0
+AC0604,Sahyadri Infotech,Mid-market,Logistics,East,976000.0,55,106,0.575,0.095,3,1,25.0,True,303,0,1,False,0,1,439000.0
+AC0605,Sanchi Foods,SMB,Healthcare,North,465000.0,51,39,0.675,0.03,0,0,20.0,True,96,1,1,False,0,0,209000.0
+AC0606,Sarvam Motors,SMB,IT Services,South,383000.0,12,38,0.612,0.172,3,0,31.0,False,189,0,2,False,0,0,115000.0
+AC0607,Konark Finance,Enterprise,Education,South,6966000.0,14,546,0.75,-0.109,3,0,51.0,True,104,1,3,False,0,0,1045000.0
+AC0608,Sahyadri Finance,SMB,Manufacturing,East,255000.0,6,23,0.339,0.309,5,0,-15.0,False,190,0,2,False,1,0,76000.0
+AC0609,Sanchi Foods,Mid-market,Manufacturing,East,2095000.0,52,183,0.819,0.037,1,0,27.0,False,334,0,3,False,0,0,387000.0
+AC0610,Sarvam Logistics,Mid-market,Education,West,1232000.0,3,104,0.624,0.212,2,1,31.0,False,56,0,1,False,1,0,554000.0
+AC0611,Vindhya Retail,Enterprise,Education,East,2952000.0,48,261,0.434,0.153,2,0,39.0,False,354,1,2,False,0,0,886000.0
+AC0612,Navya Infotech,SMB,Manufacturing,South,185000.0,42,21,0.824,0.154,1,0,46.0,False,278,0,1,False,0,0,90000.0
+AC0613,Ajanta Textiles,Mid-market,IT Services,East,618000.0,34,54,0.344,-0.127,1,0,-2.0,True,282,0,2,False,0,0,185000.0
+AC0614,Kaveri Motors,SMB,BFSI,South,257000.0,23,28,0.674,0.043,0,0,8.0,True,273,1,1,False,0,1,116000.0
+AC0615,Vindhya Logistics,SMB,Logistics,West,361000.0,14,33,0.679,-0.009,5,0,22.0,True,151,0,1,True,1,0,162000.0
+AC0616,Sanchi Motors,Mid-market,IT Services,North,931000.0,31,76,0.784,0.146,2,0,61.0,True,26,2,1,False,0,0,435000.0
+AC0617,Aravali Foods,SMB,IT Services,East,734000.0,55,74,0.186,0.221,6,1,43.0,False,136,0,1,False,0,0,330000.0
+AC0618,Aravali Infotech,Mid-market,Retail,North,1103000.0,64,103,0.461,-0.019,3,0,-16.0,True,192,0,2,False,0,0,331000.0
+AC0619,Sarvam Motors,Enterprise,Logistics,East,4527000.0,61,500,0.834,-0.077,1,0,6.0,True,79,0,2,False,0,0,1547000.0
+AC0620,Ganga Finance,SMB,Retail,North,487000.0,66,40,0.762,0.059,7,0,43.0,False,68,0,1,False,0,0,222000.0
+AC0621,Hampi Finance,SMB,Manufacturing,South,573000.0,61,64,0.18,-0.054,6,1,20.0,True,271,1,2,False,0,0,172000.0
+AC0622,Nilgiri Pharma,Enterprise,Education,South,2080000.0,19,162,0.494,0.005,0,0,-1.0,True,119,0,1,False,0,0,936000.0
+AC0623,Sahyadri Logistics,SMB,BFSI,South,133000.0,23,15,0.612,-0.087,2,0,25.0,True,65,0,1,False,0,1,60000.0
+AC0624,Navya Motors,Enterprise,Retail,North,2713000.0,31,259,0.276,-0.037,6,0,6.0,False,221,0,1,False,1,0,1221000.0
+AC0625,Navya Motors,SMB,BFSI,South,203000.0,17,21,0.751,0.204,4,0,46.0,True,335,1,1,False,0,0,91000.0
+AC0626,Ajanta Foods,SMB,Logistics,South,113000.0,55,14,0.763,0.068,2,0,34.0,True,258,0,2,False,0,1,35000.0
+AC0627,Tejas Pharma,SMB,Healthcare,East,292000.0,41,33,0.672,-0.032,1,0,44.0,True,296,0,1,False,0,0,131000.0
+AC0628,Lothal Infotech,SMB,IT Services,East,184000.0,51,17,0.342,0.114,10,0,16.0,False,350,0,1,False,0,0,83000.0
+AC0629,Sahyadri Textiles,SMB,Logistics,North,549000.0,29,56,0.741,-0.139,1,0,42.0,False,202,1,2,False,0,0,165000.0
+AC0630,Navya Finance,SMB,Healthcare,West,563000.0,19,62,0.596,-0.045,2,1,36.0,True,357,0,2,False,0,0,169000.0
+AC0631,Kaveri Pharma,SMB,Manufacturing,North,365000.0,21,39,0.821,-0.181,3,1,21.0,True,200,0,1,False,0,0,177000.0
+AC0632,Kaveri Logistics,SMB,Retail,West,270000.0,27,28,0.761,0.097,0,0,63.0,True,104,0,2,False,0,0,82000.0
+AC0633,Sahyadri Textiles,SMB,IT Services,North,318000.0,51,31,0.519,0.017,2,0,-24.0,False,297,1,1,False,0,0,143000.0
+AC0634,Sanchi Infotech,Mid-market,Manufacturing,North,1136000.0,34,86,0.64,-0.19,3,1,-46.0,False,271,0,2,False,1,0,341000.0
+AC0635,Aravali Foods,SMB,BFSI,West,307000.0,56,27,0.716,-0.23,2,0,-14.0,False,261,0,1,False,0,0,138000.0
+AC0636,Lothal Foods,Enterprise,BFSI,West,9838000.0,52,968,0.625,0.024,1,0,9.0,True,172,0,1,False,0,0,4427000.0
+AC0637,Nilgiri Infotech,SMB,IT Services,East,231000.0,6,26,0.989,0.095,0,0,53.0,True,149,0,1,False,0,0,132000.0
+AC0638,Sahyadri Motors,SMB,Logistics,West,245000.0,5,22,0.493,0.046,3,0,16.0,True,133,0,2,False,0,0,74000.0
+AC0639,Dhauli Motors,SMB,Manufacturing,West,243000.0,61,27,0.574,0.008,1,0,29.0,True,288,0,2,False,0,0,73000.0
+AC0640,Ajanta Foods,SMB,BFSI,South,689000.0,8,54,0.765,-0.006,1,0,39.0,False,261,1,1,False,0,0,315000.0
+AC0641,Ganga Pharma,SMB,Education,South,302000.0,63,28,0.441,0.088,3,0,-3.0,True,26,1,2,False,0,1,91000.0
+AC0642,Konark Motors,SMB,Healthcare,North,181000.0,9,19,0.907,0.02,3,0,36.0,True,238,1,1,False,0,0,96000.0
+AC0643,Ajanta Textiles,SMB,Logistics,West,537000.0,47,44,0.626,-0.005,3,1,14.0,False,351,0,1,False,0,0,242000.0
+AC0644,Sanchi Infotech,SMB,BFSI,West,269000.0,17,26,0.685,-0.227,0,0,42.0,False,42,0,1,False,0,0,121000.0
+AC0645,Sahyadri Pharma,SMB,Education,North,229000.0,9,22,0.672,-0.197,4,0,50.0,False,67,1,3,False,1,0,34000.0
+AC0646,Sarvam Motors,SMB,Healthcare,East,76000.0,14,9,0.76,-0.043,1,0,23.0,False,18,0,2,False,0,1,23000.0
+AC0647,Kaveri Finance,SMB,Education,West,188000.0,30,18,0.89,-0.12,1,0,32.0,False,227,0,2,False,0,0,70000.0
+AC0648,Lothal Infotech,Mid-market,Education,East,651000.0,27,54,0.646,0.097,1,0,54.0,False,32,3,1,False,0,0,293000.0
+AC0649,Vindhya Retail,SMB,BFSI,North,274000.0,57,29,0.858,0.129,2,0,41.0,True,196,0,2,False,0,0,97000.0
+AC0650,Hampi Finance,SMB,Healthcare,South,240000.0,34,20,0.795,0.092,1,1,50.0,True,288,0,2,False,0,0,77000.0
+AC0651,Tejas Foods,SMB,Retail,South,315000.0,32,28,0.862,0.115,1,0,54.0,False,166,0,3,True,0,0,65000.0
+AC0652,Navya Infotech,SMB,Education,South,328000.0,53,30,0.739,0.012,2,2,34.0,True,198,2,3,False,0,0,49000.0
+AC0653,Sarvam Foods,Mid-market,IT Services,North,892000.0,49,94,0.48,-0.016,3,0,6.0,True,63,0,1,False,0,0,401000.0
+AC0654,Tejas Finance,SMB,Retail,South,95000.0,49,13,0.791,-0.043,5,0,28.0,True,91,1,1,False,0,0,45000.0
+AC0655,Kaveri Textiles,Enterprise,IT Services,East,1221000.0,40,133,0.922,-0.001,3,0,68.0,True,361,1,1,False,0,1,654000.0
+AC0656,Sanchi Textiles,SMB,Logistics,West,236000.0,9,21,0.937,-0.033,0,0,69.0,False,342,0,2,False,0,0,93000.0
+AC0657,Sanchi Infotech,SMB,Healthcare,South,190000.0,12,23,0.719,0.221,3,1,84.0,True,13,0,1,False,0,0,85000.0
+AC0658,Kaveri Motors,Enterprise,Manufacturing,East,3830000.0,52,289,0.331,-0.063,4,0,25.0,False,283,3,3,False,0,0,574000.0
+AC0659,Sanchi Infotech,Mid-market,Healthcare,West,1028000.0,67,104,0.27,-0.022,7,1,-16.0,False,96,1,1,False,1,0,463000.0
+AC0660,Tejas Retail,SMB,Education,East,1092000.0,40,122,0.833,0.081,4,0,76.0,True,102,0,1,False,0,0,537000.0
+AC0661,Sarvam Foods,Mid-market,Logistics,West,730000.0,43,55,0.879,0.187,1,0,46.0,True,28,0,3,False,0,0,157000.0
+AC0662,Lothal Foods,SMB,Education,South,378000.0,34,43,0.702,-0.068,6,0,69.0,True,259,1,1,False,0,0,170000.0
+AC0663,Vindhya Logistics,SMB,Education,West,204000.0,38,18,0.9,-0.121,0,0,38.0,True,24,0,1,False,0,0,107000.0
+AC0664,Aravali Motors,SMB,Retail,North,137000.0,12,16,0.646,0.014,1,0,69.0,False,304,1,1,False,0,0,62000.0
+AC0665,Sahyadri Motors,SMB,Healthcare,North,482000.0,47,41,0.602,-0.062,0,0,30.0,False,359,1,1,False,0,0,217000.0
+AC0666,Nilgiri Logistics,SMB,BFSI,East,568000.0,10,45,0.874,0.035,1,0,83.0,True,67,1,3,False,0,0,120000.0
+AC0667,Sarvam Logistics,SMB,Retail,South,669000.0,48,54,0.727,-0.021,1,0,73.0,False,127,0,2,False,0,0,201000.0
+AC0668,Sahyadri Pharma,Mid-market,Education,South,380000.0,54,32,0.476,-0.074,3,0,-5.0,False,265,0,1,False,0,0,171000.0
+AC0669,Tejas Motors,SMB,BFSI,South,259000.0,41,23,0.396,0.193,6,1,26.0,False,287,0,2,False,0,0,78000.0
+AC0670,Tejas Pharma,Mid-market,IT Services,West,1858000.0,57,196,0.811,0.012,1,0,28.0,False,149,0,1,False,0,1,893000.0
+AC0671,Dhauli Retail,SMB,Education,North,372000.0,19,34,0.673,0.093,2,0,47.0,True,226,1,1,False,0,0,167000.0
+AC0672,Kaveri Logistics,SMB,Healthcare,North,567000.0,17,60,0.406,-0.29,4,0,-32.0,False,7,0,2,False,1,0,170000.0
+AC0673,Dhauli Foods,SMB,Retail,West,472000.0,35,44,0.753,0.112,1,0,63.0,False,244,0,1,False,0,0,213000.0
+AC0674,Sahyadri Logistics,Mid-market,Retail,North,1727000.0,54,190,0.938,-0.063,2,0,45.0,False,82,0,1,False,0,0,939000.0
+AC0675,Tejas Infotech,SMB,Retail,South,313000.0,32,26,0.183,-0.043,4,0,-28.0,False,96,0,1,True,1,0,141000.0
+AC0676,Tejas Infotech,SMB,IT Services,West,375000.0,30,33,0.838,0.059,3,0,50.0,False,69,0,1,False,0,0,185000.0
+AC0677,Sahyadri Retail,SMB,Manufacturing,North,151000.0,54,19,0.652,-0.153,3,0,60.0,False,309,0,2,True,1,0,45000.0
+AC0678,Vindhya Motors,SMB,Retail,West,514000.0,26,45,0.283,-0.237,5,0,13.0,False,284,1,2,False,0,0,154000.0
+AC0679,Sahyadri Pharma,Enterprise,Education,West,4456000.0,9,481,0.805,-0.034,3,1,43.0,False,178,0,3,False,0,0,791000.0
+AC0680,Tejas Pharma,SMB,Education,South,548000.0,22,55,0.526,-0.126,2,2,32.0,True,187,0,1,False,0,0,247000.0
+AC0681,Dhauli Retail,Mid-market,Manufacturing,North,914000.0,38,72,0.757,-0.146,2,1,-7.0,False,99,0,1,False,0,0,415000.0
+AC0682,Kaveri Motors,Mid-market,BFSI,North,1395000.0,20,118,0.789,-0.168,2,0,-1.0,False,24,1,3,False,0,0,236000.0
+AC0683,Vindhya Textiles,SMB,IT Services,East,194000.0,64,24,0.634,-0.036,0,0,50.0,True,283,0,1,False,0,0,87000.0
+AC0684,Sarvam Motors,SMB,Education,East,187000.0,35,19,0.615,-0.008,2,0,34.0,False,340,0,1,False,0,0,84000.0
+AC0685,Vindhya Logistics,Mid-market,Manufacturing,North,1522000.0,13,113,0.439,0.095,5,0,79.0,True,322,3,1,False,1,0,685000.0
+AC0686,Ajanta Foods,SMB,Retail,West,1497000.0,7,126,0.899,0.068,1,0,75.0,False,342,1,1,False,0,1,786000.0
+AC0687,Dhauli Infotech,SMB,Healthcare,North,301000.0,13,30,0.816,0.117,1,0,58.0,False,288,0,2,False,0,0,100000.0
+AC0688,Kaveri Pharma,SMB,Retail,North,150000.0,40,17,0.46,-0.118,2,0,-18.0,False,321,1,1,False,1,0,68000.0
+AC0689,Konark Retail,SMB,IT Services,South,496000.0,18,39,0.783,0.06,0,0,9.0,False,74,0,3,False,0,0,83000.0
+AC0690,Konark Pharma,SMB,Healthcare,North,326000.0,28,30,0.591,-0.004,1,0,43.0,False,233,0,1,False,0,0,147000.0
+AC0691,Ganga Logistics,SMB,IT Services,West,191000.0,51,17,0.674,-0.023,0,0,-2.0,False,350,0,1,False,0,0,86000.0
+AC0692,Tejas Infotech,SMB,Education,West,558000.0,58,50,0.578,0.082,2,0,36.0,True,302,0,3,True,0,0,84000.0
+AC0693,Kaveri Infotech,SMB,Logistics,East,174000.0,45,18,0.457,-0.052,0,0,5.0,False,294,0,1,False,0,0,78000.0
+AC0694,Sarvam Retail,Mid-market,BFSI,South,439000.0,42,41,0.593,0.226,2,0,62.0,True,116,0,1,False,0,0,198000.0
+AC0695,Kaveri Retail,Mid-market,Logistics,West,782000.0,60,85,0.944,-0.077,2,0,42.0,False,216,0,1,False,0,0,428000.0
+AC0696,Konark Infotech,SMB,Manufacturing,East,296000.0,26,26,0.521,-0.07,3,0,14.0,True,263,0,2,False,0,0,89000.0
+AC0697,Sanchi Motors,SMB,Manufacturing,West,223000.0,25,24,0.264,0.106,7,0,9.0,True,325,1,3,False,1,0,33000.0
+AC0698,Sahyadri Finance,SMB,Retail,South,366000.0,39,39,0.706,0.137,3,0,89.0,False,62,0,3,False,0,0,55000.0
+AC0699,Vindhya Foods,Mid-market,Manufacturing,East,1082000.0,69,91,0.614,0.094,1,0,73.0,True,189,1,1,False,0,0,487000.0
+AC0700,Dhauli Finance,SMB,BFSI,East,152000.0,9,15,0.699,-0.018,1,0,10.0,False,278,0,1,False,0,0,68000.0
+AC0701,Sanchi Pharma,SMB,Manufacturing,East,262000.0,2,28,0.493,-0.186,3,1,6.0,False,92,1,1,False,1,0,118000.0
+AC0702,Tejas Motors,Mid-market,Healthcare,South,365000.0,66,39,0.966,0.008,3,1,51.0,False,249,1,1,False,0,0,204000.0
+AC0703,Lothal Textiles,Mid-market,Healthcare,North,475000.0,48,38,0.518,-0.007,1,0,11.0,True,320,0,1,True,0,0,214000.0
+AC0704,Aravali Motors,SMB,Retail,South,269000.0,65,25,0.453,-0.007,1,0,49.0,True,27,0,1,False,0,0,121000.0
+AC0705,Aravali Pharma,Mid-market,BFSI,East,920000.0,4,104,0.616,0.016,5,0,8.0,False,271,1,3,False,1,0,138000.0
+AC0706,Sanchi Motors,Mid-market,IT Services,West,992000.0,35,83,0.379,0.259,5,1,39.0,True,186,0,1,False,0,0,446000.0
+AC0707,Hampi Foods,Mid-market,Education,East,1769000.0,60,158,0.386,-0.158,8,1,16.0,False,23,0,3,False,1,0,265000.0
+AC0708,Sarvam Retail,Mid-market,Logistics,South,932000.0,43,81,0.613,0.097,3,0,13.0,True,43,1,1,False,0,0,419000.0
+AC0709,Ajanta Retail,SMB,Logistics,East,429000.0,46,40,0.953,-0.106,0,0,8.0,False,271,0,3,True,1,0,108000.0
+AC0710,Hampi Foods,SMB,Manufacturing,North,318000.0,52,37,0.41,0.073,2,0,34.0,True,24,1,1,False,0,0,143000.0
+AC0711,Nilgiri Infotech,Mid-market,Education,East,706000.0,44,75,0.706,-0.253,2,0,27.0,True,86,1,2,False,1,0,212000.0
+AC0712,Dhauli Infotech,Mid-market,Manufacturing,North,912000.0,65,99,0.585,0.22,0,0,49.0,False,22,0,3,False,0,0,137000.0
+AC0713,Kaveri Textiles,Mid-market,Manufacturing,South,630000.0,49,48,0.743,0.236,2,0,42.0,True,5,0,1,False,0,1,284000.0
+AC0714,Nilgiri Finance,Mid-market,Education,East,479000.0,25,41,1.06,-0.084,1,0,44.0,False,353,0,2,False,0,1,218000.0
+AC0715,Ajanta Retail,Mid-market,IT Services,East,451000.0,2,39,0.52,0.064,2,0,77.0,False,18,0,2,False,0,0,135000.0
+AC0716,Vindhya Motors,SMB,Healthcare,North,201000.0,32,22,0.792,-0.032,1,0,37.0,False,326,0,2,False,0,0,64000.0
+AC0717,Lothal Logistics,Mid-market,Manufacturing,South,1154000.0,18,119,0.618,0.217,2,0,76.0,False,317,0,3,False,0,0,173000.0
+AC0718,Ganga Textiles,Mid-market,BFSI,South,553000.0,48,60,0.74,0.022,1,0,41.0,False,63,0,2,False,0,0,166000.0
+AC0719,Ajanta Motors,Mid-market,Retail,North,463000.0,43,41,0.608,-0.086,2,1,2.0,True,15,0,2,False,0,0,139000.0
+AC0720,Lothal Foods,SMB,IT Services,South,433000.0,2,42,0.959,-0.086,1,0,38.0,True,80,0,2,False,0,0,175000.0
+AC0721,Vindhya Logistics,SMB,Healthcare,South,204000.0,11,24,0.472,-0.055,2,0,-19.0,True,110,1,1,False,0,1,92000.0
+AC0722,Ajanta Foods,SMB,Logistics,North,261000.0,43,23,0.876,0.115,1,0,-11.0,True,166,0,2,False,0,0,95000.0
+AC0723,Tejas Infotech,Mid-market,Healthcare,West,1439000.0,4,122,0.495,0.003,2,0,25.0,False,326,0,2,False,0,0,432000.0
+AC0724,Nilgiri Retail,SMB,Healthcare,West,178000.0,70,22,0.716,0.031,3,0,19.0,False,293,0,3,False,0,0,27000.0
+AC0725,Hampi Motors,SMB,Retail,East,211000.0,3,24,0.413,-0.063,3,0,-1.0,True,24,0,2,True,1,0,63000.0
+AC0726,Konark Logistics,Mid-market,IT Services,North,1801000.0,36,160,0.765,0.068,2,0,15.0,True,118,1,1,False,0,1,824000.0
+AC0727,Lothal Finance,SMB,BFSI,North,207000.0,16,19,0.635,-0.191,1,0,42.0,True,40,0,1,False,0,0,93000.0
+AC0728,Sanchi Retail,SMB,Education,West,252000.0,9,29,0.842,-0.066,2,0,44.0,False,155,0,3,False,0,0,49000.0
+AC0729,Ajanta Logistics,SMB,Education,West,733000.0,25,62,0.726,-0.162,2,0,52.0,False,325,0,1,False,1,0,330000.0
+AC0730,Vindhya Motors,Mid-market,BFSI,East,582000.0,28,55,0.262,0.116,6,2,33.0,True,30,0,2,False,0,0,175000.0
+AC0731,Hampi Textiles,Enterprise,Logistics,South,4272000.0,59,421,0.493,0.04,2,0,44.0,True,356,1,1,False,0,0,1922000.0
+AC0732,Ajanta Finance,Mid-market,Retail,East,916000.0,70,82,0.679,-0.023,2,0,15.0,True,236,0,2,False,0,0,275000.0
+AC0733,Sahyadri Retail,Mid-market,Education,South,1943000.0,6,152,0.504,0.042,2,1,41.0,False,209,1,2,False,1,0,583000.0
+AC0734,Hampi Infotech,Mid-market,IT Services,East,651000.0,71,54,0.759,-0.046,0,0,23.0,False,173,0,1,False,0,0,296000.0
+AC0735,Aravali Finance,SMB,BFSI,North,156000.0,8,19,0.584,0.084,1,0,45.0,True,200,0,2,False,0,1,47000.0
+AC0736,Nilgiri Pharma,SMB,Healthcare,South,115000.0,21,12,0.98,0.005,3,0,20.0,False,294,0,2,False,0,0,48000.0
+AC0737,Navya Pharma,Mid-market,Logistics,West,1759000.0,61,134,0.894,-0.129,2,0,-9.0,True,296,0,2,False,0,0,654000.0
+AC0738,Sarvam Infotech,SMB,Retail,East,228000.0,6,27,0.856,0.092,0,0,31.0,False,192,0,1,False,0,0,115000.0
+AC0739,Tejas Foods,SMB,Logistics,South,337000.0,32,29,0.665,-0.036,1,0,23.0,False,7,1,2,False,0,0,101000.0
+AC0740,Tejas Pharma,SMB,Education,West,607000.0,54,57,0.813,0.028,1,0,72.0,True,287,0,2,False,0,1,201000.0
+AC0741,Sarvam Logistics,SMB,BFSI,West,327000.0,16,32,0.77,0.176,3,0,50.0,False,20,0,1,False,0,0,150000.0
+AC0742,Sanchi Motors,SMB,Logistics,South,381000.0,31,36,0.51,-0.05,3,0,46.0,False,106,0,1,False,0,0,171000.0
+AC0743,Aravali Pharma,SMB,Education,West,203000.0,34,18,0.792,-0.097,5,0,-3.0,False,253,0,1,False,0,0,96000.0
+AC0744,Ganga Retail,SMB,Manufacturing,East,262000.0,66,28,0.68,0.022,1,0,64.0,False,216,0,2,False,0,0,79000.0
+AC0745,Hampi Foods,Mid-market,Healthcare,West,2193000.0,28,171,0.92,-0.194,1,0,28.0,False,302,0,1,False,0,1,1174000.0
+AC0746,Sanchi Logistics,SMB,Healthcare,South,633000.0,65,70,0.445,-0.144,5,0,17.0,False,39,0,1,False,1,0,285000.0
+AC0747,Sarvam Infotech,SMB,Logistics,West,150000.0,16,14,0.546,-0.097,2,0,-16.0,True,226,1,1,False,0,0,68000.0
+AC0748,Kaveri Motors,Mid-market,Manufacturing,East,461000.0,40,44,0.518,-0.052,3,0,13.0,False,207,0,1,False,1,0,207000.0
+AC0749,Ajanta Motors,SMB,Logistics,South,484000.0,25,41,0.849,-0.146,0,0,17.0,False,298,0,1,False,1,0,242000.0
+AC0750,Tejas Finance,SMB,Education,South,246000.0,4,30,0.828,0.025,1,0,56.0,False,238,0,2,False,0,1,83000.0
+AC0751,Ajanta Textiles,Mid-market,Logistics,North,389000.0,60,36,0.661,0.183,1,0,13.0,False,234,0,1,False,0,0,175000.0
+AC0752,Tejas Logistics,Mid-market,Manufacturing,East,475000.0,37,44,0.809,0.168,5,1,75.0,True,240,0,1,False,0,0,228000.0
+AC0753,Ganga Motors,SMB,Logistics,North,280000.0,38,26,0.368,-0.105,10,0,64.0,False,300,1,1,False,1,0,126000.0
+AC0754,Tejas Foods,Enterprise,Manufacturing,East,5869000.0,61,522,0.395,0.007,2,0,53.0,True,63,0,2,False,0,0,1761000.0
+AC0755,Nilgiri Foods,Mid-market,Manufacturing,South,877000.0,58,98,0.541,0.156,1,0,44.0,True,305,0,2,False,0,0,263000.0
+AC0756,Tejas Pharma,SMB,Retail,East,228000.0,13,19,0.546,0.04,0,0,-13.0,False,317,1,2,False,0,1,68000.0
+AC0757,Vindhya Finance,Mid-market,Manufacturing,North,345000.0,6,41,0.541,-0.231,1,0,6.0,False,180,1,3,False,0,0,52000.0
+AC0758,Kaveri Motors,SMB,Healthcare,West,300000.0,14,29,0.709,0.043,4,1,59.0,False,214,0,2,False,0,1,90000.0
+AC0759,Lothal Foods,SMB,BFSI,South,577000.0,61,46,0.433,0.266,2,0,13.0,False,181,0,3,False,0,1,87000.0
+AC0760,Tejas Finance,Mid-market,Retail,West,1673000.0,19,160,0.673,-0.178,3,1,40.0,False,195,0,1,True,1,0,753000.0
+AC0761,Hampi Pharma,SMB,Logistics,West,289000.0,20,25,0.864,0.166,9,1,88.0,False,304,0,2,False,0,1,103000.0
+AC0762,Nilgiri Pharma,Mid-market,BFSI,East,695000.0,17,60,0.69,0.105,2,0,42.0,True,42,0,1,False,0,0,313000.0
+AC0763,Ganga Infotech,SMB,Healthcare,East,215000.0,66,24,0.592,0.002,2,0,48.0,False,120,0,2,False,0,0,64000.0
+AC0764,Sanchi Infotech,Enterprise,Retail,South,4521000.0,50,453,0.767,0.129,1,0,55.0,True,173,1,2,False,0,0,1395000.0
+AC0765,Lothal Textiles,SMB,Retail,South,495000.0,12,57,1.041,0.006,1,0,-3.0,True,286,1,2,False,0,1,220000.0
+AC0766,Tejas Pharma,SMB,Healthcare,North,352000.0,46,32,0.775,-0.208,1,0,-15.0,True,222,0,2,False,0,0,110000.0
+AC0767,Konark Retail,SMB,Education,North,364000.0,69,36,0.712,0.091,3,1,37.0,False,341,0,1,False,0,0,164000.0
+AC0768,Hampi Infotech,Enterprise,Retail,West,3851000.0,44,310,1.021,0.099,3,0,67.0,True,113,0,2,False,0,1,1677000.0
+AC0769,Ajanta Motors,SMB,Education,South,330000.0,11,33,0.997,-0.178,2,0,17.0,True,41,1,1,False,0,0,189000.0
+AC0770,Dhauli Foods,SMB,Education,East,746000.0,29,86,0.241,-0.301,2,0,-21.0,False,318,0,2,False,1,0,224000.0
+AC0771,Navya Finance,SMB,IT Services,South,694000.0,16,64,0.598,0.028,0,0,45.0,False,128,0,1,False,0,0,312000.0
+AC0772,Navya Pharma,SMB,Retail,East,94000.0,27,11,0.592,0.067,2,0,44.0,True,125,1,1,False,0,0,42000.0
+AC0773,Dhauli Foods,Mid-market,Logistics,North,475000.0,3,55,0.701,0.204,0,0,100.0,False,90,0,1,False,0,1,214000.0
+AC0774,Lothal Pharma,Mid-market,Education,East,657000.0,3,54,0.839,0.097,4,1,86.0,True,195,0,1,True,0,0,325000.0
+AC0775,Lothal Finance,SMB,Education,East,189000.0,20,20,0.465,-0.127,2,0,48.0,True,162,0,2,False,0,0,57000.0
+AC0776,Nilgiri Logistics,SMB,Education,West,441000.0,48,51,0.565,0.125,2,0,64.0,True,72,0,3,False,0,0,66000.0
+AC0777,Ganga Retail,Enterprise,IT Services,West,3894000.0,35,405,0.45,0.018,4,0,13.0,True,182,0,1,False,0,0,1752000.0
+AC0778,Aravali Infotech,Mid-market,Healthcare,North,1517000.0,14,131,0.865,0.097,3,0,88.0,False,266,0,1,False,0,1,770000.0
+AC0779,Sanchi Retail,Mid-market,Healthcare,South,1184000.0,71,103,0.432,-0.117,2,1,16.0,False,263,0,1,False,0,0,533000.0
+AC0780,Sarvam Textiles,SMB,Retail,East,345000.0,65,36,0.844,-0.023,3,1,44.0,False,174,1,1,False,0,0,172000.0
+AC0781,Tejas Pharma,SMB,IT Services,East,271000.0,23,31,0.305,-0.005,5,0,19.0,True,155,0,1,True,0,0,122000.0
+AC0782,Aravali Finance,Mid-market,Education,South,1491000.0,71,144,0.588,-0.254,1,0,46.0,False,324,2,1,False,0,0,671000.0
+AC0783,Navya Logistics,Mid-market,IT Services,South,1455000.0,69,140,0.63,-0.009,3,0,-2.0,False,216,0,3,False,0,0,218000.0
+AC0784,Dhauli Infotech,SMB,Education,North,519000.0,41,51,0.724,-0.098,4,0,1.0,True,70,0,3,False,0,0,78000.0
+AC0785,Ganga Retail,Mid-market,IT Services,South,1094000.0,41,92,0.798,-0.037,1,0,41.0,True,343,0,1,False,0,0,518000.0
+AC0786,Dhauli Infotech,SMB,BFSI,North,161000.0,10,21,0.89,0.102,1,0,57.0,True,124,1,1,False,0,0,84000.0
+AC0787,Vindhya Finance,SMB,Healthcare,North,455000.0,42,39,0.76,0.2,1,0,91.0,False,249,0,1,False,0,0,207000.0
+AC0788,Sanchi Infotech,SMB,Retail,West,185000.0,15,18,0.895,0.11,5,0,35.0,False,241,0,2,False,0,0,69000.0
+AC0789,Sahyadri Foods,Enterprise,Manufacturing,West,1460000.0,45,147,0.525,-0.146,1,0,14.0,False,314,1,1,False,1,0,657000.0
+AC0790,Nilgiri Infotech,Enterprise,IT Services,North,1820000.0,69,197,0.655,0.02,2,1,6.0,True,310,0,2,False,0,0,546000.0
+AC0791,Nilgiri Logistics,Enterprise,Retail,South,8625000.0,50,656,0.752,0.15,1,0,46.0,True,188,0,2,False,0,0,2595000.0
+AC0792,Hampi Infotech,SMB,Retail,West,330000.0,33,37,0.434,0.024,0,0,-12.0,False,303,0,1,False,0,0,148000.0
+AC0793,Vindhya Infotech,Enterprise,Manufacturing,South,7025000.0,62,680,0.727,0.031,2,0,76.0,False,275,0,1,False,0,1,3161000.0
+AC0794,Lothal Motors,SMB,IT Services,South,254000.0,65,27,0.765,-0.087,1,0,14.0,False,163,1,1,False,0,0,116000.0
+AC0795,Hampi Textiles,SMB,IT Services,South,96000.0,54,10,0.695,0.228,0,0,28.0,False,141,0,1,False,0,0,43000.0
+AC0796,Kaveri Finance,SMB,Education,East,182000.0,36,20,0.624,0.122,3,0,76.0,False,260,1,1,False,0,0,82000.0
+AC0797,Kaveri Pharma,SMB,Manufacturing,South,322000.0,42,32,0.62,0.024,2,0,61.0,False,11,1,1,False,0,0,145000.0
+AC0798,Aravali Finance,SMB,Logistics,North,134000.0,25,16,0.506,0.123,4,1,27.0,False,77,0,1,False,1,0,60000.0
+AC0799,Hampi Infotech,SMB,IT Services,East,130000.0,28,14,0.874,-0.113,2,0,33.0,False,138,1,1,False,0,1,67000.0
+AC0800,Ajanta Motors,Enterprise,Education,West,4326000.0,28,428,0.718,0.285,4,1,28.0,True,259,2,2,False,0,1,1298000.0
+AC0801,Ganga Textiles,SMB,Logistics,West,329000.0,71,29,0.585,0.014,1,1,43.0,False,357,1,1,False,0,0,148000.0
+AC0802,Dhauli Logistics,Enterprise,Retail,South,5248000.0,71,476,0.686,-0.034,2,0,23.0,True,197,0,2,True,0,0,1574000.0
+AC0803,Sanchi Textiles,SMB,Manufacturing,South,418000.0,44,37,0.874,0.02,1,0,37.0,True,140,0,2,False,0,0,151000.0
+AC0804,Dhauli Textiles,SMB,Retail,North,328000.0,43,27,0.576,-0.197,3,0,33.0,False,336,0,3,False,0,0,49000.0
+AC0805,Ganga Finance,Enterprise,Retail,North,4923000.0,42,443,0.118,0.093,3,0,17.0,True,320,0,2,False,0,0,1477000.0
+AC0806,Aravali Infotech,SMB,IT Services,East,405000.0,67,47,0.765,0.079,1,0,33.0,True,232,0,3,False,0,0,64000.0
+AC0807,Sarvam Foods,SMB,Manufacturing,East,127000.0,11,14,0.894,0.027,4,0,30.0,False,96,1,2,False,0,0,47000.0
+AC0808,Navya Foods,SMB,Healthcare,South,264000.0,66,30,0.773,0.088,0,0,19.0,True,157,0,1,False,0,1,122000.0
+AC0809,Dhauli Logistics,SMB,Logistics,North,419000.0,45,38,0.569,0.054,2,0,20.0,True,151,1,2,False,1,0,126000.0
+AC0810,Navya Foods,Mid-market,Education,South,598000.0,17,49,0.657,0.308,0,0,32.0,False,301,0,2,False,0,1,179000.0
+AC0811,Ganga Pharma,SMB,Healthcare,North,194000.0,4,17,0.576,-0.04,2,0,16.0,False,327,1,1,False,0,0,87000.0
+AC0812,Konark Textiles,Mid-market,Healthcare,East,1173000.0,41,105,0.483,-0.055,3,0,14.0,False,83,1,2,False,1,0,352000.0
+AC0813,Navya Foods,Enterprise,Retail,South,1756000.0,46,137,0.213,0.029,8,1,4.0,True,87,0,3,True,1,0,263000.0
+AC0814,Vindhya Foods,Enterprise,Logistics,West,6072000.0,22,649,0.795,0.043,2,0,44.0,True,100,0,3,False,0,0,1047000.0
+AC0815,Tejas Logistics,Enterprise,Manufacturing,West,1637000.0,47,157,0.381,0.141,6,0,37.0,True,92,0,2,False,0,0,491000.0
+AC0816,Ajanta Textiles,Mid-market,Retail,South,1789000.0,52,135,0.581,-0.016,0,0,34.0,True,267,1,3,False,0,0,268000.0
+AC0817,Kaveri Foods,SMB,BFSI,East,255000.0,4,25,0.917,0.106,0,0,-0.0,False,178,0,2,False,0,0,98000.0
+AC0818,Ganga Logistics,SMB,BFSI,North,270000.0,30,32,0.758,0.007,1,0,38.0,False,36,0,3,False,0,0,42000.0
+AC0819,Sahyadri Foods,Enterprise,BFSI,North,3885000.0,24,362,0.161,0.002,5,0,-10.0,False,290,0,1,False,1,0,1748000.0
+AC0820,Kaveri Infotech,SMB,Manufacturing,West,184000.0,43,20,0.794,0.197,3,0,-11.0,False,13,0,1,False,0,0,87000.0
+AC0821,Ganga Finance,SMB,BFSI,West,361000.0,37,35,0.789,0.047,3,0,50.0,False,279,0,1,False,0,0,170000.0
+AC0822,Sahyadri Motors,Mid-market,IT Services,East,1215000.0,54,101,0.82,0.073,2,0,82.0,True,269,0,3,False,0,0,225000.0
+AC0823,Sahyadri Infotech,SMB,Manufacturing,West,405000.0,70,42,0.85,0.148,1,0,53.0,False,310,0,1,False,0,0,202000.0
+AC0824,Sarvam Motors,Enterprise,Logistics,West,4288000.0,5,467,0.601,0.024,3,0,46.0,True,340,0,1,False,0,0,1930000.0
+AC0825,Hampi Motors,SMB,Manufacturing,North,368000.0,66,35,0.891,0.177,1,1,19.0,True,322,0,3,False,0,1,81000.0
+AC0826,Lothal Motors,Mid-market,Manufacturing,South,487000.0,51,46,0.754,0.051,0,0,32.0,False,143,0,1,False,0,0,220000.0
+AC0827,Nilgiri Textiles,Enterprise,Healthcare,South,5281000.0,2,419,0.761,-0.068,3,0,29.0,True,362,0,1,False,0,0,2405000.0
+AC0828,Aravali Retail,SMB,BFSI,North,431000.0,12,42,0.922,-0.073,0,0,92.0,False,287,1,1,False,0,0,231000.0
+AC0829,Ajanta Retail,SMB,BFSI,East,115000.0,51,12,0.594,-0.074,1,0,65.0,False,208,0,1,False,0,0,52000.0
+AC0830,Kaveri Textiles,SMB,BFSI,West,138000.0,46,13,0.336,-0.161,3,0,13.0,True,284,0,2,False,0,0,41000.0
+AC0831,Konark Motors,SMB,Manufacturing,East,230000.0,70,28,0.647,-0.033,1,0,39.0,True,106,0,3,False,0,0,34000.0
+AC0832,Tejas Logistics,Enterprise,Education,East,3878000.0,42,304,0.804,-0.032,1,0,41.0,False,255,0,2,False,0,0,1268000.0
+AC0833,Aravali Pharma,Mid-market,Healthcare,West,646000.0,30,56,0.886,0.049,1,0,15.0,False,272,1,3,False,0,0,141000.0
+AC0834,Lothal Textiles,SMB,Education,West,287000.0,29,28,0.711,0.066,1,1,43.0,True,229,0,1,False,0,0,129000.0
+AC0835,Dhauli Motors,Mid-market,Retail,North,696000.0,13,77,0.37,-0.022,9,1,24.0,False,23,1,1,False,1,0,313000.0
+AC0836,Sahyadri Logistics,SMB,Logistics,South,327000.0,67,33,0.917,0.038,1,0,45.0,False,201,0,3,True,1,0,76000.0
+AC0837,Hampi Pharma,Enterprise,Healthcare,East,2269000.0,54,184,0.693,-0.11,1,0,38.0,False,317,0,2,False,0,0,681000.0
+AC0838,Nilgiri Textiles,SMB,Retail,West,776000.0,34,67,0.658,-0.034,0,0,13.0,True,143,0,1,False,0,0,349000.0
+AC0839,Hampi Motors,SMB,BFSI,West,431000.0,14,36,0.322,-0.17,5,0,2.0,False,201,0,3,False,1,0,65000.0
+AC0840,Ganga Infotech,Mid-market,Healthcare,West,618000.0,61,61,0.878,-0.075,1,0,46.0,False,29,0,1,False,0,0,318000.0
+AC0841,Dhauli Motors,Mid-market,Healthcare,East,899000.0,62,100,0.447,-0.077,2,0,49.0,True,104,0,1,False,0,0,405000.0
+AC0842,Vindhya Motors,Mid-market,Education,South,1776000.0,68,175,0.686,-0.116,2,0,28.0,False,264,0,1,False,0,0,799000.0
+AC0843,Hampi Retail,Mid-market,Retail,East,2014000.0,13,156,0.345,-0.001,7,1,4.0,True,135,2,1,True,1,0,906000.0
+AC0844,Aravali Infotech,Mid-market,Retail,North,641000.0,7,51,0.716,0.17,2,0,52.0,True,192,0,1,False,0,0,288000.0
+AC0845,Ajanta Pharma,Mid-market,BFSI,West,1328000.0,59,105,0.794,0.115,3,0,50.0,True,248,2,2,False,0,0,428000.0
+AC0846,Dhauli Infotech,Enterprise,Retail,South,6088000.0,9,662,0.517,-0.245,2,0,-3.0,False,278,1,2,False,0,0,1826000.0
+AC0847,Nilgiri Infotech,Mid-market,Healthcare,West,769000.0,13,71,0.59,-0.122,1,0,-8.0,True,240,0,2,False,0,0,231000.0
+AC0848,Aravali Textiles,Mid-market,Manufacturing,West,815000.0,67,70,0.392,0.007,2,0,60.0,False,193,0,2,False,1,0,244000.0
+AC0849,Vindhya Pharma,Mid-market,Manufacturing,East,1563000.0,55,169,0.786,-0.027,2,0,16.0,False,195,0,1,False,0,0,731000.0
+AC0850,Kaveri Finance,Mid-market,Manufacturing,North,2006000.0,38,178,0.766,0.06,1,0,59.0,False,47,0,2,False,0,0,618000.0
+AC0851,Sanchi Finance,SMB,Manufacturing,South,278000.0,42,26,0.733,0.057,1,0,9.0,False,306,0,3,False,0,0,42000.0
+AC0852,Ganga Infotech,Mid-market,Logistics,South,887000.0,22,67,0.901,-0.114,3,0,74.0,True,202,1,3,False,0,0,200000.0
+AC0853,Sarvam Infotech,SMB,Logistics,East,565000.0,2,45,0.426,-0.095,1,0,29.0,True,95,0,3,False,0,0,85000.0
+AC0854,Kaveri Textiles,SMB,Retail,West,429000.0,64,45,0.574,-0.181,0,0,-5.0,False,220,1,1,True,0,0,193000.0
+AC0855,Dhauli Foods,SMB,Manufacturing,East,151000.0,2,18,0.627,-0.035,1,0,34.0,False,210,0,1,False,0,0,68000.0
+AC0856,Navya Finance,Enterprise,Healthcare,South,3711000.0,10,304,0.76,0.049,0,0,27.0,False,222,1,2,False,0,0,1133000.0
+AC0857,Sanchi Textiles,SMB,IT Services,East,340000.0,25,35,0.768,0.015,3,0,37.0,False,223,2,3,False,0,0,54000.0
+AC0858,Hampi Logistics,Mid-market,Healthcare,North,657000.0,24,72,0.542,-0.074,2,0,34.0,False,326,0,3,False,0,0,99000.0
+AC0859,Tejas Logistics,SMB,Healthcare,West,176000.0,22,19,0.506,0.058,2,1,-28.0,True,193,1,2,False,1,0,53000.0
+AC0860,Lothal Retail,SMB,IT Services,South,383000.0,38,33,0.824,0.036,2,1,49.0,False,268,0,2,False,0,0,129000.0
+AC0861,Konark Pharma,Mid-market,IT Services,East,570000.0,60,57,0.81,0.001,2,0,45.0,True,242,1,1,False,0,0,274000.0
+AC0862,Kaveri Motors,Mid-market,Healthcare,East,736000.0,7,58,0.483,-0.106,3,0,-12.0,False,91,1,1,False,0,0,331000.0
+AC0863,Navya Finance,Enterprise,Manufacturing,South,1749000.0,21,137,0.696,0.109,2,1,22.0,False,219,0,1,False,1,0,787000.0
+AC0864,Nilgiri Retail,SMB,BFSI,East,203000.0,4,18,0.735,-0.069,3,2,-7.0,False,358,0,1,False,0,0,91000.0
+AC0865,Sarvam Foods,Enterprise,IT Services,East,1289000.0,28,103,0.559,-0.065,2,0,37.0,False,66,0,1,False,0,0,580000.0
+AC0866,Tejas Textiles,SMB,IT Services,West,673000.0,57,74,0.838,-0.02,4,0,52.0,False,208,1,2,False,0,0,231000.0
+AC0867,Dhauli Infotech,SMB,IT Services,South,637000.0,68,55,0.717,-0.072,2,0,48.0,False,195,0,2,False,0,0,191000.0
+AC0868,Tejas Logistics,Mid-market,Healthcare,South,843000.0,41,76,0.954,0.044,1,0,10.0,False,155,0,2,False,0,0,339000.0
+AC0869,Lothal Retail,SMB,BFSI,South,222000.0,45,22,0.776,0.029,2,0,23.0,True,12,1,1,False,0,1,103000.0
+AC0870,Dhauli Pharma,SMB,BFSI,South,426000.0,11,42,0.448,-0.007,4,0,28.0,True,253,0,3,False,0,0,64000.0
+AC0871,Tejas Textiles,Mid-market,IT Services,North,885000.0,52,70,0.591,0.045,2,0,10.0,True,296,0,1,False,0,0,398000.0
+AC0872,Sarvam Logistics,SMB,Logistics,East,245000.0,48,28,0.825,-0.042,3,0,50.0,False,77,0,2,False,0,0,83000.0
+AC0873,Hampi Finance,SMB,Education,East,185000.0,35,22,0.881,-0.062,1,1,35.0,False,171,0,1,False,0,1,95000.0
+AC0874,Sanchi Textiles,SMB,Education,West,207000.0,9,23,0.546,0.024,1,0,8.0,False,297,0,2,False,0,0,62000.0
+AC0875,Vindhya Motors,Enterprise,BFSI,West,6366000.0,64,483,0.599,0.026,2,0,16.0,False,328,0,1,False,1,0,2865000.0
+AC0876,Aravali Motors,Mid-market,Logistics,South,969000.0,16,94,0.83,-0.086,1,1,22.0,False,71,1,1,False,0,0,475000.0
+AC0877,Dhauli Finance,SMB,BFSI,North,85000.0,10,12,0.732,-0.088,0,0,55.0,False,330,0,1,False,0,0,38000.0
+AC0878,Dhauli Foods,Enterprise,Retail,East,6531000.0,62,517,0.426,0.044,1,0,-32.0,False,280,2,1,False,0,0,2939000.0
+AC0879,Dhauli Foods,Mid-market,Retail,North,1150000.0,19,92,0.524,0.015,2,0,-14.0,False,186,0,1,False,0,0,517000.0
+AC0880,Nilgiri Foods,SMB,BFSI,North,181000.0,43,17,0.573,-0.164,1,0,22.0,False,287,0,1,False,0,0,81000.0
+AC0881,Kaveri Retail,SMB,Healthcare,South,355000.0,40,36,0.559,-0.095,2,0,29.0,False,90,0,2,False,0,0,106000.0
+AC0882,Sarvam Textiles,Enterprise,Healthcare,West,5631000.0,25,604,0.757,-0.263,5,0,29.0,True,140,1,1,False,0,0,2555000.0
+AC0883,Ajanta Pharma,SMB,Healthcare,West,191000.0,61,21,0.379,-0.046,3,0,42.0,False,120,0,1,False,1,0,86000.0
+AC0884,Konark Textiles,Enterprise,Healthcare,West,1017000.0,65,114,0.44,0.218,0,0,34.0,True,60,0,2,False,0,0,305000.0
+AC0885,Kaveri Pharma,Enterprise,BFSI,North,4598000.0,58,357,0.73,-0.066,3,2,30.0,True,217,0,1,False,0,0,2069000.0
+AC0886,Ajanta Retail,SMB,Retail,East,428000.0,65,45,0.5,-0.028,5,0,43.0,True,24,0,1,False,0,0,193000.0
+AC0887,Sahyadri Foods,Mid-market,BFSI,South,1835000.0,66,189,0.754,0.044,3,0,15.0,True,99,0,2,False,0,0,554000.0
+AC0888,Sanchi Infotech,Mid-market,BFSI,North,851000.0,26,88,0.567,0.044,1,0,53.0,True,196,0,2,False,0,0,255000.0
+AC0889,Tejas Infotech,Mid-market,Manufacturing,South,335000.0,52,31,0.494,0.102,2,0,63.0,True,176,0,3,False,0,0,50000.0
+AC0890,Nilgiri Retail,Enterprise,Manufacturing,South,2603000.0,22,204,0.846,0.019,3,0,61.0,True,253,0,1,False,0,1,1296000.0
+AC0891,Konark Textiles,SMB,Logistics,South,589000.0,66,46,0.877,-0.124,1,0,24.0,True,46,0,1,False,0,0,303000.0
+AC0892,Aravali Motors,SMB,Logistics,East,306000.0,71,29,0.756,0.177,4,0,85.0,False,106,0,2,False,0,0,93000.0
+AC0893,Ganga Textiles,SMB,Healthcare,East,459000.0,38,52,0.706,0.022,2,1,76.0,False,349,1,2,False,1,0,138000.0
+AC0894,Vindhya Foods,Mid-market,Education,North,907000.0,47,91,0.613,0.271,2,1,52.0,True,216,0,1,False,0,0,408000.0
+AC0895,Ganga Pharma,SMB,Retail,North,598000.0,46,67,0.622,0.132,2,0,38.0,True,52,1,1,False,0,0,269000.0
+AC0896,Tejas Foods,Enterprise,Healthcare,North,4108000.0,36,383,0.564,0.01,1,1,19.0,False,96,0,1,False,0,0,1849000.0
+AC0897,Sanchi Textiles,Enterprise,Retail,South,2683000.0,21,233,0.981,-0.066,0,0,10.0,True,158,0,2,False,0,0,1114000.0
+AC0898,Ajanta Finance,Enterprise,Education,West,1963000.0,21,178,0.167,0.132,6,1,-19.0,True,294,0,2,False,0,0,589000.0
+AC0899,Sarvam Logistics,Mid-market,Manufacturing,North,838000.0,41,89,0.613,-0.01,4,1,34.0,False,15,0,3,False,0,0,126000.0
+AC0900,Sahyadri Logistics,SMB,Healthcare,East,662000.0,70,63,0.607,-0.079,1,1,19.0,False,152,0,1,False,0,0,298000.0
+AC0901,Kaveri Textiles,SMB,Healthcare,East,1460000.0,24,141,0.623,0.048,0,0,76.0,False,333,0,1,False,0,0,657000.0
+AC0902,Ganga Retail,SMB,Manufacturing,West,254000.0,3,28,0.384,-0.056,3,0,27.0,False,319,0,2,False,1,0,76000.0
+AC0903,Konark Pharma,SMB,Logistics,North,545000.0,47,55,0.576,-0.107,4,1,-26.0,False,82,0,3,False,1,0,82000.0
+AC0904,Konark Pharma,Mid-market,BFSI,South,285000.0,3,28,0.716,-0.221,3,0,46.0,False,176,0,1,False,1,0,128000.0
+AC0905,Sanchi Foods,SMB,Manufacturing,North,365000.0,58,38,0.629,0.091,3,0,34.0,False,267,0,1,True,0,0,164000.0
+AC0906,Sahyadri Finance,SMB,Logistics,West,144000.0,27,16,0.447,-0.018,2,0,16.0,True,346,0,1,False,1,0,65000.0
+AC0907,Kaveri Retail,SMB,Healthcare,North,874000.0,62,77,0.595,-0.134,4,0,-14.0,False,81,1,1,False,1,0,393000.0
+AC0908,Dhauli Foods,Mid-market,Retail,West,620000.0,25,51,0.393,0.09,2,1,14.0,False,342,0,1,True,1,0,279000.0
+AC0909,Ajanta Motors,SMB,BFSI,South,342000.0,43,29,0.828,0.126,2,0,55.0,True,11,0,2,False,0,0,116000.0
+AC0910,Sahyadri Retail,Mid-market,Manufacturing,West,621000.0,31,70,0.104,-0.041,4,0,31.0,True,38,0,2,False,0,0,186000.0
+AC0911,Hampi Logistics,Mid-market,Healthcare,East,1345000.0,36,127,0.275,0.126,3,0,18.0,False,112,3,2,False,0,1,404000.0
+AC0912,Ajanta Pharma,SMB,Manufacturing,West,286000.0,65,27,0.556,0.042,4,0,18.0,False,77,0,1,False,0,0,129000.0
+AC0913,Konark Pharma,SMB,Retail,West,515000.0,2,41,0.521,0.055,0,0,-4.0,False,124,0,3,False,0,0,77000.0
+AC0914,Aravali Pharma,Mid-market,BFSI,North,1221000.0,13,93,0.528,0.185,5,0,14.0,False,152,0,3,False,0,0,183000.0
+AC0915,Konark Infotech,Mid-market,BFSI,South,1630000.0,4,143,0.651,-0.103,2,0,50.0,False,112,1,2,False,0,0,489000.0
+AC0916,Sanchi Motors,Enterprise,Retail,South,3062000.0,62,267,0.239,0.161,4,0,37.0,True,353,1,1,False,0,0,1378000.0
+AC0917,Navya Logistics,SMB,IT Services,West,335000.0,44,37,0.583,-0.08,5,1,-6.0,False,131,0,1,True,1,0,151000.0
+AC0918,Sanchi Foods,Mid-market,BFSI,East,1021000.0,13,89,0.913,-0.064,3,0,-11.0,True,76,0,1,False,0,0,542000.0
+AC0919,Hampi Retail,Mid-market,Healthcare,West,759000.0,68,74,0.556,-0.175,2,0,48.0,True,108,0,1,False,0,1,342000.0
+AC0920,Sahyadri Pharma,Mid-market,Manufacturing,East,783000.0,47,82,0.713,-0.136,4,0,48.0,False,164,1,2,False,0,0,235000.0
+AC0921,Ganga Retail,SMB,Healthcare,North,240000.0,39,23,0.05,-0.164,5,0,-24.0,True,234,0,2,False,0,0,72000.0
+AC0922,Hampi Retail,SMB,Healthcare,South,368000.0,26,34,0.833,0.021,4,0,34.0,False,141,1,2,False,1,0,126000.0
+AC0923,Ganga Finance,SMB,IT Services,East,347000.0,16,40,0.728,-0.048,1,0,70.0,False,126,1,1,False,0,0,156000.0
+AC0924,Lothal Pharma,SMB,Manufacturing,North,213000.0,24,22,0.577,-0.043,0,0,54.0,False,131,0,1,False,0,1,96000.0
+AC0925,Tejas Motors,Enterprise,Retail,South,2906000.0,29,223,0.609,-0.158,2,0,66.0,True,350,1,3,False,0,0,436000.0
+AC0926,Lothal Foods,SMB,Manufacturing,South,475000.0,70,52,0.747,-0.003,1,0,16.0,True,174,0,1,False,0,1,214000.0
+AC0927,Kaveri Textiles,SMB,Healthcare,West,492000.0,33,46,0.802,-0.098,0,0,41.0,False,86,0,3,False,0,0,87000.0
+AC0928,Aravali Foods,SMB,IT Services,West,907000.0,32,79,0.595,-0.168,2,0,4.0,True,99,1,1,True,0,0,408000.0
+AC0929,Hampi Finance,SMB,Retail,West,277000.0,19,30,0.522,0.062,2,0,25.0,False,132,1,1,False,0,0,125000.0
+AC0930,Kaveri Infotech,Mid-market,Healthcare,West,1244000.0,23,130,0.839,-0.033,3,0,60.0,True,167,0,1,False,0,1,615000.0
+AC0931,Kaveri Retail,Mid-market,Education,South,674000.0,24,68,0.603,-0.058,1,0,-6.0,False,14,1,3,False,0,0,101000.0
+AC0932,Sanchi Foods,SMB,Logistics,East,383000.0,12,42,0.765,-0.016,4,1,56.0,False,170,0,3,False,0,0,60000.0
+AC0933,Lothal Logistics,SMB,Logistics,South,452000.0,49,44,0.604,-0.122,5,0,24.0,False,340,1,1,False,1,0,203000.0
+AC0934,Aravali Logistics,SMB,Healthcare,North,504000.0,44,50,0.469,-0.252,3,0,-4.0,True,208,0,3,False,0,0,76000.0
+AC0935,Nilgiri Motors,Mid-market,Healthcare,East,1189000.0,13,101,0.819,-0.233,4,0,27.0,False,280,1,1,False,1,0,576000.0
+AC0936,Ajanta Motors,SMB,Manufacturing,North,426000.0,8,43,0.506,-0.136,0,0,52.0,True,124,0,1,False,0,0,192000.0
+AC0937,Ajanta Infotech,Enterprise,Education,East,3937000.0,42,416,0.641,-0.089,1,0,31.0,False,139,0,2,False,0,0,1181000.0
+AC0938,Vindhya Textiles,SMB,BFSI,West,503000.0,30,47,0.731,-0.122,2,0,62.0,False,40,0,3,False,0,0,75000.0
+AC0939,Dhauli Textiles,SMB,IT Services,South,233000.0,23,26,0.399,-0.005,3,1,25.0,False,30,1,3,False,1,0,35000.0
+AC0940,Ganga Finance,Mid-market,IT Services,South,1639000.0,42,146,0.463,0.06,2,0,46.0,False,334,0,3,True,0,0,246000.0
+AC0941,Tejas Foods,Mid-market,Retail,East,1008000.0,28,81,0.28,0.065,5,0,-21.0,True,177,0,2,False,0,0,302000.0
+AC0942,Sahyadri Textiles,SMB,Healthcare,North,689000.0,32,77,0.445,-0.206,4,0,32.0,False,31,0,1,False,0,0,310000.0
+AC0943,Hampi Retail,SMB,Healthcare,South,542000.0,27,54,0.755,0.162,0,0,70.0,False,96,0,2,True,0,0,164000.0
+AC0944,Lothal Retail,SMB,Retail,West,564000.0,16,59,0.8,-0.017,2,0,34.0,True,168,0,1,False,0,0,268000.0
+AC0945,Aravali Foods,SMB,IT Services,East,330000.0,46,38,0.761,0.177,0,0,66.0,False,194,0,2,False,0,0,101000.0
+AC0946,Navya Foods,Mid-market,Manufacturing,East,626000.0,50,68,0.942,0.128,0,0,58.0,False,297,0,1,False,0,1,342000.0
+AC0947,Dhauli Finance,Enterprise,Manufacturing,West,2162000.0,16,234,0.822,-0.164,1,0,6.0,False,126,2,2,False,0,0,727000.0
+AC0948,Hampi Textiles,SMB,Retail,East,256000.0,8,24,0.72,-0.066,2,0,10.0,True,258,0,1,False,0,0,115000.0
+AC0949,Navya Motors,SMB,Logistics,South,355000.0,42,34,0.741,0.214,2,1,72.0,False,107,2,3,False,0,0,53000.0
+AC0950,Lothal Pharma,SMB,BFSI,South,305000.0,56,36,0.803,0.114,0,0,26.0,True,12,0,1,False,0,0,145000.0
+AC0951,Kaveri Motors,Mid-market,Education,West,1464000.0,35,113,0.699,-0.1,5,0,60.0,True,220,0,1,False,0,0,659000.0
+AC0952,Ajanta Logistics,SMB,IT Services,East,471000.0,12,44,0.574,-0.171,1,0,24.0,False,321,0,3,False,0,0,71000.0
+AC0953,Ganga Infotech,Enterprise,BFSI,South,2652000.0,20,229,0.494,0.09,1,0,51.0,True,49,0,1,False,0,0,1193000.0
+AC0954,Aravali Foods,SMB,Manufacturing,North,415000.0,70,33,0.954,-0.019,1,0,17.0,True,17,0,1,False,0,1,229000.0
+AC0955,Ajanta Logistics,SMB,Healthcare,North,316000.0,21,36,0.082,-0.108,3,0,-3.0,True,123,1,1,False,0,0,142000.0
+AC0956,Tejas Finance,SMB,Retail,West,541000.0,44,42,0.805,-0.18,0,0,25.0,False,198,0,1,False,0,0,258000.0
+AC0957,Lothal Infotech,Mid-market,Healthcare,South,908000.0,35,89,0.681,0.305,3,0,21.0,True,85,0,1,False,0,0,409000.0
+AC0958,Nilgiri Retail,SMB,Healthcare,East,339000.0,27,33,0.613,-0.026,3,0,34.0,False,291,0,1,False,0,0,153000.0
+AC0959,Vindhya Finance,Mid-market,IT Services,South,1691000.0,37,150,0.626,0.014,2,0,33.0,False,364,1,1,False,1,0,761000.0
+AC0960,Lothal Retail,SMB,Logistics,West,380000.0,25,34,0.549,-0.008,3,0,46.0,False,148,0,3,False,0,0,57000.0
+AC0961,Lothal Pharma,Mid-market,Education,East,547000.0,41,63,0.764,0.113,3,0,91.0,False,194,0,2,False,0,0,168000.0
+AC0962,Hampi Textiles,Mid-market,Education,South,967000.0,64,73,0.164,0.161,4,1,10.0,False,353,1,2,False,0,0,290000.0
+AC0963,Konark Logistics,SMB,Manufacturing,West,175000.0,6,16,0.369,0.002,6,0,55.0,False,18,1,2,False,0,0,52000.0
+AC0964,Tejas Pharma,Enterprise,Logistics,West,6203000.0,64,505,0.613,0.045,3,0,34.0,True,219,0,1,False,0,0,2791000.0
+AC0965,Nilgiri Finance,Mid-market,Logistics,East,1460000.0,2,146,0.559,-0.165,2,0,14.0,False,236,1,1,False,0,0,657000.0
+AC0966,Tejas Retail,Enterprise,Logistics,South,5006000.0,52,546,0.751,-0.031,1,0,-19.0,True,142,0,1,False,0,0,2256000.0
+AC0967,Lothal Infotech,Mid-market,Healthcare,North,2478000.0,35,191,0.365,0.119,3,0,-16.0,True,296,0,2,False,0,0,743000.0
+AC0968,Nilgiri Logistics,Enterprise,Logistics,East,4401000.0,18,349,0.725,-0.074,2,0,2.0,True,210,1,3,False,0,0,660000.0
+AC0969,Tejas Retail,Mid-market,Logistics,North,480000.0,20,38,0.842,0.038,3,1,42.0,True,17,0,2,False,0,0,166000.0
+AC0970,Nilgiri Finance,SMB,BFSI,South,180000.0,22,18,0.679,-0.092,1,0,29.0,False,153,0,3,False,0,0,27000.0
+AC0971,Aravali Logistics,Enterprise,IT Services,South,2720000.0,68,236,0.845,-0.164,2,0,-15.0,False,318,0,2,False,0,0,946000.0
+AC0972,Tejas Motors,Mid-market,Retail,North,1400000.0,59,103,0.544,0.191,1,0,23.0,False,198,1,1,False,0,0,630000.0
+AC0973,Sahyadri Foods,SMB,BFSI,West,534000.0,4,52,0.199,-0.042,3,0,38.0,False,126,0,2,False,0,0,160000.0
+AC0974,Sanchi Finance,SMB,IT Services,North,210000.0,45,21,0.89,-0.086,1,0,76.0,True,146,0,3,False,0,0,46000.0
+AC0975,Sanchi Motors,SMB,Healthcare,West,311000.0,62,34,0.689,-0.121,1,0,38.0,True,58,1,3,False,0,0,47000.0
+AC0976,Konark Foods,Enterprise,BFSI,East,2919000.0,17,239,0.843,0.176,0,0,36.0,True,139,0,1,False,0,0,1450000.0
+AC0977,Navya Foods,SMB,Healthcare,South,203000.0,22,20,0.24,0.052,5,0,54.0,True,174,0,1,False,1,0,91000.0
+AC0978,Navya Pharma,SMB,Logistics,South,238000.0,4,29,0.612,-0.091,3,0,44.0,False,317,0,1,False,0,1,107000.0
+AC0979,Navya Pharma,SMB,Logistics,West,321000.0,10,30,0.416,0.089,1,0,47.0,True,76,0,1,False,1,0,144000.0
+AC0980,Konark Retail,Mid-market,Manufacturing,West,1708000.0,62,159,0.617,-0.025,1,0,13.0,False,260,0,2,False,0,0,512000.0
+AC0981,Vindhya Pharma,SMB,BFSI,East,363000.0,30,42,0.352,-0.014,3,1,37.0,False,221,1,1,False,0,0,163000.0
+AC0982,Sarvam Motors,Mid-market,BFSI,West,504000.0,61,41,0.981,0.055,5,1,82.0,False,79,1,1,False,0,1,285000.0
+AC0983,Sanchi Finance,Mid-market,Healthcare,South,1218000.0,19,123,0.52,-0.044,2,0,2.0,False,278,0,2,False,0,0,365000.0
+AC0984,Navya Retail,Mid-market,BFSI,South,1107000.0,41,101,0.481,0.015,1,1,-11.0,True,222,0,1,False,0,0,498000.0
+AC0985,Sahyadri Pharma,SMB,Logistics,South,173000.0,37,20,0.786,-0.18,2,0,65.0,False,74,0,1,False,0,0,81000.0
+AC0986,Nilgiri Logistics,SMB,IT Services,North,436000.0,26,43,1.01,0.115,1,0,28.0,False,348,2,1,False,0,1,253000.0
+AC0987,Nilgiri Pharma,Enterprise,Education,East,1633000.0,47,176,0.523,-0.102,4,0,13.0,True,172,0,1,False,0,0,735000.0
+AC0988,Sanchi Infotech,SMB,Education,West,241000.0,12,20,0.775,-0.09,1,0,39.0,True,216,0,2,False,0,0,75000.0
+AC0989,Hampi Pharma,SMB,Logistics,West,1000000.0,64,97,0.328,-0.166,2,1,31.0,True,19,1,3,False,1,0,150000.0
+AC0990,Ajanta Finance,Mid-market,Retail,North,691000.0,3,60,0.494,-0.101,3,0,48.0,False,49,1,2,False,0,0,207000.0
+AC0991,Aravali Textiles,Mid-market,Manufacturing,East,1049000.0,26,91,0.593,-0.055,5,0,43.0,True,293,0,2,False,0,0,315000.0
+AC0992,Navya Finance,SMB,Education,East,172000.0,25,18,0.305,-0.234,6,1,-7.0,False,233,0,3,False,1,0,26000.0
+AC0993,Konark Retail,Mid-market,Manufacturing,East,848000.0,12,73,0.777,0.064,2,0,28.0,False,359,1,1,False,0,0,393000.0
+AC0994,Ajanta Textiles,SMB,IT Services,West,365000.0,13,35,0.458,-0.303,2,0,11.0,False,255,0,2,False,0,0,110000.0
+AC0995,Vindhya Textiles,SMB,Logistics,West,315000.0,66,30,0.365,0.016,5,0,14.0,False,224,1,2,False,0,0,94000.0
+AC0996,Dhauli Finance,SMB,Logistics,East,155000.0,24,17,0.346,0.045,2,0,16.0,False,237,0,2,True,0,0,46000.0
+AC0997,Ganga Retail,Mid-market,Education,North,1392000.0,34,106,0.696,0.099,1,0,-3.0,True,190,0,3,False,0,0,209000.0
+AC0998,Sarvam Pharma,Mid-market,Education,North,2009000.0,68,147,0.688,-0.031,5,0,26.0,False,38,0,1,False,0,0,904000.0
+AC0999,Sahyadri Finance,SMB,Retail,East,457000.0,35,49,0.628,-0.138,2,0,12.0,False,351,0,3,False,0,0,69000.0
+AC1000,Tejas Foods,SMB,Logistics,West,444000.0,21,43,0.642,-0.263,4,0,4.0,False,249,0,1,False,0,0,200000.0
+AC1001,Nilgiri Motors,Enterprise,Education,North,2284000.0,59,173,0.964,-0.128,3,0,34.0,True,337,0,3,False,0,0,588000.0
+AC1002,Aravali Foods,SMB,Education,North,198000.0,70,25,0.723,0.035,0,0,28.0,True,157,0,1,False,0,0,89000.0
+AC1003,Nilgiri Logistics,SMB,Logistics,South,924000.0,69,96,0.715,-0.155,2,1,48.0,True,283,0,2,False,1,0,277000.0
+AC1004,Konark Infotech,SMB,BFSI,West,393000.0,66,46,0.83,0.008,4,0,77.0,True,351,0,2,False,0,0,134000.0
+AC1005,Sarvam Pharma,Enterprise,Healthcare,East,2660000.0,28,234,0.449,-0.109,1,1,-18.0,False,240,0,1,False,0,0,1197000.0
+AC1006,Konark Logistics,SMB,IT Services,West,467000.0,35,51,0.708,-0.106,4,0,10.0,False,99,1,1,False,0,0,210000.0
+AC1007,Sahyadri Logistics,SMB,BFSI,North,602000.0,38,66,0.852,0.208,1,0,10.0,False,22,0,2,False,0,0,211000.0
+AC1008,Dhauli Motors,SMB,Retail,East,360000.0,41,37,0.706,-0.156,0,0,16.0,False,153,1,1,False,0,0,162000.0
+AC1009,Ganga Infotech,SMB,Retail,West,344000.0,15,34,0.725,0.08,3,0,50.0,False,208,0,1,False,0,0,155000.0
+AC1010,Aravali Pharma,SMB,BFSI,West,125000.0,64,16,0.788,-0.043,3,0,24.0,False,133,0,1,False,0,1,59000.0
+AC1011,Sahyadri Pharma,SMB,Education,North,602000.0,39,53,0.887,-0.098,1,0,41.0,False,60,0,2,False,1,0,222000.0
+AC1012,Ajanta Motors,Mid-market,BFSI,South,1043000.0,34,83,0.539,-0.269,2,0,18.0,False,253,0,1,False,0,0,469000.0
+AC1013,Ajanta Motors,Mid-market,IT Services,South,618000.0,20,55,0.698,-0.034,0,0,-4.0,False,235,0,1,False,0,0,278000.0
+AC1014,Navya Retail,Mid-market,Manufacturing,West,1849000.0,33,153,0.282,0.171,7,1,-4.0,True,11,0,3,False,0,0,277000.0
+AC1015,Navya Textiles,Mid-market,Healthcare,South,864000.0,53,66,1.002,0.048,1,0,88.0,False,296,0,1,False,0,1,498000.0
+AC1016,Tejas Pharma,SMB,Retail,East,299000.0,44,26,0.477,-0.177,6,0,-6.0,False,25,0,1,False,0,0,135000.0
+AC1017,Nilgiri Logistics,SMB,Retail,North,293000.0,66,27,0.651,0.086,1,0,24.0,False,307,0,1,False,0,1,132000.0
+AC1018,Sarvam Infotech,SMB,Manufacturing,North,458000.0,21,50,0.848,-0.092,0,0,-6.0,True,163,0,2,False,0,0,160000.0
+AC1019,Ajanta Logistics,Mid-market,BFSI,North,787000.0,71,80,0.895,0.286,1,0,76.0,False,90,0,3,False,0,1,175000.0
+AC1020,Ganga Foods,Mid-market,Retail,North,725000.0,6,65,0.819,-0.011,2,0,69.0,True,31,0,1,False,0,1,351000.0
+AC1021,Sanchi Finance,SMB,Healthcare,West,480000.0,14,53,0.605,0.305,4,0,42.0,True,323,0,3,False,0,0,72000.0
+AC1022,Aravali Retail,SMB,BFSI,North,207000.0,5,19,0.837,0.047,2,0,-35.0,False,134,0,2,False,0,0,71000.0
+AC1023,Dhauli Logistics,SMB,Logistics,South,410000.0,67,34,0.94,0.107,2,0,81.0,False,359,0,1,False,0,0,223000.0
+AC1024,Aravali Foods,SMB,BFSI,West,355000.0,58,36,0.483,-0.129,2,0,-20.0,False,86,0,1,True,1,0,160000.0
+AC1025,Sarvam Motors,Mid-market,Healthcare,West,799000.0,12,69,0.712,0.011,3,1,22.0,True,133,0,3,False,0,0,120000.0
+AC1026,Hampi Motors,SMB,Retail,East,307000.0,70,28,0.511,0.076,0,0,8.0,False,126,1,1,False,0,0,138000.0
+AC1027,Konark Textiles,SMB,BFSI,South,218000.0,26,20,0.725,-0.097,0,0,27.0,False,231,0,1,False,0,0,98000.0
+AC1028,Sanchi Finance,Enterprise,Logistics,North,5082000.0,48,499,0.396,-0.031,6,0,26.0,True,334,0,1,False,0,0,2287000.0
+AC1029,Sanchi Infotech,SMB,BFSI,West,144000.0,12,15,0.821,-0.003,2,0,27.0,False,129,0,1,False,0,0,70000.0
+AC1030,Aravali Retail,SMB,Manufacturing,East,117000.0,30,12,0.614,-0.119,3,1,33.0,True,347,0,2,False,1,0,35000.0
+AC1031,Konark Infotech,Mid-market,IT Services,West,1968000.0,20,161,0.903,0.071,2,0,94.0,True,62,0,2,False,0,0,741000.0
+AC1032,Dhauli Pharma,SMB,IT Services,East,351000.0,52,31,1.002,0.137,1,0,61.0,False,288,0,1,False,0,0,202000.0
+AC1033,Kaveri Motors,Enterprise,IT Services,South,2257000.0,63,173,0.741,-0.112,6,1,-6.0,True,298,1,3,False,1,0,339000.0
+AC1034,Ajanta Textiles,Mid-market,Healthcare,East,1531000.0,18,161,0.885,-0.077,2,0,49.0,False,9,1,2,False,0,0,563000.0
+AC1035,Sarvam Pharma,SMB,Logistics,South,241000.0,15,21,0.507,-0.067,3,1,-11.0,True,270,0,1,False,0,0,108000.0
+AC1036,Aravali Motors,SMB,Healthcare,East,121000.0,18,15,0.445,0.099,1,0,15.0,False,259,0,1,False,0,1,54000.0
+AC1037,Sarvam Textiles,Mid-market,Healthcare,West,608000.0,39,54,0.329,-0.062,1,0,50.0,False,63,2,2,False,0,0,182000.0
+AC1038,Hampi Logistics,Enterprise,Healthcare,North,4661000.0,43,500,0.539,-0.017,0,0,41.0,False,361,0,1,False,0,0,2097000.0
+AC1039,Konark Infotech,SMB,IT Services,North,160000.0,60,20,0.507,-0.045,0,0,33.0,True,68,0,1,False,0,0,72000.0
+AC1040,Kaveri Pharma,Mid-market,Healthcare,East,621000.0,56,61,0.558,0.049,1,0,23.0,True,142,0,2,False,0,0,186000.0
+AC1041,Hampi Infotech,SMB,IT Services,North,271000.0,11,30,0.542,-0.115,2,0,51.0,False,73,0,1,False,0,0,122000.0
+AC1042,Vindhya Finance,SMB,Retail,South,99000.0,45,11,0.619,0.355,1,0,28.0,False,218,0,1,True,0,0,45000.0
+AC1043,Hampi Foods,Mid-market,Manufacturing,South,1193000.0,6,101,0.377,0.066,4,0,36.0,True,40,0,2,False,0,0,358000.0
+AC1044,Dhauli Pharma,SMB,BFSI,East,385000.0,53,35,0.954,0.377,0,0,100.0,False,43,0,1,False,0,0,212000.0
+AC1045,Vindhya Finance,Mid-market,Logistics,West,586000.0,68,46,0.886,0.113,1,0,50.0,False,334,1,1,False,0,0,304000.0
+AC1046,Hampi Foods,Mid-market,IT Services,West,1186000.0,4,94,0.557,0.003,1,0,54.0,False,320,0,1,True,0,1,534000.0
+AC1047,Sanchi Foods,SMB,IT Services,South,183000.0,20,23,0.642,0.228,5,0,49.0,True,38,0,3,False,0,0,27000.0
+AC1048,Navya Motors,SMB,BFSI,West,551000.0,20,61,0.536,0.107,2,0,41.0,True,133,0,1,False,0,0,248000.0
+AC1049,Lothal Motors,Enterprise,Education,West,21561000.0,21,1698,0.722,-0.024,2,1,77.0,True,63,0,1,False,0,0,9702000.0
+AC1050,Ganga Infotech,Mid-market,Manufacturing,North,684000.0,47,72,0.778,0.064,1,0,13.0,False,364,0,1,False,0,0,317000.0
+AC1051,Aravali Logistics,SMB,Manufacturing,South,142000.0,31,15,0.426,0.137,2,0,43.0,True,355,0,2,False,0,0,43000.0
+AC1052,Tejas Textiles,Mid-market,BFSI,North,1907000.0,68,157,0.629,0.056,0,0,36.0,False,295,1,2,False,0,0,572000.0
+AC1053,Navya Logistics,Enterprise,Retail,East,2335000.0,26,188,0.484,0.008,2,0,9.0,True,179,0,1,False,0,0,1051000.0
+AC1054,Nilgiri Motors,Enterprise,Logistics,East,3226000.0,27,309,0.782,-0.28,1,0,-4.0,True,266,0,1,False,0,0,1503000.0
+AC1055,Tejas Textiles,SMB,Manufacturing,North,374000.0,65,38,0.593,-0.042,1,0,44.0,False,346,1,2,False,0,0,112000.0
+AC1056,Tejas Finance,SMB,Education,West,304000.0,64,27,0.284,-0.09,7,0,30.0,True,246,0,1,False,0,0,137000.0
+AC1057,Sanchi Infotech,SMB,Healthcare,West,462000.0,68,36,0.715,0.262,1,0,63.0,True,32,1,1,True,0,0,208000.0
+AC1058,Konark Textiles,Mid-market,Logistics,East,555000.0,34,61,0.782,0.32,2,0,100.0,True,274,2,1,False,0,0,259000.0
+AC1059,Tejas Motors,SMB,Healthcare,South,694000.0,39,80,0.881,-0.134,0,0,13.0,True,141,0,2,False,0,0,254000.0
+AC1060,Vindhya Finance,SMB,Education,East,664000.0,68,68,0.884,-0.037,1,0,-4.0,False,33,0,2,False,0,0,244000.0
+AC1061,Navya Pharma,Mid-market,Retail,South,480000.0,30,38,0.476,0.194,1,0,20.0,False,333,0,2,True,0,0,144000.0
+AC1062,Sanchi Finance,Mid-market,BFSI,West,388000.0,12,31,0.406,-0.035,3,0,21.0,False,208,0,2,False,0,0,116000.0
+AC1063,Ganga Finance,Mid-market,Manufacturing,South,838000.0,68,91,0.768,0.005,1,0,54.0,True,18,1,1,False,1,0,385000.0
+AC1064,Hampi Retail,SMB,IT Services,North,285000.0,8,26,0.748,-0.082,3,0,-4.0,False,26,0,2,False,1,0,86000.0
+AC1065,Sanchi Finance,SMB,IT Services,East,168000.0,4,17,0.619,0.12,1,1,38.0,False,348,1,1,True,1,0,76000.0
+AC1066,Konark Textiles,SMB,Logistics,East,159000.0,53,18,0.778,0.146,4,0,36.0,False,264,1,2,False,0,0,50000.0
+AC1067,Sanchi Pharma,SMB,Education,South,313000.0,34,28,0.747,-0.027,2,1,77.0,True,256,0,3,False,0,0,47000.0
+AC1068,Navya Textiles,SMB,Retail,East,560000.0,26,59,0.494,-0.084,1,0,30.0,False,51,1,1,False,1,0,252000.0
+AC1069,Navya Logistics,Mid-market,BFSI,North,835000.0,47,89,0.348,0.24,5,0,18.0,False,107,0,3,False,0,0,125000.0
+AC1070,Hampi Pharma,SMB,Education,South,182000.0,67,18,0.541,0.137,1,1,32.0,False,246,0,2,False,0,0,55000.0
+AC1071,Ganga Infotech,SMB,Healthcare,East,111000.0,35,12,0.388,-0.123,4,0,-7.0,True,216,0,2,False,1,0,33000.0
+AC1072,Aravali Logistics,SMB,IT Services,West,604000.0,26,62,0.406,-0.219,2,0,-55.0,False,45,1,2,False,1,0,181000.0
+AC1073,Konark Finance,Mid-market,Manufacturing,North,1021000.0,22,93,0.402,-0.099,2,0,-18.0,True,46,0,2,False,1,0,306000.0
+AC1074,Hampi Motors,Mid-market,Logistics,North,528000.0,32,44,0.585,0.053,4,0,10.0,True,241,0,2,False,0,0,158000.0
+AC1075,Lothal Retail,SMB,Manufacturing,North,272000.0,24,27,0.484,0.042,1,0,21.0,False,48,0,2,False,0,0,82000.0
+AC1076,Vindhya Retail,SMB,IT Services,West,314000.0,28,28,0.907,0.055,5,0,40.0,False,101,0,2,False,0,0,119000.0
+AC1077,Sahyadri Retail,Mid-market,Logistics,South,2879000.0,37,305,0.65,-0.063,0,0,48.0,False,158,0,1,False,0,0,1296000.0
+AC1078,Dhauli Finance,Mid-market,BFSI,East,833000.0,37,81,0.88,-0.056,4,0,74.0,False,350,1,2,False,0,0,304000.0
+AC1079,Ganga Retail,SMB,IT Services,East,213000.0,41,25,0.562,0.048,1,0,71.0,True,134,1,2,False,0,0,64000.0
+AC1080,Vindhya Foods,SMB,IT Services,West,307000.0,3,26,0.695,-0.094,1,0,0.0,False,314,1,3,False,0,0,46000.0
+AC1081,Dhauli Motors,Mid-market,Retail,South,757000.0,14,62,0.579,0.164,1,0,13.0,False,292,0,1,False,0,0,341000.0
+AC1082,Dhauli Logistics,Enterprise,Logistics,South,2257000.0,41,175,0.621,0.06,2,0,49.0,False,246,0,2,False,0,0,677000.0
+AC1083,Navya Finance,Enterprise,Healthcare,North,4462000.0,65,352,0.449,0.151,0,0,60.0,True,182,0,1,False,0,0,2008000.0
+AC1084,Sanchi Finance,SMB,Logistics,West,372000.0,60,31,0.588,0.167,3,0,38.0,False,358,1,1,False,0,0,167000.0
+AC1085,Navya Textiles,SMB,Logistics,West,353000.0,69,31,0.847,-0.261,1,0,34.0,True,87,0,2,True,0,0,123000.0
+AC1086,Sanchi Infotech,SMB,BFSI,East,218000.0,36,19,0.783,0.078,3,0,70.0,False,105,0,1,False,0,0,102000.0
+AC1087,Hampi Textiles,SMB,BFSI,West,267000.0,11,24,0.652,-0.104,3,0,18.0,True,188,0,1,False,0,0,120000.0
+AC1088,Kaveri Infotech,SMB,Healthcare,East,275000.0,18,32,0.809,-0.002,6,0,22.0,False,90,0,1,False,0,0,132000.0
+AC1089,Kaveri Textiles,Mid-market,Manufacturing,North,1465000.0,19,108,0.703,0.05,3,0,59.0,False,296,0,1,False,0,0,659000.0
+AC1090,Konark Foods,SMB,Manufacturing,East,771000.0,2,76,0.766,-0.093,1,0,31.0,False,316,0,1,False,0,0,353000.0
+AC1091,Tejas Infotech,SMB,Logistics,East,138000.0,65,16,0.542,-0.168,2,0,-21.0,True,5,0,2,False,0,0,41000.0
+AC1092,Konark Retail,Enterprise,Retail,South,4448000.0,30,398,0.818,-0.121,1,0,21.0,True,19,0,2,True,0,0,1486000.0
+AC1093,Nilgiri Logistics,Mid-market,Education,North,1888000.0,10,177,0.357,0.153,6,0,19.0,False,193,0,1,False,0,0,850000.0
+AC1094,Sahyadri Finance,SMB,Retail,East,462000.0,59,41,0.635,0.052,1,0,65.0,False,262,0,3,False,0,0,69000.0
+AC1095,Kaveri Pharma,SMB,Logistics,West,300000.0,6,33,0.629,0.077,0,0,35.0,False,107,0,3,False,0,0,45000.0
+AC1096,Vindhya Pharma,Mid-market,Healthcare,East,1897000.0,41,147,0.766,-0.066,4,1,77.0,True,150,1,3,False,0,0,299000.0
+AC1097,Navya Retail,Mid-market,Education,East,495000.0,47,52,0.468,0.246,4,0,18.0,False,144,0,1,False,0,0,223000.0
+AC1098,Konark Foods,SMB,BFSI,North,294000.0,10,26,0.478,0.134,4,1,27.0,False,252,0,1,False,0,0,132000.0
+AC1099,Sanchi Finance,Mid-market,Manufacturing,West,938000.0,17,82,0.679,0.259,3,0,83.0,False,81,0,1,False,0,1,422000.0
+AC1100,Ajanta Infotech,SMB,Healthcare,South,98000.0,53,12,0.544,0.079,1,0,26.0,False,123,0,2,False,0,0,29000.0
+AC1101,Lothal Pharma,SMB,Education,West,896000.0,45,70,0.644,-0.118,2,0,16.0,False,23,0,2,False,1,0,269000.0
+AC1102,Sahyadri Foods,Mid-market,Logistics,East,494000.0,2,42,0.729,-0.143,1,0,42.0,True,117,0,3,False,0,1,74000.0
+AC1103,Hampi Finance,SMB,Manufacturing,South,156000.0,51,15,0.412,-0.004,1,0,33.0,False,154,0,3,False,0,0,23000.0
+AC1104,Sanchi Pharma,SMB,Retail,North,242000.0,68,25,0.631,0.006,2,0,49.0,False,62,0,1,False,0,0,109000.0
+AC1105,Sanchi Foods,SMB,Manufacturing,East,384000.0,59,45,0.729,0.102,1,0,57.0,False,145,0,2,False,0,0,115000.0
+AC1106,Ganga Retail,SMB,Education,North,560000.0,66,43,0.94,-0.017,1,0,54.0,False,149,1,3,False,0,0,137000.0
+AC1107,Nilgiri Retail,SMB,Logistics,North,573000.0,43,53,0.252,0.095,4,0,18.0,False,324,1,1,False,0,0,258000.0
+AC1108,Ajanta Logistics,SMB,Healthcare,West,397000.0,57,35,0.643,-0.161,5,0,48.0,False,347,0,2,False,0,0,119000.0
+AC1109,Kaveri Logistics,SMB,Retail,South,345000.0,8,39,0.833,0.231,0,0,64.0,False,194,0,1,False,0,1,170000.0
+AC1110,Aravali Logistics,SMB,Retail,West,168000.0,27,18,0.717,0.057,1,0,60.0,False,98,0,1,True,0,0,76000.0
+AC1111,Konark Retail,SMB,BFSI,East,527000.0,66,42,0.901,0.066,3,0,42.0,False,252,0,2,False,0,0,198000.0
+AC1112,Vindhya Motors,Mid-market,Retail,South,344000.0,19,38,0.707,-0.012,3,0,27.0,False,243,0,2,False,0,0,103000.0
+AC1113,Vindhya Retail,Mid-market,Manufacturing,North,2253000.0,37,234,0.573,-0.031,0,0,58.0,True,275,1,1,True,1,0,1014000.0
+AC1114,Konark Foods,Mid-market,Retail,North,793000.0,4,78,0.373,-0.046,9,0,42.0,True,166,0,1,False,1,0,357000.0
+AC1115,Lothal Pharma,SMB,Manufacturing,East,676000.0,33,67,0.677,0.041,2,0,64.0,False,151,1,1,False,0,0,304000.0
+AC1116,Navya Logistics,Enterprise,Manufacturing,North,5182000.0,54,386,0.292,-0.049,2,0,32.0,True,188,0,1,False,0,0,2332000.0
+AC1117,Konark Pharma,Mid-market,Healthcare,East,1024000.0,51,106,0.929,-0.149,3,1,62.0,False,279,0,2,False,1,0,399000.0
+AC1118,Aravali Finance,SMB,IT Services,South,145000.0,68,17,0.744,0.037,2,0,39.0,False,101,0,1,False,0,0,65000.0
+AC1119,Navya Infotech,SMB,Healthcare,West,399000.0,20,36,0.465,-0.02,3,0,-16.0,True,184,0,1,False,0,0,180000.0
+AC1120,Ganga Textiles,SMB,Manufacturing,South,189000.0,22,17,0.516,-0.03,3,0,48.0,False,328,1,3,False,0,0,28000.0
+AC1121,Tejas Pharma,SMB,Healthcare,South,332000.0,27,32,0.897,0.082,2,1,66.0,True,343,0,1,False,0,0,174000.0
+AC1122,Navya Infotech,Mid-market,IT Services,West,1011000.0,18,105,0.528,-0.06,5,0,48.0,False,344,1,1,False,0,1,455000.0
+AC1123,Ajanta Logistics,Mid-market,Manufacturing,West,1503000.0,33,125,0.738,0.069,2,1,39.0,False,364,1,1,False,0,0,676000.0
+AC1124,Sanchi Infotech,Mid-market,Education,North,930000.0,39,97,0.778,-0.108,1,0,33.0,False,322,0,2,False,0,0,292000.0
+AC1125,Aravali Infotech,SMB,Healthcare,North,158000.0,60,20,0.408,-0.01,0,0,10.0,True,46,1,1,False,0,0,71000.0
+AC1126,Sanchi Pharma,SMB,Education,East,531000.0,63,47,0.806,0.108,1,0,57.0,False,152,0,3,False,0,0,94000.0
+AC1127,Sahyadri Pharma,Mid-market,Education,North,1099000.0,45,117,0.866,-0.154,3,0,17.0,False,334,0,1,False,0,0,558000.0
+AC1128,Lothal Pharma,Mid-market,Manufacturing,North,1418000.0,44,160,0.586,-0.061,1,0,29.0,True,332,0,1,False,0,0,638000.0
+AC1129,Sahyadri Logistics,SMB,BFSI,North,311000.0,30,30,0.858,0.102,0,0,47.0,False,299,0,2,True,0,1,110000.0
+AC1130,Aravali Logistics,SMB,Education,South,264000.0,55,24,0.762,0.058,2,0,31.0,True,60,0,1,False,0,0,120000.0
+AC1131,Aravali Foods,Mid-market,IT Services,East,473000.0,29,41,0.403,0.207,3,1,5.0,True,167,0,1,False,0,0,213000.0
+AC1132,Kaveri Infotech,SMB,BFSI,West,584000.0,67,51,0.856,-0.039,2,0,54.0,False,251,0,1,False,1,0,294000.0
+AC1133,Sahyadri Logistics,Mid-market,BFSI,West,905000.0,54,69,0.881,-0.085,0,0,54.0,False,212,0,2,False,0,0,331000.0
+AC1134,Nilgiri Logistics,Mid-market,Education,West,408000.0,55,44,0.309,-0.253,3,0,-18.0,True,30,1,2,False,1,0,122000.0
+AC1135,Navya Motors,Mid-market,Manufacturing,East,989000.0,52,82,0.573,0.11,3,0,8.0,True,239,0,2,False,0,0,297000.0
+AC1136,Ganga Textiles,Mid-market,Education,North,1103000.0,27,97,0.457,0.102,4,1,8.0,False,145,1,2,False,0,1,331000.0
+AC1137,Sahyadri Textiles,SMB,Education,West,351000.0,65,32,0.833,-0.083,2,0,57.0,False,146,1,1,False,0,1,173000.0
+AC1138,Sarvam Infotech,SMB,Logistics,South,373000.0,59,35,0.661,-0.024,2,1,51.0,False,302,0,2,False,0,0,112000.0
+AC1139,Dhauli Logistics,SMB,BFSI,South,138000.0,57,17,0.707,-0.003,3,0,59.0,False,131,0,2,False,0,0,41000.0
+AC1140,Kaveri Logistics,SMB,Logistics,South,142000.0,15,18,0.518,0.209,2,0,-10.0,True,140,0,1,True,1,0,64000.0
+AC1141,Ajanta Infotech,Enterprise,Education,North,4216000.0,30,354,0.681,0.258,0,0,39.0,False,166,0,1,False,0,0,1897000.0
+AC1142,Sahyadri Logistics,SMB,IT Services,South,219000.0,38,20,0.948,0.055,2,1,44.0,False,30,0,2,False,0,0,87000.0
+AC1143,Nilgiri Finance,SMB,Manufacturing,West,647000.0,28,73,0.562,0.021,3,0,18.0,False,364,1,3,False,0,0,97000.0
+AC1144,Aravali Foods,Enterprise,IT Services,South,2907000.0,49,290,0.557,0.002,2,0,1.0,True,76,0,2,False,0,0,872000.0
+AC1145,Nilgiri Motors,SMB,IT Services,West,288000.0,19,29,0.419,-0.052,2,1,-13.0,False,158,0,2,False,0,0,86000.0
+AC1146,Konark Infotech,SMB,Healthcare,East,242000.0,70,22,0.697,-0.173,3,0,-12.0,False,351,0,1,False,0,1,109000.0
+AC1147,Navya Finance,Mid-market,Retail,West,2596000.0,17,200,0.892,0.084,1,0,23.0,True,152,0,1,False,0,0,1353000.0
+AC1148,Navya Foods,Enterprise,IT Services,North,4412000.0,64,390,0.944,-0.006,0,0,48.0,False,232,0,2,False,0,0,1752000.0
+AC1149,Vindhya Retail,SMB,BFSI,North,290000.0,51,27,0.635,-0.025,1,0,75.0,False,206,0,2,False,0,0,87000.0
+AC1150,Vindhya Retail,Enterprise,Retail,West,2373000.0,18,218,0.76,0.107,4,0,40.0,True,94,1,1,False,0,0,1080000.0
+AC1151,Ajanta Finance,Mid-market,Manufacturing,South,1051000.0,54,81,0.48,0.102,2,0,54.0,False,269,1,2,False,0,0,315000.0
+AC1152,Nilgiri Textiles,SMB,Retail,East,255000.0,18,22,0.544,0.164,2,0,76.0,False,52,0,1,False,0,0,115000.0
+AC1153,Sarvam Logistics,Mid-market,Retail,South,609000.0,58,48,0.684,0.059,3,0,23.0,True,364,1,1,False,0,0,274000.0
+AC1154,Lothal Pharma,Mid-market,Logistics,South,2003000.0,11,148,0.531,0.116,0,0,75.0,False,256,0,1,False,0,0,901000.0
+AC1155,Navya Retail,Mid-market,Healthcare,North,1523000.0,51,144,0.874,0.175,1,0,57.0,True,99,0,2,False,0,1,552000.0
+AC1156,Sanchi Textiles,Mid-market,IT Services,East,1370000.0,46,109,0.69,-0.094,3,0,39.0,False,74,0,1,False,0,0,616000.0
+AC1157,Tejas Retail,Enterprise,Logistics,South,3170000.0,26,235,0.565,0.251,3,1,2.0,True,272,0,1,False,0,0,1426000.0
+AC1158,Aravali Finance,Mid-market,Manufacturing,North,2479000.0,29,229,0.841,-0.118,0,0,12.0,False,267,0,2,False,1,0,856000.0
+AC1159,Sahyadri Motors,Mid-market,Healthcare,North,867000.0,11,73,0.693,0.14,1,0,14.0,True,257,0,2,False,0,0,260000.0
+AC1160,Konark Pharma,Mid-market,BFSI,South,506000.0,23,42,0.863,-0.031,5,0,89.0,True,218,0,1,False,0,1,256000.0
+AC1161,Navya Motors,SMB,BFSI,West,206000.0,5,18,0.776,0.114,1,0,63.0,True,10,0,1,False,0,0,95000.0
+AC1162,Vindhya Foods,SMB,Manufacturing,North,242000.0,26,23,0.503,0.256,1,0,35.0,False,193,0,1,False,0,0,109000.0
+AC1163,Kaveri Finance,SMB,Logistics,North,579000.0,39,62,0.747,0.056,5,1,28.0,False,135,0,1,False,0,0,261000.0
+AC1164,Konark Pharma,SMB,Manufacturing,West,286000.0,39,26,0.953,0.067,2,0,2.0,False,198,0,1,False,0,0,158000.0
+AC1165,Tejas Pharma,SMB,BFSI,East,268000.0,37,25,0.554,0.051,1,0,-8.0,True,17,0,2,False,0,0,80000.0
+AC1166,Ajanta Infotech,Enterprise,BFSI,North,4716000.0,16,505,0.46,-0.196,2,0,-2.0,False,185,0,1,False,1,0,2122000.0
+AC1167,Sahyadri Finance,Mid-market,Manufacturing,West,1115000.0,19,122,0.565,-0.221,1,0,-6.0,True,344,0,1,False,0,0,502000.0
+AC1168,Kaveri Motors,Mid-market,Education,West,448000.0,41,39,0.805,0.068,1,0,20.0,False,245,0,2,False,0,0,147000.0
+AC1169,Konark Retail,SMB,BFSI,East,373000.0,41,34,0.677,0.044,1,0,37.0,False,90,0,3,True,0,0,56000.0
+AC1170,Lothal Finance,Enterprise,Logistics,North,2558000.0,9,244,0.525,0.127,1,1,31.0,True,7,0,1,False,0,0,1151000.0
+AC1171,Sanchi Motors,SMB,Education,North,167000.0,32,16,0.798,0.091,6,0,10.0,True,186,1,3,False,0,0,29000.0
+AC1172,Aravali Motors,Mid-market,BFSI,North,1657000.0,3,166,0.449,-0.047,1,0,-1.0,False,206,0,1,False,0,0,746000.0
+AC1173,Ganga Foods,SMB,Healthcare,East,127000.0,50,14,0.513,-0.045,0,0,44.0,False,126,0,1,False,0,1,57000.0
+AC1174,Tejas Motors,SMB,Retail,North,328000.0,38,37,0.572,0.029,0,0,48.0,False,178,0,2,False,0,0,98000.0
+AC1175,Konark Infotech,SMB,Retail,East,254000.0,10,22,0.16,-0.051,1,1,14.0,True,128,0,2,False,0,0,76000.0
+AC1176,Dhauli Motors,SMB,Manufacturing,South,412000.0,26,39,0.374,0.158,7,0,29.0,False,163,0,1,False,0,0,185000.0
+AC1177,Hampi Infotech,SMB,BFSI,West,688000.0,7,59,0.649,0.017,2,0,13.0,False,26,0,2,False,0,0,206000.0
+AC1178,Aravali Textiles,Mid-market,Education,East,3168000.0,54,257,1.065,-0.041,5,1,91.0,False,299,0,2,False,0,1,1449000.0
+AC1179,Tejas Motors,Enterprise,Retail,West,2764000.0,47,268,0.536,-0.176,3,0,16.0,False,318,0,2,False,0,0,829000.0
+AC1180,Ajanta Finance,SMB,Education,North,310000.0,26,27,0.653,0.03,4,1,25.0,False,282,0,1,True,0,0,140000.0
+AC1181,Sanchi Foods,Mid-market,Retail,North,1165000.0,35,88,0.554,-0.192,0,0,7.0,False,309,1,1,False,1,0,524000.0
+AC1182,Sarvam Motors,Mid-market,Education,North,700000.0,20,74,0.74,-0.04,1,0,27.0,True,349,0,2,False,0,1,210000.0
+AC1183,Navya Infotech,SMB,BFSI,West,153000.0,33,14,0.706,-0.056,0,0,29.0,False,345,0,1,True,0,0,69000.0
+AC1184,Sarvam Foods,Mid-market,Healthcare,East,731000.0,5,65,0.739,-0.093,1,0,32.0,False,16,0,1,False,0,0,329000.0
+AC1185,Nilgiri Logistics,SMB,Retail,North,131000.0,37,13,0.661,-0.074,2,0,25.0,False,158,0,2,False,0,0,39000.0
+AC1186,Nilgiri Retail,SMB,Healthcare,East,500000.0,22,52,0.547,0.02,3,0,19.0,False,111,0,2,False,1,0,150000.0
+AC1187,Ganga Finance,SMB,Logistics,South,871000.0,44,96,0.375,-0.212,4,0,-6.0,True,241,3,1,False,1,0,392000.0
+AC1188,Sanchi Pharma,Mid-market,Healthcare,West,583000.0,23,57,0.687,0.162,2,0,-1.0,False,302,0,2,False,0,0,175000.0
+AC1189,Sahyadri Textiles,SMB,Education,North,178000.0,6,22,0.376,-0.01,7,0,61.0,False,130,1,1,False,1,0,80000.0
+AC1190,Ajanta Motors,Mid-market,BFSI,South,2616000.0,15,290,0.83,0.126,2,0,39.0,False,181,1,2,True,0,0,889000.0
+AC1191,Hampi Finance,SMB,Logistics,North,118000.0,58,12,0.647,0.011,2,0,17.0,False,361,0,3,False,0,1,18000.0
+AC1192,Nilgiri Finance,Enterprise,Education,West,3303000.0,4,342,0.785,-0.129,0,0,21.0,True,50,0,3,False,0,0,553000.0
+AC1193,Hampi Retail,SMB,Education,West,688000.0,52,57,0.29,-0.197,2,0,4.0,False,36,0,3,False,0,0,103000.0
+AC1194,Nilgiri Foods,Mid-market,Healthcare,South,1277000.0,20,109,0.695,0.18,3,0,35.0,True,139,0,1,False,0,1,575000.0
+AC1195,Konark Logistics,Enterprise,Healthcare,South,3657000.0,56,393,0.283,0.119,7,1,56.0,True,187,1,1,False,0,0,1646000.0
+AC1196,Vindhya Retail,SMB,Education,East,469000.0,42,52,0.316,-0.066,3,0,15.0,False,253,0,2,False,1,0,141000.0
+AC1197,Dhauli Infotech,Mid-market,Logistics,South,1030000.0,61,103,0.712,0.207,5,0,99.0,False,322,0,1,False,0,1,463000.0
+AC1198,Sahyadri Retail,SMB,Logistics,West,223000.0,56,24,0.401,-0.105,3,0,-1.0,False,260,0,3,False,0,0,33000.0
+AC1199,Sahyadri Textiles,SMB,Logistics,West,489000.0,11,43,0.95,0.194,2,1,33.0,False,330,0,2,True,0,0,196000.0
+AC1200,Lothal Textiles,SMB,Healthcare,South,399000.0,44,43,0.63,0.029,1,0,32.0,False,337,1,1,True,0,0,180000.0
+AC1201,Sahyadri Retail,SMB,Manufacturing,East,466000.0,63,51,0.815,-0.025,2,0,8.0,False,152,2,1,True,0,0,225000.0
+AC1202,Sanchi Foods,Enterprise,Education,North,9039000.0,45,817,0.354,0.236,3,0,37.0,False,240,0,2,False,0,0,2712000.0
+AC1203,Navya Finance,SMB,Education,South,170000.0,71,16,0.345,0.062,5,3,16.0,True,214,0,2,False,0,0,51000.0
+AC1204,Tejas Foods,Mid-market,Healthcare,South,613000.0,52,47,0.894,-0.066,4,0,-4.0,False,209,0,1,False,0,0,320000.0
+AC1205,Nilgiri Infotech,Mid-market,Logistics,West,925000.0,12,70,0.974,-0.074,1,0,54.0,True,203,0,1,False,0,1,520000.0
+AC1206,Nilgiri Finance,Mid-market,Retail,North,627000.0,24,71,0.911,-0.285,1,0,29.0,False,229,0,2,False,0,0,239000.0
+AC1207,Ajanta Retail,Enterprise,Retail,North,2710000.0,63,228,0.91,-0.002,3,1,19.0,True,23,0,1,False,0,0,1437000.0
+AC1208,Sahyadri Infotech,Mid-market,Logistics,East,934000.0,13,70,0.636,-0.089,1,0,43.0,True,85,1,1,False,0,0,420000.0
+AC1209,Dhauli Logistics,Mid-market,Education,West,701000.0,5,58,1.006,0.238,1,0,86.0,False,134,1,2,False,0,1,300000.0
+AC1210,Hampi Retail,Mid-market,IT Services,East,896000.0,46,73,0.769,0.047,3,0,26.0,False,262,0,1,True,0,0,412000.0
+AC1211,Ganga Finance,SMB,Logistics,North,410000.0,30,46,0.532,-0.099,4,0,41.0,False,166,0,1,False,0,0,184000.0
+AC1212,Aravali Textiles,Mid-market,Manufacturing,South,1659000.0,5,169,0.675,-0.152,2,0,61.0,False,250,1,2,True,0,0,498000.0
+AC1213,Ajanta Logistics,Enterprise,Retail,East,1736000.0,66,135,0.55,0.089,1,1,15.0,False,8,0,2,False,0,0,521000.0
+AC1214,Sahyadri Foods,SMB,Manufacturing,South,197000.0,26,20,0.991,-0.094,1,0,39.0,False,249,1,3,False,0,0,53000.0
+AC1215,Vindhya Finance,SMB,Manufacturing,North,247000.0,34,28,0.891,0.086,3,0,42.0,False,289,0,2,False,0,0,92000.0
+AC1216,Sanchi Foods,Mid-market,Retail,East,1257000.0,51,132,0.631,-0.012,1,1,18.0,False,51,0,3,False,0,0,189000.0
+AC1217,Kaveri Motors,SMB,Retail,South,72000.0,46,9,0.525,0.002,2,1,28.0,True,319,0,1,False,0,0,32000.0
+AC1218,Aravali Textiles,Mid-market,Logistics,North,980000.0,37,77,0.57,0.064,2,0,39.0,False,191,0,1,False,0,0,441000.0
+AC1219,Aravali Infotech,SMB,Healthcare,East,415000.0,67,35,0.337,-0.032,6,0,51.0,False,37,1,1,True,0,1,187000.0
+AC1220,Vindhya Motors,SMB,Healthcare,North,103000.0,13,14,0.759,0.022,0,0,60.0,False,259,0,2,False,0,0,31000.0
+AC1221,Konark Motors,SMB,Manufacturing,South,249000.0,22,29,0.311,-0.185,3,1,-20.0,False,229,0,2,False,0,0,75000.0
+AC1222,Hampi Infotech,Mid-market,BFSI,East,735000.0,51,57,0.362,0.101,2,2,4.0,False,213,0,2,True,1,0,220000.0
+AC1223,Sarvam Foods,SMB,Healthcare,East,798000.0,5,71,0.99,-0.249,1,1,37.0,False,325,0,3,False,0,0,216000.0
+AC1224,Ajanta Retail,Mid-market,BFSI,East,1199000.0,46,93,0.676,-0.186,2,0,29.0,True,297,0,1,False,0,1,540000.0
+AC1225,Aravali Logistics,Enterprise,Healthcare,West,3670000.0,24,284,0.781,0.002,1,0,57.0,True,72,0,1,False,0,1,1708000.0
+AC1226,Navya Pharma,Mid-market,Manufacturing,West,996000.0,10,81,0.703,-0.047,4,1,54.0,True,97,1,2,False,0,0,299000.0
+AC1227,Lothal Finance,SMB,IT Services,West,124000.0,35,16,0.648,-0.059,5,1,70.0,False,212,0,1,False,0,0,56000.0
+AC1228,Sanchi Logistics,Mid-market,BFSI,South,266000.0,47,27,0.891,-0.235,1,0,-13.0,False,219,1,2,False,0,1,99000.0
+AC1229,Nilgiri Retail,Mid-market,Education,West,2206000.0,3,213,0.844,0.021,2,0,12.0,False,172,0,2,False,0,0,765000.0
+AC1230,Nilgiri Logistics,SMB,Retail,East,328000.0,21,35,0.87,-0.176,2,0,34.0,True,298,0,3,False,0,0,69000.0
+AC1231,Konark Motors,SMB,BFSI,West,144000.0,28,16,0.658,-0.138,5,0,4.0,True,318,2,2,False,1,0,43000.0
+AC1232,Navya Retail,Mid-market,Manufacturing,South,632000.0,31,52,0.665,0.044,7,0,-24.0,True,223,0,1,False,1,0,284000.0
+AC1233,Aravali Pharma,SMB,Logistics,North,204000.0,7,19,0.311,-0.146,5,1,-33.0,False,10,1,1,False,1,0,92000.0
+AC1234,Dhauli Textiles,SMB,BFSI,East,185000.0,9,17,0.807,-0.092,2,1,45.0,True,69,1,1,False,0,0,89000.0
+AC1235,Vindhya Retail,Mid-market,IT Services,East,1540000.0,38,115,0.711,0.136,2,0,36.0,True,362,0,1,False,0,0,693000.0
+AC1236,Ajanta Retail,SMB,Retail,South,137000.0,6,17,0.676,0.181,4,0,45.0,False,317,0,2,False,0,0,41000.0
+AC1237,Nilgiri Pharma,SMB,Healthcare,North,242000.0,38,21,0.743,0.024,0,0,14.0,False,300,0,1,False,0,0,109000.0
+AC1238,Sahyadri Textiles,Enterprise,BFSI,East,902000.0,30,72,0.46,0.064,1,0,26.0,False,57,0,2,False,0,0,271000.0
+AC1239,Sanchi Retail,Mid-market,Logistics,East,1345000.0,51,108,0.891,-0.03,3,0,51.0,True,292,0,1,False,1,0,700000.0
+AC1240,Sarvam Infotech,Enterprise,IT Services,North,5534000.0,48,568,0.587,0.065,2,0,50.0,True,77,0,3,False,0,0,830000.0
+AC1241,Nilgiri Motors,Mid-market,IT Services,North,1167000.0,8,110,0.16,-0.078,3,0,28.0,True,8,0,3,False,1,0,175000.0
+AC1242,Nilgiri Foods,Enterprise,Retail,North,2561000.0,4,253,0.625,0.159,2,0,29.0,False,223,1,1,True,0,0,1152000.0
+AC1243,Nilgiri Logistics,SMB,Manufacturing,South,258000.0,64,27,0.669,-0.143,3,0,18.0,False,318,1,1,False,1,0,116000.0
+AC1244,Aravali Infotech,SMB,Retail,North,128000.0,9,15,0.919,0.015,3,0,20.0,False,31,1,3,False,0,0,30000.0
+AC1245,Nilgiri Textiles,SMB,Healthcare,North,221000.0,55,19,0.477,-0.111,4,2,1.0,False,177,0,1,False,1,0,99000.0
+AC1246,Ganga Pharma,SMB,Retail,South,446000.0,17,44,0.355,0.073,7,1,54.0,False,224,0,3,False,0,0,67000.0
+AC1247,Ganga Pharma,SMB,BFSI,West,540000.0,30,43,0.704,-0.215,2,0,25.0,False,32,0,2,False,1,0,162000.0
+AC1248,Vindhya Logistics,Mid-market,Logistics,South,1833000.0,69,161,0.382,-0.017,4,0,46.0,False,157,1,2,False,0,0,550000.0
+AC1249,Kaveri Retail,SMB,Education,South,159000.0,66,17,0.479,0.189,2,0,7.0,False,146,2,2,False,0,0,48000.0
+AC1250,Tejas Textiles,Enterprise,BFSI,West,2429000.0,62,247,0.823,-0.147,0,0,2.0,True,85,0,1,False,0,0,1181000.0
+AC1251,Konark Foods,SMB,Retail,West,118000.0,68,12,0.468,-0.064,2,0,19.0,True,188,0,2,False,0,0,35000.0
+AC1252,Sarvam Finance,SMB,IT Services,North,263000.0,26,27,0.646,-0.011,2,0,38.0,True,61,0,3,False,0,0,39000.0
+AC1253,Nilgiri Pharma,SMB,IT Services,South,155000.0,43,15,0.683,-0.253,4,0,16.0,False,57,1,3,False,0,0,23000.0
+AC1254,Sahyadri Retail,Enterprise,Manufacturing,East,3356000.0,51,332,0.75,-0.038,0,0,63.0,False,13,0,1,False,0,0,1511000.0
+AC1255,Sanchi Foods,SMB,Healthcare,South,105000.0,18,11,0.807,-0.086,2,1,25.0,True,110,0,2,False,0,0,34000.0
+AC1256,Konark Finance,Mid-market,Healthcare,North,2140000.0,55,208,0.937,0.017,1,0,31.0,False,180,1,1,False,0,1,1163000.0
+AC1257,Sanchi Retail,SMB,Healthcare,West,193000.0,69,17,0.73,0.17,2,0,45.0,False,58,0,1,False,0,1,87000.0
+AC1258,Kaveri Motors,SMB,Manufacturing,North,359000.0,8,34,0.587,-0.215,1,0,-3.0,False,15,0,1,False,1,0,162000.0
+AC1259,Dhauli Retail,SMB,Logistics,North,387000.0,50,44,0.433,-0.044,4,0,55.0,False,321,0,1,False,0,0,174000.0
+AC1260,Sanchi Pharma,SMB,Logistics,North,357000.0,14,38,0.319,-0.097,9,0,13.0,False,101,1,2,False,1,0,107000.0
+AC1261,Dhauli Textiles,Mid-market,Retail,West,1193000.0,62,104,0.876,0.11,1,0,53.0,False,321,0,1,False,0,0,612000.0
+AC1262,Aravali Pharma,SMB,Retail,East,84000.0,24,10,0.398,-0.038,5,1,51.0,False,136,0,1,False,0,0,38000.0
+AC1263,Sarvam Textiles,SMB,Education,East,145000.0,48,15,0.944,-0.063,4,1,41.0,False,90,1,1,False,0,1,79000.0
+AC1264,Navya Foods,Mid-market,Logistics,North,1505000.0,23,149,0.535,-0.074,2,0,-1.0,True,283,0,1,False,0,0,677000.0
+AC1265,Dhauli Finance,SMB,Manufacturing,South,430000.0,5,44,0.699,0.119,0,0,58.0,False,335,0,2,False,0,0,129000.0
+AC1266,Kaveri Textiles,SMB,IT Services,West,408000.0,23,40,0.265,-0.134,2,0,53.0,True,278,0,1,False,0,0,184000.0
+AC1267,Sanchi Pharma,SMB,IT Services,West,328000.0,45,29,0.935,0.051,4,0,58.0,True,153,0,3,False,0,0,80000.0
+AC1268,Nilgiri Motors,Enterprise,Retail,North,4771000.0,24,427,0.446,-0.005,1,0,18.0,True,354,0,1,False,0,0,2147000.0
+AC1269,Navya Textiles,Mid-market,Manufacturing,East,433000.0,57,35,0.655,0.081,1,0,59.0,False,198,0,2,False,0,1,130000.0
+AC1270,Vindhya Retail,Mid-market,Logistics,West,1618000.0,64,141,0.07,0.102,3,0,2.0,False,334,0,2,False,0,0,485000.0
+AC1271,Tejas Retail,Mid-market,BFSI,North,698000.0,69,55,0.372,-0.066,5,0,6.0,False,245,0,1,True,1,0,314000.0
+AC1272,Sanchi Retail,Mid-market,Logistics,East,1306000.0,65,128,0.726,-0.093,2,0,4.0,False,68,0,3,False,0,0,196000.0
+AC1273,Kaveri Logistics,Mid-market,Retail,East,856000.0,33,76,0.785,-0.179,3,0,76.0,True,264,0,1,False,0,0,400000.0
+AC1274,Tejas Pharma,Mid-market,Retail,West,2520000.0,68,199,0.937,-0.043,2,0,29.0,False,264,1,1,False,0,0,1369000.0
+AC1275,Dhauli Logistics,Mid-market,Healthcare,West,2304000.0,66,258,0.948,-0.031,2,0,43.0,False,218,0,1,False,0,0,1265000.0
+AC1276,Aravali Finance,Mid-market,Manufacturing,East,1782000.0,59,176,0.662,-0.031,1,0,15.0,True,140,0,1,False,0,0,802000.0
+AC1277,Kaveri Retail,SMB,IT Services,North,181000.0,25,17,0.875,-0.053,1,0,58.0,True,257,0,1,True,0,1,93000.0
+AC1278,Navya Motors,SMB,BFSI,East,170000.0,25,17,0.76,0.129,0,0,49.0,False,44,0,1,False,0,0,77000.0
+AC1279,Sarvam Textiles,SMB,Education,South,575000.0,6,58,0.635,0.028,3,0,25.0,True,281,0,3,False,0,0,86000.0
+AC1280,Ajanta Finance,SMB,IT Services,West,473000.0,27,44,0.865,0.065,0,0,70.0,False,337,0,3,False,0,0,98000.0
+AC1281,Hampi Finance,SMB,Logistics,South,440000.0,17,43,0.605,0.061,2,0,11.0,False,308,0,1,False,0,0,198000.0
+AC1282,Navya Retail,SMB,Healthcare,West,167000.0,49,20,0.783,0.116,2,0,36.0,True,264,0,1,True,0,0,78000.0
+AC1283,Kaveri Foods,SMB,IT Services,South,239000.0,26,22,0.676,-0.155,3,1,12.0,False,345,1,2,False,1,0,72000.0
+AC1284,Dhauli Pharma,SMB,Retail,South,426000.0,62,44,0.718,0.114,2,1,36.0,False,251,0,3,False,0,0,64000.0
+AC1285,Lothal Foods,SMB,IT Services,East,262000.0,40,26,0.788,-0.009,2,0,21.0,False,327,0,2,False,0,0,84000.0
+AC1286,Tejas Finance,SMB,IT Services,North,177000.0,6,21,0.74,0.046,1,0,59.0,False,343,0,1,False,1,0,80000.0
+AC1287,Hampi Retail,Mid-market,Manufacturing,West,483000.0,59,49,0.769,0.039,1,0,32.0,False,256,0,2,False,0,0,150000.0
+AC1288,Ganga Textiles,SMB,Logistics,South,445000.0,53,36,0.915,0.136,3,0,11.0,False,267,0,3,False,0,0,103000.0
+AC1289,Ganga Infotech,Mid-market,Healthcare,East,593000.0,33,56,0.844,0.184,4,0,58.0,True,65,1,1,False,0,0,295000.0
+AC1290,Vindhya Pharma,SMB,Manufacturing,North,393000.0,57,40,0.944,-0.109,2,0,38.0,False,133,0,3,False,0,0,97000.0
+AC1291,Ajanta Retail,Mid-market,BFSI,South,898000.0,43,85,0.359,0.134,3,0,1.0,False,73,0,2,False,0,0,269000.0
+AC1292,Lothal Finance,SMB,Healthcare,North,395000.0,59,44,0.678,-0.106,2,0,32.0,True,165,0,1,False,0,0,178000.0
+AC1293,Aravali Motors,SMB,Education,North,354000.0,3,33,0.54,0.03,2,1,16.0,False,127,0,2,False,1,0,106000.0
+AC1294,Konark Finance,SMB,Education,South,91000.0,45,11,0.292,0.103,1,0,30.0,False,192,0,1,False,0,0,41000.0
+AC1295,Aravali Retail,Mid-market,Healthcare,North,3335000.0,11,257,0.505,0.137,2,1,36.0,True,68,0,2,False,0,0,1000000.0
+AC1296,Navya Textiles,Enterprise,BFSI,South,3641000.0,30,295,0.644,-0.093,2,0,16.0,True,101,0,2,False,1,0,1092000.0
+AC1297,Vindhya Infotech,Enterprise,Education,West,4391000.0,6,431,0.442,-0.016,0,0,51.0,True,189,1,3,False,0,0,659000.0
+AC1298,Ganga Finance,Mid-market,Education,East,611000.0,6,65,0.724,-0.009,0,0,26.0,False,168,0,1,False,0,0,275000.0
+AC1299,Ganga Pharma,Mid-market,Retail,West,643000.0,23,60,0.94,-0.034,1,0,-1.0,False,132,1,1,False,0,0,351000.0
+AC1300,Ajanta Pharma,Mid-market,Healthcare,South,1517000.0,56,118,0.235,0.019,2,0,15.0,False,54,0,3,False,0,0,228000.0
+AC1301,Vindhya Pharma,Mid-market,Education,South,834000.0,37,88,0.316,-0.068,4,1,27.0,True,360,0,3,False,1,0,125000.0
+AC1302,Tejas Pharma,SMB,Manufacturing,East,181000.0,68,18,0.87,-0.004,1,0,77.0,False,101,0,3,False,0,0,38000.0
+AC1303,Aravali Finance,Mid-market,Education,East,414000.0,24,34,0.746,-0.166,0,0,18.0,False,55,0,2,False,0,1,124000.0
+AC1304,Lothal Finance,SMB,Logistics,South,301000.0,25,25,0.849,0.139,2,0,51.0,True,121,0,1,False,0,1,150000.0
+AC1305,Aravali Retail,Mid-market,Logistics,North,1923000.0,31,174,0.495,-0.054,4,0,22.0,True,208,0,1,False,0,0,865000.0
+AC1306,Navya Logistics,SMB,Logistics,North,601000.0,9,56,0.228,-0.206,5,0,15.0,False,306,0,3,False,1,0,90000.0
+AC1307,Lothal Textiles,Mid-market,BFSI,West,1037000.0,21,79,0.493,0.086,1,0,56.0,False,61,0,3,False,0,0,156000.0
+AC1308,Ganga Finance,SMB,Retail,East,304000.0,57,36,0.637,0.129,0,0,46.0,True,231,0,1,False,0,1,137000.0
+AC1309,Sanchi Infotech,SMB,Manufacturing,South,134000.0,2,14,0.927,-0.042,1,0,45.0,False,39,0,1,False,0,0,72000.0
+AC1310,Tejas Finance,SMB,Logistics,South,671000.0,56,70,0.605,0.035,0,0,39.0,False,330,0,1,False,0,0,302000.0
+AC1311,Sahyadri Textiles,SMB,Logistics,North,439000.0,36,35,0.436,-0.148,3,1,-15.0,False,21,2,1,False,1,0,198000.0
+AC1312,Ganga Logistics,Mid-market,IT Services,East,3055000.0,15,272,0.729,-0.055,3,0,40.0,False,98,1,2,False,0,1,916000.0
+AC1313,Dhauli Finance,SMB,IT Services,East,125000.0,49,13,0.296,-0.185,5,0,32.0,False,303,2,1,False,1,0,56000.0
+AC1314,Vindhya Pharma,Enterprise,BFSI,West,4067000.0,68,411,0.81,-0.211,5,0,10.0,False,346,1,1,False,0,0,1952000.0
+AC1315,Aravali Infotech,Enterprise,Retail,South,5035000.0,28,505,0.859,-0.013,3,1,23.0,True,246,0,2,False,0,0,1785000.0
+AC1316,Ajanta Retail,Mid-market,Healthcare,South,1807000.0,7,198,0.613,0.01,1,0,25.0,False,207,0,1,False,0,1,813000.0
+AC1317,Sarvam Infotech,SMB,Logistics,South,603000.0,34,54,0.824,0.152,1,1,42.0,True,340,1,2,False,0,0,203000.0
+AC1318,Kaveri Textiles,SMB,Manufacturing,West,962000.0,43,92,0.89,-0.044,1,0,44.0,True,278,0,3,False,0,0,211000.0
+AC1319,Kaveri Retail,Enterprise,BFSI,East,4970000.0,49,503,0.593,0.006,2,0,80.0,True,239,1,2,False,0,0,1491000.0
+AC1320,Kaveri Foods,SMB,Education,East,355000.0,2,35,0.6,0.094,5,0,20.0,True,102,0,1,False,1,0,160000.0
+AC1321,Ganga Infotech,SMB,Logistics,West,134000.0,5,16,0.834,-0.187,2,0,16.0,True,246,1,2,False,0,0,46000.0
+AC1322,Hampi Finance,SMB,Retail,East,224000.0,66,20,0.726,0.039,0,0,77.0,False,115,0,2,False,0,0,67000.0
+AC1323,Hampi Motors,Enterprise,Healthcare,East,2976000.0,55,308,0.597,0.009,2,0,80.0,False,353,1,1,False,0,0,1339000.0
+AC1324,Sahyadri Motors,Mid-market,Education,West,1254000.0,3,119,1.02,-0.052,0,0,30.0,False,334,0,1,False,0,0,733000.0
+AC1325,Konark Pharma,SMB,Healthcare,South,482000.0,70,39,0.899,0.009,2,0,51.0,True,215,1,2,False,0,0,181000.0
+AC1326,Hampi Foods,SMB,Healthcare,East,222000.0,2,22,0.662,-0.054,2,0,27.0,True,17,0,2,False,0,0,67000.0
+AC1327,Tejas Logistics,SMB,Healthcare,South,404000.0,17,33,0.396,0.076,5,2,6.0,True,312,0,2,False,0,0,121000.0
+AC1328,Ganga Motors,SMB,Education,South,80000.0,49,10,0.831,-0.08,2,1,19.0,True,293,2,3,False,1,0,15000.0
+AC1329,Hampi Retail,SMB,BFSI,West,130000.0,13,13,0.358,-0.063,6,0,24.0,False,314,0,1,False,0,0,58000.0
+AC1330,Konark Motors,Mid-market,BFSI,East,469000.0,29,46,0.455,-0.185,1,0,51.0,False,231,0,3,False,0,0,70000.0
+AC1331,Ajanta Infotech,SMB,BFSI,East,214000.0,68,26,0.718,0.034,1,0,74.0,False,101,1,1,False,0,0,96000.0
+AC1332,Sanchi Textiles,SMB,Logistics,West,612000.0,19,62,0.827,0.123,2,0,63.0,False,227,0,1,False,0,0,299000.0
+AC1333,Ganga Logistics,Enterprise,Manufacturing,East,5569000.0,26,485,0.7,-0.064,2,1,18.0,True,329,0,2,False,0,0,1671000.0
+AC1334,Sarvam Retail,SMB,Manufacturing,South,245000.0,39,29,0.714,-0.088,2,0,2.0,True,119,0,1,False,0,1,110000.0
+AC1335,Sahyadri Retail,SMB,BFSI,South,179000.0,12,16,0.924,-0.071,3,0,24.0,True,62,2,1,False,0,0,96000.0
+AC1336,Aravali Motors,Mid-market,Education,North,676000.0,49,75,0.56,-0.032,4,0,43.0,False,306,0,1,False,0,0,304000.0
+AC1337,Tejas Textiles,Mid-market,Retail,North,1533000.0,16,124,0.594,-0.211,3,0,61.0,False,302,0,2,False,1,0,460000.0
+AC1338,Kaveri Textiles,Mid-market,Education,South,1122000.0,25,92,0.759,-0.099,2,0,-20.0,False,25,0,1,False,0,0,510000.0
+AC1339,Nilgiri Finance,Mid-market,Logistics,South,666000.0,12,55,0.691,0.049,3,0,77.0,False,240,0,3,False,0,0,100000.0
+AC1340,Ajanta Finance,SMB,Logistics,East,206000.0,56,21,0.469,0.145,2,0,59.0,True,68,0,1,False,0,0,93000.0
+AC1341,Kaveri Pharma,SMB,Logistics,West,148000.0,29,19,0.822,-0.15,3,0,45.0,False,226,0,3,False,0,0,28000.0
+AC1342,Dhauli Textiles,Mid-market,Manufacturing,North,975000.0,13,82,0.59,0.04,0,0,20.0,True,210,0,2,False,0,0,292000.0
+AC1343,Lothal Motors,SMB,Healthcare,South,386000.0,28,31,0.744,-0.171,1,0,3.0,False,258,0,2,False,0,0,116000.0
+AC1344,Navya Logistics,Mid-market,Logistics,East,1906000.0,9,168,0.552,0.079,4,0,62.0,False,76,0,3,False,0,0,286000.0
+AC1345,Nilgiri Pharma,SMB,BFSI,West,341000.0,53,35,0.813,0.188,3,0,55.0,True,17,1,1,False,0,1,164000.0
+AC1346,Vindhya Logistics,SMB,Retail,North,182000.0,53,17,0.686,-0.03,2,1,43.0,False,180,1,3,False,0,0,27000.0
+AC1347,Vindhya Foods,SMB,Logistics,East,455000.0,13,37,0.685,0.039,1,0,19.0,False,78,0,3,False,0,0,68000.0
+AC1348,Navya Pharma,SMB,BFSI,South,341000.0,6,31,0.795,0.008,3,0,31.0,True,320,0,2,False,0,1,110000.0
+AC1349,Dhauli Infotech,SMB,Retail,North,723000.0,71,56,0.642,-0.043,1,0,42.0,True,97,2,2,False,0,0,217000.0
+AC1350,Lothal Motors,SMB,Manufacturing,East,283000.0,71,27,0.446,0.204,3,0,29.0,True,321,1,2,False,0,0,85000.0
+AC1351,Sahyadri Textiles,SMB,IT Services,North,549000.0,32,43,0.66,0.276,3,0,31.0,False,352,0,1,False,0,1,247000.0
+AC1352,Nilgiri Textiles,Mid-market,Retail,West,695000.0,70,55,0.845,-0.042,1,1,82.0,True,196,0,1,False,0,0,346000.0
+AC1353,Navya Textiles,Mid-market,Retail,North,1668000.0,9,135,0.482,-0.037,1,0,24.0,False,340,1,2,False,0,0,500000.0
+AC1354,Nilgiri Finance,Mid-market,Manufacturing,West,1033000.0,21,82,0.841,-0.031,3,0,45.0,True,310,0,1,False,0,0,512000.0
+AC1355,Ganga Textiles,SMB,BFSI,South,140000.0,25,16,0.872,-0.101,1,0,19.0,False,340,0,2,False,0,0,51000.0
+AC1356,Sahyadri Motors,SMB,Education,North,225000.0,32,20,0.646,0.053,4,0,19.0,True,292,0,2,False,0,0,68000.0
+AC1357,Ajanta Logistics,Enterprise,Education,North,2882000.0,60,319,0.545,0.018,1,0,45.0,False,24,2,3,False,0,0,432000.0
+AC1358,Kaveri Finance,SMB,Logistics,South,305000.0,40,26,0.597,0.173,6,0,79.0,False,277,0,1,False,0,0,137000.0
+AC1359,Hampi Pharma,Mid-market,Manufacturing,West,935000.0,63,88,0.676,0.022,0,0,36.0,True,63,0,2,True,0,0,280000.0
+AC1360,Ajanta Logistics,SMB,Healthcare,North,233000.0,70,26,0.734,-0.146,1,1,5.0,False,225,0,2,False,0,0,70000.0
+AC1361,Lothal Finance,SMB,Logistics,South,111000.0,38,14,0.647,-0.137,3,0,33.0,False,49,1,1,False,1,0,50000.0
+AC1362,Tejas Finance,SMB,Logistics,South,400000.0,24,38,0.59,-0.059,1,0,77.0,False,182,1,3,False,0,0,60000.0
+AC1363,Dhauli Motors,Mid-market,Education,North,858000.0,38,78,0.501,-0.155,0,0,19.0,False,357,0,2,False,0,0,257000.0
+AC1364,Sanchi Textiles,Mid-market,IT Services,East,523000.0,42,49,0.461,-0.128,4,1,6.0,False,292,0,1,False,1,0,235000.0
+AC1365,Hampi Infotech,Enterprise,BFSI,West,9052000.0,5,837,0.769,0.111,0,0,100.0,False,191,1,2,False,0,0,2804000.0
+AC1366,Hampi Foods,SMB,Education,South,524000.0,56,42,0.532,0.084,3,0,24.0,True,106,0,1,False,0,0,236000.0
+AC1367,Hampi Finance,Mid-market,Healthcare,South,692000.0,54,61,0.966,0.003,2,0,39.0,True,277,0,1,False,0,1,386000.0
+AC1368,Dhauli Logistics,Enterprise,Education,South,3092000.0,10,239,0.681,-0.159,1,0,25.0,True,65,0,2,False,0,0,928000.0
+AC1369,Hampi Foods,SMB,IT Services,South,650000.0,43,66,0.785,-0.029,1,0,43.0,True,48,1,1,False,1,0,304000.0
+AC1370,Sarvam Motors,Mid-market,Retail,West,1136000.0,14,89,0.583,0.104,1,0,19.0,False,334,0,1,False,0,0,511000.0
+AC1371,Sarvam Logistics,SMB,IT Services,North,414000.0,49,45,0.554,0.095,4,2,31.0,True,42,0,1,False,0,0,186000.0
+AC1372,Ganga Textiles,SMB,Education,West,362000.0,32,36,0.643,-0.12,0,0,6.0,False,325,0,1,False,0,0,163000.0
+AC1373,Lothal Logistics,SMB,IT Services,North,278000.0,29,27,0.624,0.088,1,0,31.0,True,87,0,1,False,0,0,125000.0
+AC1374,Tejas Textiles,Mid-market,Healthcare,West,1543000.0,53,149,0.935,0.016,4,0,66.0,False,320,0,1,False,1,0,837000.0
+AC1375,Konark Logistics,Mid-market,Healthcare,East,1024000.0,50,91,0.956,-0.106,1,1,97.0,False,257,0,3,False,0,0,259000.0
+AC1376,Dhauli Infotech,SMB,Logistics,East,354000.0,42,36,0.73,0.14,2,0,56.0,True,80,0,3,False,0,0,53000.0
+AC1377,Navya Infotech,Enterprise,IT Services,North,3059000.0,22,240,0.695,0.155,3,0,100.0,True,300,1,1,True,0,1,1377000.0
+AC1378,Aravali Foods,Mid-market,IT Services,West,873000.0,65,99,0.883,-0.09,4,0,31.0,False,299,1,3,False,0,0,189000.0
+AC1379,Nilgiri Foods,Mid-market,Logistics,South,2164000.0,31,159,0.42,0.123,1,0,45.0,True,41,2,1,False,1,0,974000.0
+AC1380,Navya Logistics,SMB,BFSI,North,210000.0,6,20,0.63,0.228,1,0,48.0,True,35,0,3,True,0,0,32000.0
+AC1381,Lothal Logistics,SMB,Retail,West,151000.0,9,16,0.736,0.19,3,0,27.0,True,133,0,2,False,0,0,45000.0
+AC1382,Dhauli Textiles,Enterprise,Education,West,3963000.0,59,365,0.887,0.117,4,2,77.0,True,138,0,2,False,0,0,1459000.0
+AC1383,Tejas Infotech,SMB,BFSI,West,169000.0,47,20,0.801,-0.131,3,0,5.0,False,322,1,2,False,1,0,55000.0
+AC1384,Sahyadri Finance,SMB,BFSI,East,158000.0,44,20,0.885,0.052,4,1,67.0,False,96,0,2,False,0,1,58000.0
+AC1385,Sahyadri Foods,SMB,Manufacturing,East,173000.0,32,17,0.832,0.16,2,0,39.0,False,186,0,2,False,0,0,59000.0
+AC1386,Navya Foods,SMB,Healthcare,West,413000.0,64,35,0.439,-0.074,0,0,-1.0,False,108,1,2,False,0,0,124000.0
+AC1387,Hampi Foods,Mid-market,Education,South,465000.0,49,50,0.456,-0.117,2,0,19.0,True,271,2,1,False,0,0,209000.0
+AC1388,Tejas Infotech,SMB,Logistics,West,316000.0,35,30,0.538,-0.131,0,0,32.0,False,263,1,1,False,0,0,142000.0
+AC1389,Lothal Foods,SMB,Healthcare,North,313000.0,3,35,0.464,0.113,4,0,6.0,False,354,1,2,False,0,0,94000.0
+AC1390,Aravali Retail,SMB,Education,East,210000.0,50,19,0.444,-0.198,2,0,-12.0,False,155,0,1,False,0,0,94000.0
+AC1391,Ajanta Textiles,SMB,Manufacturing,North,189000.0,29,18,0.662,-0.048,1,0,40.0,True,200,0,1,False,0,0,85000.0
+AC1392,Konark Textiles,SMB,Manufacturing,North,243000.0,14,21,0.94,-0.109,1,0,23.0,False,247,1,3,False,0,0,60000.0
+AC1393,Sanchi Foods,SMB,Healthcare,North,264000.0,18,30,0.73,0.261,1,0,43.0,True,137,0,1,False,0,0,119000.0
+AC1394,Aravali Retail,SMB,Education,North,236000.0,7,26,0.7,0.002,1,0,10.0,False,159,1,1,False,0,0,106000.0
+AC1395,Nilgiri Foods,SMB,Logistics,North,706000.0,6,80,0.777,0.028,2,0,71.0,True,46,0,1,False,0,1,327000.0
+AC1396,Sanchi Retail,SMB,Healthcare,East,443000.0,54,36,0.727,0.035,5,0,24.0,False,293,0,1,False,0,0,199000.0
+AC1397,Sarvam Finance,SMB,Education,East,541000.0,34,53,0.655,0.041,0,0,51.0,True,163,2,2,False,0,0,162000.0
+AC1398,Sarvam Textiles,SMB,Manufacturing,West,327000.0,2,29,0.319,0.194,6,0,32.0,True,344,0,1,False,0,1,147000.0
+AC1399,Lothal Pharma,Enterprise,IT Services,East,3022000.0,70,327,0.864,0.15,1,0,24.0,False,23,0,2,False,0,0,1079000.0
+AC1400,Sanchi Foods,Mid-market,Education,South,917000.0,11,70,0.433,0.129,4,0,55.0,False,329,0,1,False,0,0,413000.0
