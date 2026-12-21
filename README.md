@@ -1,4 +1,8 @@
-# Predictive Analytics & Prioritization Dashboard
+# Revenue forecasts and account priorities
+
+[**Explore the forecast ↗**](https://khushal-narsaria.github.io/forecast.html) · [Run it](#run-it) · [Results](#results) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Compare the forecast with past results, then explore the account matrix. The demo separates accounts at risk of churn from accounts with room to expand.
 
 ![tests](https://github.com/Khushal-Narsaria/Predictive-Analytics-Prioritization-Dashboard/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
@@ -10,9 +14,7 @@ Three questions every B2B revenue team asks each week, answered with models that
 2. **Which customers are about to churn, and which are ready to buy more?** Churn and expansion models score all 1,400 accounts from usage, support, payment and relationship signals.
 3. **Who should account managers call this week?** ARR at risk plus expansion value, weighted up for renewals within 90 days, becomes a ranked list. Each account gets a play (Save, Fix then grow, Grow, Maintain), the reasons behind it, and an action.
 
-**Live dashboard:** https://khushal-narsaria.github.io/Predictive-Analytics-Prioritization-Dashboard/
-
-![Dashboard](docs/img/dashboard.png)
+[![Revenue forecasts and account priorities dashboard](docs/img/dashboard.png)](https://khushal-narsaria.github.io/forecast.html)
 
 ## What's inside
 
